@@ -10,7 +10,7 @@
       "--no-viewer"
     ],
     "exit": 0,
-    "seconds": 3.8780676000751555,
+    "seconds": 2.5321500999853015,
     "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\original\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\original\n",
     "principal": [
       -22.131710052490234,
@@ -27,7 +27,7 @@
         "F:\\sim2web_r14_measurements\\order\\original.yaml"
       ],
       "exit": 0,
-      "seconds": 1.928827099967748,
+      "seconds": 1.9500966998748481,
       "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\original\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\original\\validation\\validation_pairs.csv\nAll checks passed.\n"
     }
   },
@@ -42,7 +42,7 @@
       "--no-viewer"
     ],
     "exit": 0,
-    "seconds": 2.1604409001301974,
+    "seconds": 2.1459854999557137,
     "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,YZ,XZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\swap\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\swap\n",
     "principal": [
       -22.131710052490234,
@@ -59,7 +59,7 @@
         "F:\\sim2web_r14_measurements\\order\\swap.yaml"
       ],
       "exit": 0,
-      "seconds": 1.9505462001543492,
+      "seconds": 1.9107584999874234,
       "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\swap\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\swap\\validation\\validation_pairs.csv\nAll checks passed.\n"
     }
   },
@@ -74,7 +74,7 @@
       "--no-viewer"
     ],
     "exit": 2,
-    "seconds": 2.4155186000280082,
+    "seconds": 2.2284861002117395,
     "log": "[test] 8 points, 1 cells\nConfiguration error: arbitrary.vtu declares unsupported stress order YZ,XZ,XY,ZZ,YY,XX\n"
   },
   {
@@ -88,7 +88,7 @@
       "--no-viewer"
     ],
     "exit": 2,
-    "seconds": 2.082658400060609,
+    "seconds": 2.675533600151539,
     "log": "[test] 8 points, 1 cells\nConfiguration error: fields.stress.order is 'from_file', but missing.vtu does not name the components of 'Stress'; declare the order explicitly\n",
     "draft_order_line": [
       "order:                         # REQUIRED: declare component order, e.g. XX,YY,ZZ,XY,YZ,XZ"
@@ -105,7 +105,7 @@
       "--no-viewer"
     ],
     "exit": 2,
-    "seconds": 2.6711643000598997,
+    "seconds": 2.0810165000148118,
     "log": "[test] 8 points, 1 cells\nConfiguration error: fields.stress.order is XX,YY,ZZ,XY,YZ,XZ, but contradiction.vtu declares XX,YY,ZZ,XY,XZ,YZ for 'Stress'. Use 'order: from_file' or the file's order; set check_file_order: false only to reproduce results made with the other order.\n"
   },
   {
@@ -119,7 +119,7 @@
       "--no-viewer"
     ],
     "exit": 0,
-    "seconds": 1.9769754000008106,
+    "seconds": 2.472305699950084,
     "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,YZ,XZ (configuration (differs from file; check disabled))\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\explicit_override\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\explicit_override\n",
     "principal": [
       -20.278268814086914,
@@ -136,8 +136,8 @@
         "F:\\sim2web_r14_measurements\\order\\explicit_override.yaml"
       ],
       "exit": 1,
-      "seconds": 1.700618099886924,
-      "log": "[test] files=1 exact arrays=6 (mismatches 3), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=7\nSummary: F:\\sim2web_r14_measurements\\order\\explicit_override\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\explicit_override\\validation\\validation_pairs.csv\nFAILED:\n  test: configured stress order XX,YY,ZZ,XY,YZ,XZ differs from the file's ComponentName attributes XX,YY,ZZ,XY,XZ,YZ\n  test: model_cache/test/exterior_surface.vtp: CellData Stress_Min_Principal differs from source\n  test: model_cache/test/exterior_surface.vtp: CellData Stress_Mid_Principal differs from source\n  test: model_cache/test/exterior_surface.vtp: CellData Stress_Max_Principal differs from source\n  test: derived: Stress_Min_Principal relative error 0.08374599572966931 exceeds budget 1e-05\n  test: derived: Stress_Mid_Principal relative error 0.24721504358000113 exceeds budget 1e-05\n  test: derived: Stress_Max_Principal relative error 1.2685463516441635 exceeds budget 1e-05\n"
+      "seconds": 1.8076757998205721,
+      "log": "[test] files=1 exact arrays=6 (mismatches 3), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=7\nSummary: F:\\sim2web_r14_measurements\\order\\explicit_override\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\explicit_override\\validation\\validation_pairs.csv\nFAILED:\n  test: configured stress order XX,YY,ZZ,XY,YZ,XZ differs from the file's ComponentName attributes XX,YY,ZZ,XY,XZ,YZ\n  test: model_cache/test/exterior_surface.vtp: CellData Stress_Min_Principal differs from source\n  test: model_cache/test/exterior_surface.vtp: CellData Stress_Mid_Principal differs from source\n  test: model_cache/test/exterior_surface.vtp: CellData Stress_Max_Principal differs from source\n  test: derived: Stress_Min_Principal relative error 0.08374599572966931 exceeds budget 5e-05\n  test: derived: Stress_Mid_Principal relative error 0.24721504358000113 exceeds budget 5e-05\n  test: derived: Stress_Max_Principal relative error 1.2685463516441635 exceeds budget 5e-05\n"
     }
   },
   {
@@ -151,7 +151,7 @@
       "--no-viewer"
     ],
     "exit": 0,
-    "seconds": 2.781714799813926,
+    "seconds": 2.703728700056672,
     "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\abaqus_alias\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\abaqus_alias\n",
     "principal": [
       -22.131710052490234,
@@ -168,7 +168,7 @@
         "F:\\sim2web_r14_measurements\\order\\abaqus_alias.yaml"
       ],
       "exit": 0,
-      "seconds": 1.6579269000794739,
+      "seconds": 1.861777100013569,
       "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\abaqus_alias\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\abaqus_alias\\validation\\validation_pairs.csv\nAll checks passed.\n"
     }
   },
@@ -183,7 +183,7 @@
       "--no-viewer"
     ],
     "exit": 0,
-    "seconds": 2.2563220001757145,
+    "seconds": 2.3707703999243677,
     "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\alias_declared\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\alias_declared\n",
     "principal": [
       -22.131710052490234,
@@ -200,7 +200,7 @@
         "F:\\sim2web_r14_measurements\\order\\alias_declared.yaml"
       ],
       "exit": 0,
-      "seconds": 1.7863056999631226,
+      "seconds": 2.151167299831286,
       "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\alias_declared\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\alias_declared\\validation\\validation_pairs.csv\nAll checks passed.\n"
     }
   },
@@ -215,7 +215,7 @@
       "--no-viewer"
     ],
     "exit": 0,
-    "seconds": 2.7794043999165297,
+    "seconds": 2.96980890003033,
     "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\alias_override\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\alias_override\n",
     "principal": [
       -22.131710052490234,
@@ -232,7 +232,7 @@
         "F:\\sim2web_r14_measurements\\order\\alias_override.yaml"
       ],
       "exit": 0,
-      "seconds": 2.179489800008014,
+      "seconds": 1.8343352999072522,
       "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\alias_override\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\alias_override\\validation\\validation_pairs.csv\nAll checks passed.\n"
     }
   },
@@ -247,7 +247,7 @@
       "--no-viewer"
     ],
     "exit": 0,
-    "seconds": 1.8975541999097914,
+    "seconds": 2.2787655000574887,
     "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,YZ,XZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\lowercase\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\lowercase\n",
     "principal": [
       -22.131710052490234,
@@ -264,7 +264,7 @@
         "F:\\sim2web_r14_measurements\\order\\lowercase.yaml"
       ],
       "exit": 0,
-      "seconds": 1.6078872999642044,
+      "seconds": 1.8197241998277605,
       "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\lowercase\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\lowercase\\validation\\validation_pairs.csv\nAll checks passed.\n"
     }
   },
@@ -279,7 +279,7 @@
       "--no-viewer"
     ],
     "exit": 0,
-    "seconds": 2.794999900041148,
+    "seconds": 2.21226349985227,
     "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (configuration (file names no components))\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\unnamed_declared\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\unnamed_declared\n",
     "principal": [
       -22.131710052490234,
@@ -296,7 +296,7 @@
         "F:\\sim2web_r14_measurements\\order\\unnamed_declared.yaml"
       ],
       "exit": 0,
-      "seconds": 3.730610500089824,
+      "seconds": 1.7589243000838906,
       "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\unnamed_declared\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\unnamed_declared\\validation\\validation_pairs.csv\nAll checks passed.\n"
     }
   }

@@ -28,6 +28,10 @@ if __name__ == "__main__":
         "supplement": ("extra_measurements.py", "data"),
         "web_protocol": ("extra_measurements.py", "web"),
         "figures": ("figure_check/capture.py",),
+        "archive": ("archive.py",),
+        "tables": ("tables.py",),
+        "numbers": ("report_numbers.py",),
+        "report": ("final_report.py",),
     }
     failures = []
     for label in sys.argv[1:] or suites:

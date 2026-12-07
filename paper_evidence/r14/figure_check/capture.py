@@ -8,10 +8,13 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from common import HERE,ROOT,TEMP,case
 from sim2web.workbench import make_server
 from sim2web.inspect import inspect_vtu
-out=Path(__file__).parent
+recipe=Path(__file__).parent
+rehearse="--rehearse" in sys.argv
+out=TEMP/"capture_preflight" if rehearse else recipe
+out.mkdir(exist_ok=True)
 suite=ROOT/"paper_evidence/web_slicing_figures_stages/r11"
 old=Path("C:/swv_r11_20261123")
-work=TEMP/"figures";work.mkdir(exist_ok=True)
+work=TEMP/("figure_protocol_check" if rehearse else "figures");work.mkdir(exist_ok=True)
 for key in ["captures","plots"]:
     shutil.copytree(old/key,work/key,dirs_exist_ok=True)
 states=json.loads(Path("C:/swv_r7_20261121/view_states_local.json").read_text(encoding="utf-8-sig"))
@@ -22,10 +25,17 @@ values=cfg.to_dict()
 values["input"]["stages"][0]["file"]=str(src)
 values["output"]["dir"]="site"
 project=TEMP/"D"
+if rehearse:
+    project=work/"project"
+    project.mkdir(exist_ok=True)
+    temporary_site=project/"site"
+    shutil.copytree(cfg.output_dir,temporary_site,dirs_exist_ok=True)
+    cfg.output.dir=str(temporary_site)
 (project/"case.yaml").write_text(yaml.safe_dump(values,sort_keys=False),encoding="utf8")
 dest=cfg.output_dir/"validation";dest.mkdir(exist_ok=True)
-shutil.copy2(HERE/"timings/D/3/validate/validation_summary.json",dest/"validation_summary.json")
-srv=make_server(project,port=0);srv.project.inspection=inspect_vtu(src)
+record=HERE/("geometry_reference/D/1/validate/validation_summary.json" if rehearse else "timings/D/3/validate/validation_summary.json")
+shutil.copy2(record,dest/"validation_summary.json")
+srv=make_server(project,port=0);srv.RequestHandlerClass.project.inspection=inspect_vtu(src)
 thread=threading.Thread(target=srv.serve_forever,daemon=True);thread.start()
 def run(args,tag):
     start=time.perf_counter()
@@ -34,14 +44,14 @@ def run(args,tag):
     (out/(tag+"_command.json")).write_text(json.dumps(dict(argv=list(map(str,args)),seconds=time.perf_counter()-start,exit_code=proc.returncode),indent=2),encoding="utf8")
     proc.check_returncode()
 try:
-    args=["node",str(out/"capture.mjs"),work/"states.json",TEMP/"stages/site",cfg.output_dir,
+    args=["node",str(recipe/"capture.mjs"),work/"states.json",TEMP/"stages/site",cfg.output_dir,
           f"http://127.0.0.1:{srv.server_port}",work/"captures","24"]
     run(args,"capture")
 finally:
     srv.shutdown();srv.server_close()
 base=Path("C:/swv_r4_20261121/pv_baselines_corrected/C/surface.vtp")
 surf=next((TEMP/"C/site/model_cache").rglob("exterior_surface.vtp"))
-run([sys.executable,out/"render_case_c.py",base,surf,work/"plots"],"render_c")
+run([sys.executable,recipe/"render_case_c.py",base,surf,work/"plots"],"render_c")
 stats={}
 for folder,names in [("captures",["steps","diagnostics","pit",*["case_"+k for k in "ABCDEF"]]),("plots",["surface_a","surface_b","detail_a","detail_b"])]:
     for name in names:

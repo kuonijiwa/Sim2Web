@@ -35,7 +35,7 @@ def measure(k, trial, tasks, batch):
             args += ["--out", str(folder/task)]
         if task == "sample":
             args += ["--sections", "10"]
-        from sim2web import __version__
+        import sim2web
         utc=datetime.datetime.now(datetime.timezone.utc).isoformat()
         try:
             import psutil
@@ -47,7 +47,7 @@ def measure(k, trial, tasks, batch):
         with (folder/(task+".log")).open("w", encoding="utf8") as stream:
             rc=subprocess.run(args,stdout=stream,stderr=subprocess.STDOUT).returncode
         result=dict(command=args,exit_code=rc,seconds=time.perf_counter()-started,
-                    version=__version__,start_utc=utc,cpu_busy_percent_before=cpu,available_ram_bytes_before=memory)
+                    version=sim2web.__version__,runtime_package=sim2web.__file__,start_utc=utc,cpu_busy_percent_before=cpu,available_ram_bytes_before=memory)
         if action == "build" and rc==0:
             idx=json.loads((cache/"index.json").read_text(encoding="utf8"))
             result["stages"]=[dict(id=s["id"],source=s["source"],layers=s["layers"],

@@ -19,7 +19,7 @@
         "--no-viewer"
       ],
       "exit_code": 0,
-      "seconds": 4.575114900013432,
+      "seconds": 2.447991899913177,
       "text": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYXZYZ\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYXZYZ\\site\n"
     },
     "validate": {
@@ -31,7 +31,7 @@
         "F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYXZYZ\\cfg.yaml"
       ],
       "exit_code": 0,
-      "seconds": 2.7530473999213427,
+      "seconds": 2.3127415999770164,
       "text": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYXZYZ\\site\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYXZYZ\\site\\validation\\validation_pairs.csv\nAll checks passed.\n"
     },
     "product_shapes": {
@@ -80,7 +80,7 @@
         "--no-viewer"
       ],
       "exit_code": 0,
-      "seconds": 3.353484299965203,
+      "seconds": 2.368351000128314,
       "text": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,YZ,XZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYYZXZ\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYYZXZ\\site\n"
     },
     "validate": {
@@ -92,7 +92,7 @@
         "F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYYZXZ\\cfg.yaml"
       ],
       "exit_code": 0,
-      "seconds": 1.7805158998817205,
+      "seconds": 2.077185299945995,
       "text": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYYZXZ\\site\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYYZXZ\\site\\validation\\validation_pairs.csv\nAll checks passed.\n"
     },
     "product_shapes": {
@@ -148,7 +148,7 @@
         "--no-viewer"
       ],
       "exit_code": 0,
-      "seconds": 2.6940148000139743,
+      "seconds": 2.341761900112033,
       "text": "[test] 12 points, 2 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYXZYZ\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYXZYZ\\site\n"
     },
     "validate": {
@@ -160,7 +160,7 @@
         "F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYXZYZ\\cfg.yaml"
       ],
       "exit_code": 0,
-      "seconds": 2.4669047000352293,
+      "seconds": 2.6815023000817746,
       "text": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYXZYZ\\site\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYXZYZ\\site\\validation\\validation_pairs.csv\nAll checks passed.\n"
     },
     "product_shapes": {
@@ -209,7 +209,7 @@
         "--no-viewer"
       ],
       "exit_code": 0,
-      "seconds": 1.6742966999299824,
+      "seconds": 2.5654950998723507,
       "text": "[test] 12 points, 2 cells\n[test] stress order XX,YY,ZZ,XY,YZ,XZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYYZXZ\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYYZXZ\\site\n"
     },
     "validate": {
@@ -221,7 +221,7 @@
         "F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYYZXZ\\cfg.yaml"
       ],
       "exit_code": 0,
-      "seconds": 1.439162600087002,
+      "seconds": 1.9083958000410348,
       "text": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYYZXZ\\site\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYYZXZ\\site\\validation\\validation_pairs.csv\nAll checks passed.\n"
     },
     "product_shapes": {
@@ -277,7 +277,7 @@
         "--no-viewer"
       ],
       "exit_code": 0,
-      "seconds": 1.7919271001592278,
+      "seconds": 2.2562766999471933,
       "text": "[test] 16 points, 3 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYXZYZ\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYXZYZ\\site\n"
     },
     "validate": {
@@ -289,7 +289,7 @@
         "F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYXZYZ\\cfg.yaml"
       ],
       "exit_code": 0,
-      "seconds": 1.513829599833116,
+      "seconds": 2.2132896999828517,
       "text": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYXZYZ\\site\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYXZYZ\\site\\validation\\validation_pairs.csv\nAll checks passed.\n"
     },
     "product_shapes": {
@@ -338,7 +338,7 @@
         "--no-viewer"
       ],
       "exit_code": 0,
-      "seconds": 1.7313854999374598,
+      "seconds": 2.612888699863106,
       "text": "[test] 16 points, 3 cells\n[test] stress order XX,YY,ZZ,XY,YZ,XZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYYZXZ\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYYZXZ\\site\n"
     },
     "validate": {
@@ -350,7 +350,7 @@
         "F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYYZXZ\\cfg.yaml"
       ],
       "exit_code": 0,
-      "seconds": 1.4411384998820722,
+      "seconds": 1.8619198999367654,
       "text": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYYZXZ\\site\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYYZXZ\\site\\validation\\validation_pairs.csv\nAll checks passed.\n"
     },
     "product_shapes": {

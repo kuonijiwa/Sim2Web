@@ -10,7 +10,7 @@ def ref(file, line=1):
     return f"[{file}:{line}](https://github.com/kuonijiwa/Sim2Web/blob/evidence/r14/paper_evidence/r14/{file}#L{line})"
 def build():
     num=[json.loads(x) for x in (HERE/"case_numbers.jsonl").read_text(encoding="utf8").splitlines()]
-    p=read(HERE/"precision_summary.json"); scale=read(HERE/"candidate/5M/1/validate/validation_summary.json")
+    p=read(HERE/"precision_summary.json"); scale=read(HERE/"scale_final/5M/1/validate/validation_summary.json")
     s=next(iter(scale["stages"].values())); unit=rows("T3_units/matrix.csv")
     syn=rows("T1_contacts/synthetic.csv");br=read(HERE/"web/render_checks.json");power=read(HERE/"web/sensitivity_counts.json")
     fix=[
@@ -65,7 +65,7 @@ def build():
     d=read(HERE/"timings/D/1/build_report.json")["stages"][0]["excavation_boundary"]
     numbers.append(["图 3 图题 / D","17,004 面、6,418 m²、89,901 内部面",f"{d['faces']:,} 面、{d['area']:,.3f} m²；开挖层剔除 {d['internal_faces_removed']:,}，外表面剔除 {d['internal_contact_faces']:,}",ref("timings/D/1/build_report.json")])
     lines=["# SOFTX-D-26-01689 · r14 返修与发布核验","","## 修复清单","",*table(["问题","修复","回归","结果"],fix),"","## 论文数字对照","","表 3 一行中的数字依次为主表面面数、主表面 MB、剖面数、完整包 MB、Windows 构建秒数。所有 MB 为十进制。","",*table(["位置","原稿或来源","v0.2.1 实测","记录"],numbers)]
-    lines+=["","## 几何与数值核验","","默认缝宽容差为原始阶段包围盒对角线的 10⁻⁶，随单位缩放，独立于两侧网格尺寸。接触要求严格小于容差；等号按真实缝处理。整面覆盖试验补足五点采样可能遗漏的边角。不协调界面仍可出现 T 形网格边。"]
+    lines+=["","## 几何与数值核验","","默认缝宽容差为原始阶段包围盒对角线的百万分之一。例如，对角线为 100 m 时为 0.1 mm。这个量级给导出坐标的小偏移留出余量，单位换算时也相应缩放。它与局部网格尺寸无关；在特别大的模型中，作者应按最小需保留的实际裂隙宽度设定绝对上限。接触要求严格小于容差；等号按真实缝处理。整面覆盖试验补足五点采样可能遗漏的边角。不协调界面仍可出现 T 形网格边。"]
     open_cases=[x for x in syn if int(x["open_edges"])]
     lines+=["",f"全部 {len(syn)} 个合成模型的面集都与参考对应。{len(open_cases)} 个不协调网格存在未细分的 T 形边；逐边统计为 "+", ".join(f"{x['test']} {x['open_edges']}（参考 {x['reference_open_edges']}）" for x in open_cases)+"。面积和覆盖检查不能替代网格拓扑闭合检查。"+ref("T1_contacts/synthetic.csv")]
     for k in "CDF":
@@ -99,8 +99,8 @@ def build():
         lines+=["","## 图件核对","",f"按 r11 原相机重新渲染并对齐像素，归档更新的图为 {', '.join(sorted(checked))}。保留 Turbo、16.5 cm 印刷宽度和 600 dpi。图 3 为稿件的工作台图。图 6 的通用网格与 §3.2 的紧凑 VTP 使用不同字段和序列化选项，分别引用各自实际文件字节数。"+ref("figure_check/print_check.json")]
         fractions=", ".join(f"{k}: {100*delta['case_'+k].get('fraction_gt16',1):.4f}%" for k in "ABCDEF")
         lines+=["","图 4 原相机下每个面板 RGB 最大通道差超过 16/255 的像素占比为 "+fractions+"。"+ref("figure_check/comparison.json")]
-    lines+=["",f"T9 的 4,999,700 单元输入采用自动保留外表面。r13 完整验证退出 1，v0.2.1 完整验证退出 0。{s['exact_arrays']} 个源对齐数组中逐位核对失败 {s['exact_mismatches']} 个。"+ref("candidate/5M/1/validate/validation_summary.json")]
+    lines+=["",f"T9 的 4,999,700 单元输入采用自动保留外表面。r13 完整验证退出 1，v0.2.1 完整验证退出 0。{s['exact_arrays']} 个源对齐数组中逐位核对失败 {s['exact_mismatches']} 个。"+ref("scale_final/5M/1/validate/validation_summary.json")]
     rel=read(HERE/"release.json")
-    lines+=["","## Release 与归档","",f"GitHub Release：{rel['url']}。Zenodo：{rel.get('doi') or rel.get('zenodo_status','待查')}。","","## 需要作者决定的事项","","使用 5e-5 默认上限，并在论文中报告各字段的实际最大值。请依据表中的新测量替换正文、英文表格和图题，区分完整输出和抽样输出。"]
+    lines+=["","## Release 与归档","",f"GitHub Release：{rel['url']}。Zenodo：{rel.get('doi') or rel.get('zenodo_status','待查')}。","","## 需要作者决定的事项","","使用 5e-5 默认上限，并在论文中报告各字段的实际最大值。涉及贯通节理的论述应区分几何覆盖和逐边闭合；单位检查只能说明与自重梯度相容。请依据表中的新测量替换正文、英文表格和图题，区分完整输出和抽样输出。"]
     (HERE/"r14_REPORT.md").write_text("\n".join(lines)+"\n",encoding="utf8")
 if __name__=="__main__":build()

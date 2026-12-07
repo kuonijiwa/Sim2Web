@@ -1,0 +1,9 @@
+{
+  "command": [
+    "C:\\Users\\yjche/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "paper_evidence/r14/T3_units/measure.py"
+  ],
+  "exit_code": 0,
+  "seconds": 11.8923777,
+  "wheel": "BFD084EC7CA224FA99939C6BC4E26A2DEF999454E2A61AF46246DAD7086F4A17"
+}

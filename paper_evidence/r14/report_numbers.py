@@ -24,7 +24,7 @@ def collect():
     table(HERE/"field_maxima.csv",maxima)
     old=Path("F:/sim2web_r14_reference/paper_evidence/r13")
     before=read(old/"T9_scale/5M_3_validate.json")
-    after=read(HERE/"candidate/5M/1/validate/validation_summary.json")
+    after=read(HERE/"scale_final/5M/1/validate/validation_summary.json")
     totals=dict(applies_to="A–H, additional G plate and five-stage package",source_aligned_tuples=sum(x["tuple_count"] for x in validations),exact_mismatches=sum(x["mismatches"] for x in validations),max_ratio={c:max(x["relative_error"] for x in rows if x["category"]==c) for c in set(x["category"] for x in rows)},above_1e5=[dict(case=x["case"],stage=x["stage"],field=x["field"],ratio=x["relative_error"]) for x in rows if x["relative_error"]>1e-5],max_section_displacement_error=max(x["max_abs_error"] for x in rows if x["category"]=="section_interpolation" and x["field"] in ("X_Disp","Y_Disp","Z_Disp","TotalDisplacement") and x["case"] in "ABCDEF"),five_million=dict(before_exit=before["exit_code"],after_failures=after["failures"]))
     save(HERE/"precision_summary.json",totals)
     web=HERE/"web"
