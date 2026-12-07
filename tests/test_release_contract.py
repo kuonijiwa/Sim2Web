@@ -110,3 +110,12 @@ def test_partial_contact_keeps_face_with_exposed_border():
     outer, _, removed = split_internal_faces(solid.extract_surface(), solid)
     # The small face is covered; the large one has a narrow exposed rim.
     assert removed == 1 and outer.n_cells == 11
+
+
+def test_thin_cell_cannot_fill_its_own_uncovered_rim():
+    thin = pv.ImageData(dimensions=(2, 2, 2), spacing=(1e-4, 1, 1)).cast_to_unstructured_grid()
+    adjacent = pv.ImageData(dimensions=(2, 2, 2), origin=(1e-4, .01, .01),
+                            spacing=(1, .98, .98)).cast_to_unstructured_grid()
+    solid = pv.merge([thin, adjacent], merge_points=False)
+    outer, _, removed = split_internal_faces(solid.extract_surface(), solid, gap_tolerance=.001)
+    assert removed == 1 and outer.n_cells == 11
