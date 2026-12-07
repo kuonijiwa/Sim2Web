@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "validate",
+    "F:\\sim2web_r13_measurements\\scale\\smoke\\case.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\smoke\\site",
+    "--out",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\paper_evidence\\r14\\preflight\\smoke\\1\\validate"
+  ],
+  "exit_code": 0,
+  "seconds": 1.5282564999070019
+}

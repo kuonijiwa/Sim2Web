@@ -1,0 +1,138 @@
+{
+  "settings": [
+    {
+      "setting": "description",
+      "before": "",
+      "after": "Circular deep pit (about 32 m wide, floor at z = -57.5 m) in a 150 m x 150 m x 111 m domain. The excavated zones were deleted before export, so the model contains no void cells; the pit walls and floor are found as the boundary of the retained solid that does not lie on the box faces of the domain."
+    },
+    {
+      "setting": "fields.categories[0].label",
+      "before": "Group Slot : Default",
+      "after": "Group"
+    },
+    {
+      "setting": "fields.categories[0].labels.Boundary1",
+      "before": null,
+      "after": "Boundary1"
+    },
+    {
+      "setting": "fields.categories[0].labels.None",
+      "before": null,
+      "after": "Unassigned (None)"
+    },
+    {
+      "setting": "fields.stress.sign_convention",
+      "before": "tension positive",
+      "after": "FLAC3D convention: tension positive, compression negative"
+    },
+    {
+      "setting": "geometry.excavation.enabled",
+      "before": false,
+      "after": true
+    },
+    {
+      "setting": "geometry.excavation.strategy",
+      "before": "labels_then_stress",
+      "after": "removed_zones"
+    },
+    {
+      "setting": "input.stages[0].name",
+      "before": "",
+      "after": "EXC12_dis"
+    },
+    {
+      "setting": "sections.positions.x",
+      "before": null,
+      "after": [
+        -14.942,
+        -13.743,
+        0.0,
+        13.743,
+        14.942
+      ]
+    },
+    {
+      "setting": "sections.positions.y",
+      "before": null,
+      "after": [
+        0.0
+      ]
+    },
+    {
+      "setting": "sections.positions.z",
+      "before": null,
+      "after": [
+        -57.5003,
+        -6.0003,
+        -3.5001,
+        1.4999,
+        6.4999
+      ]
+    },
+    {
+      "setting": "sections.preserve_discontinuities",
+      "before": false,
+      "after": true
+    },
+    {
+      "setting": "sections.spacing",
+      "before": 10.0,
+      "after": 4.0
+    },
+    {
+      "setting": "solver",
+      "before": "",
+      "after": "FLAC3D"
+    },
+    {
+      "setting": "title",
+      "before": "EXC12_dis",
+      "after": "Case D: FLAC3D excavation pit"
+    },
+    {
+      "setting": "viewer.default_axis",
+      "before": "",
+      "after": "x"
+    },
+    {
+      "setting": "viewer.default_field",
+      "before": "",
+      "after": "TotalDisplacement"
+    },
+    {
+      "setting": "viewer.range_mode",
+      "before": "full",
+      "after": "p5_p95"
+    },
+    {
+      "setting": "viewer.subtitle",
+      "before": "",
+      "after": "Ground surface, pit walls and floor, sections"
+    }
+  ],
+  "actions": [
+    "Open VTU in inspect",
+    "Save draft",
+    "Set description",
+    "Set fields.categories[0].label",
+    "Set fields.categories[0].labels.Boundary1",
+    "Set fields.categories[0].labels.None",
+    "Set fields.stress.sign_convention",
+    "Set geometry.excavation.enabled",
+    "Set geometry.excavation.strategy",
+    "Set input.stages[0].name",
+    "Set sections.positions.x",
+    "Set sections.positions.y",
+    "Set sections.positions.z",
+    "Set sections.preserve_discontinuities",
+    "Set sections.spacing",
+    "Set solver",
+    "Set title",
+    "Set viewer.default_axis",
+    "Set viewer.default_field",
+    "Set viewer.range_mode",
+    "Set viewer.subtitle",
+    "Run build",
+    "Run full validate"
+  ]
+}

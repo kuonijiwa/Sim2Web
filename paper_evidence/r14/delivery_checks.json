@@ -1,0 +1,38 @@
+{
+  "measurement_commands": 75,
+  "builds": 30,
+  "full_validations": 30,
+  "sampled_validations": 15,
+  "archive_doi": "10.5281/zenodo.24939556",
+  "source_hashes_verified": 9,
+  "browser_checks": 630,
+  "figures": {
+    "Fig3": {
+      "pixels": [
+        3898,
+        2725
+      ],
+      "png_bytes": 1145614,
+      "tif_bytes": 2072596,
+      "sha256": "d5db19c48f4e1b36aa1756b2cce48a8cd33b32bf5787e26562f54db2cde0e931"
+    },
+    "Fig4": {
+      "pixels": [
+        3898,
+        3784
+      ],
+      "png_bytes": 1665651,
+      "tif_bytes": 3022916,
+      "sha256": "695ed2ecbdae67a0aef367b3c9b31a06dabdcf1182fce347a783c1cd6625edfb"
+    },
+    "Fig6": {
+      "pixels": [
+        3898,
+        2651
+      ],
+      "png_bytes": 6481842,
+      "tif_bytes": 5142900,
+      "sha256": "8e1c920541867c8622aa9a2cbdc3b1cfa257ed098e750f4a6f1d0c29ec0b3ac8"
+    }
+  }
+}

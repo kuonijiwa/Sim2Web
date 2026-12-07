@@ -1,0 +1,6447 @@
+{
+  "site": "F:\\sim2web_r14_measurements\\B\\site",
+  "gzip": false,
+  "host": {
+    "platform": "win32 10.0.26300",
+    "cpus": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "cores": 12,
+    "memoryGiB": 15.8
+  },
+  "runs": [
+    {
+      "run": 1,
+      "browser": "161.0.8198.0",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "navigationToFirstImageMs": 1183.1000001430511,
+      "indexToFirstImageMs": 774,
+      "wallClockMs": 1200,
+      "startupBytes": 5521521,
+      "startupFiles": [
+        {
+          "file": "model_cache/exac_23/excavation_surface.vtp",
+          "bytes": 1168346,
+          "fetchMs": 61.3,
+          "parseMs": 116.1
+        },
+        {
+          "file": "model_cache/exac_23/sections/slice_y_-185.vtp",
+          "bytes": 511749,
+          "fetchMs": 177.9,
+          "parseMs": 26.2
+        },
+        {
+          "file": "model_cache/exac_23/exterior_surface.vtp",
+          "bytes": 3841426,
+          "fetchMs": 205.2,
+          "parseMs": 165.5
+        }
+      ],
+      "serverBytesAtStartup": 7087474,
+      "heapAfterStartupMiB": 8.9,
+      "sectionSwitches": [
+        {
+          "axis": "x",
+          "value": 174,
+          "ms": 30.4,
+          "cached": false,
+          "bytes": 122229
+        },
+        {
+          "axis": "x",
+          "value": 234,
+          "ms": 38,
+          "cached": false,
+          "bytes": 435141
+        },
+        {
+          "axis": "x",
+          "value": 294,
+          "ms": 64.2,
+          "cached": false,
+          "bytes": 488061
+        },
+        {
+          "axis": "x",
+          "value": 354,
+          "ms": 40,
+          "cached": false,
+          "bytes": 646781
+        },
+        {
+          "axis": "x",
+          "value": 414,
+          "ms": 65.1,
+          "cached": false,
+          "bytes": 692557
+        },
+        {
+          "axis": "x",
+          "value": 464,
+          "ms": 39.6,
+          "cached": false,
+          "bytes": 642937
+        },
+        {
+          "axis": "x",
+          "value": 524,
+          "ms": 68.4,
+          "cached": false,
+          "bytes": 580005
+        },
+        {
+          "axis": "x",
+          "value": 584,
+          "ms": 37,
+          "cached": false,
+          "bytes": 514077
+        },
+        {
+          "axis": "x",
+          "value": 644,
+          "ms": 38.6,
+          "cached": false,
+          "bytes": 408653
+        },
+        {
+          "axis": "x",
+          "value": 704,
+          "ms": 26.3,
+          "cached": false,
+          "bytes": 358861
+        },
+        {
+          "axis": "y",
+          "value": -515,
+          "ms": 26.3,
+          "cached": false,
+          "bytes": 198865
+        },
+        {
+          "axis": "y",
+          "value": -445,
+          "ms": 27.2,
+          "cached": false,
+          "bytes": 298149
+        },
+        {
+          "axis": "y",
+          "value": -365,
+          "ms": 26.6,
+          "cached": false,
+          "bytes": 309237
+        },
+        {
+          "axis": "y",
+          "value": -295,
+          "ms": 38.2,
+          "cached": false,
+          "bytes": 488001
+        },
+        {
+          "axis": "y",
+          "value": -215,
+          "ms": 36.2,
+          "cached": false,
+          "bytes": 457149
+        },
+        {
+          "axis": "y",
+          "value": -145,
+          "ms": 43.6,
+          "cached": false,
+          "bytes": 481193
+        },
+        {
+          "axis": "y",
+          "value": -65,
+          "ms": 38.4,
+          "cached": false,
+          "bytes": 377533
+        },
+        {
+          "axis": "y",
+          "value": 5,
+          "ms": 31.4,
+          "cached": false,
+          "bytes": 476989
+        },
+        {
+          "axis": "y",
+          "value": 85,
+          "ms": 32.9,
+          "cached": false,
+          "bytes": 519729
+        },
+        {
+          "axis": "y",
+          "value": 155,
+          "ms": 26.2,
+          "cached": false,
+          "bytes": 357729
+        },
+        {
+          "axis": "z",
+          "value": 387,
+          "ms": 27.9,
+          "cached": false,
+          "bytes": 390089
+        },
+        {
+          "axis": "z",
+          "value": 417,
+          "ms": 29.8,
+          "cached": false,
+          "bytes": 401485
+        },
+        {
+          "axis": "z",
+          "value": 457,
+          "ms": 72.5,
+          "cached": false,
+          "bytes": 1252553
+        },
+        {
+          "axis": "z",
+          "value": 487,
+          "ms": 79.2,
+          "cached": false,
+          "bytes": 1413213
+        },
+        {
+          "axis": "z",
+          "value": 527,
+          "ms": 86.5,
+          "cached": false,
+          "bytes": 1342709
+        },
+        {
+          "axis": "z",
+          "value": 557,
+          "ms": 73.4,
+          "cached": false,
+          "bytes": 983593
+        },
+        {
+          "axis": "z",
+          "value": 597,
+          "ms": 40.1,
+          "cached": false,
+          "bytes": 668313
+        },
+        {
+          "axis": "z",
+          "value": 627,
+          "ms": 65.2,
+          "cached": false,
+          "bytes": 722037
+        },
+        {
+          "axis": "z",
+          "value": 667,
+          "ms": 28.6,
+          "cached": false,
+          "bytes": 129405
+        },
+        {
+          "axis": "z",
+          "value": 697,
+          "ms": 29,
+          "cached": false,
+          "bytes": 13497
+        }
+      ],
+      "verification": [
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1145427.25,
+            -4168.892578125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 1213,
+          "cells": 1152,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 6,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 6,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1504754.875,
+            119617.4921875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4057,
+          "cells": 4526,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 6,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 12,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 12,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1966717.625,
+            119932.71875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4529,
+          "cells": 5020,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 12,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2126215.25,
+            119977.921875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 5920,
+          "cells": 6727,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 24,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 24,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2532884.5,
+            120000
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 6373,
+          "cells": 7184,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 24,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 29,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 29,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2818472.25,
+            119821.8984375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 5906,
+          "cells": 6650,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 29,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 35,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 35,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3156717,
+            29773.078125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 5359,
+          "cells": 5937,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 35,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3394758.5,
+            29618.671875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4774,
+          "cells": 5211,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 47,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 47,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3631686.25,
+            29462.2890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 3838,
+          "cells": 4102,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 47,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 53,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 53,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            29948.923828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 3544,
+          "cells": 3516,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 53,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3163242.75,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 1988,
+          "cells": 1912,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 7,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 7,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3332474.25,
+            119638.703125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 2788,
+          "cells": 3010,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 7,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 15,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 15,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3472934.75,
+            29751.615234375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 2912,
+          "cells": 3147,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 15,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 22,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 22,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3454259.75,
+            102440.75
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4473,
+          "cells": 5056,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 22,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 30,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 30,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3291820,
+            91922.3203125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4174,
+          "cells": 4693,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 30,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3513306.25,
+            55241.20703125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4453,
+          "cells": 4899,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 45,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 45,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3548332.5,
+            119952.875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 3515,
+          "cells": 3817,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 45,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 52,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 52,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3805981.5,
+            119778.3984375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4409,
+          "cells": 4886,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 52,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 60,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 60,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3751010.75,
+            112855.1328125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4791,
+          "cells": 5349,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 60,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 67,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 67,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            103584.78125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 3410,
+          "cells": 3566,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 67,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3808401,
+            -973604.6875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4109,
+          "cells": 3967,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3291103.75,
+            -616608.625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4133,
+          "cells": 4014,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2758251,
+            -71589.3984375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11857,
+          "cells": 13139,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2365699.75,
+            119812.3984375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 13062,
+          "cells": 14893,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1836976.5,
+            119981.9921875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 12544,
+          "cells": 13887,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1552571,
+            119857.234375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 9199,
+          "cells": 10102,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1008509.6875,
+            80000
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 6175,
+          "cells": 6884,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -661086.5,
+            29909.216796875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 6602,
+          "cells": 7453,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -207966.953125,
+            29586.08203125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 1214,
+          "cells": 1209,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -17046.73828125,
+            28915.466796875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 73,
+          "cells": 59,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        }
+      ],
+      "errors": [],
+      "heapAfterSweepMiB": 14.7,
+      "frameRate": {
+        "frames": 120,
+        "seconds": 1.9926999998092652,
+        "fps": 60.2198022840799
+      },
+      "sectionSwitchMedianMs": 38.2,
+      "sectionSwitchMaxMs": 86.5,
+      "verificationPassed": true
+    },
+    {
+      "run": 2,
+      "browser": "161.0.8198.0",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "navigationToFirstImageMs": 1045.2999999523163,
+      "indexToFirstImageMs": 821.0999999046326,
+      "wallClockMs": 1069,
+      "startupBytes": 5521521,
+      "startupFiles": [
+        {
+          "file": "model_cache/exac_23/sections/slice_y_-185.vtp",
+          "bytes": 511749,
+          "fetchMs": 63.4,
+          "parseMs": 83.2
+        },
+        {
+          "file": "model_cache/exac_23/excavation_surface.vtp",
+          "bytes": 1168346,
+          "fetchMs": 148.3,
+          "parseMs": 89.9
+        },
+        {
+          "file": "model_cache/exac_23/exterior_surface.vtp",
+          "bytes": 3841426,
+          "fetchMs": 239.5,
+          "parseMs": 171.7
+        }
+      ],
+      "serverBytesAtStartup": 7087474,
+      "heapAfterStartupMiB": 11.5,
+      "sectionSwitches": [
+        {
+          "axis": "x",
+          "value": 174,
+          "ms": 21,
+          "cached": false,
+          "bytes": 122229
+        },
+        {
+          "axis": "x",
+          "value": 234,
+          "ms": 38.3,
+          "cached": false,
+          "bytes": 435141
+        },
+        {
+          "axis": "x",
+          "value": 294,
+          "ms": 38.5,
+          "cached": false,
+          "bytes": 488061
+        },
+        {
+          "axis": "x",
+          "value": 354,
+          "ms": 44.7,
+          "cached": false,
+          "bytes": 646781
+        },
+        {
+          "axis": "x",
+          "value": 414,
+          "ms": 71.4,
+          "cached": false,
+          "bytes": 692557
+        },
+        {
+          "axis": "x",
+          "value": 464,
+          "ms": 79.9,
+          "cached": false,
+          "bytes": 642937
+        },
+        {
+          "axis": "x",
+          "value": 524,
+          "ms": 40.8,
+          "cached": false,
+          "bytes": 580005
+        },
+        {
+          "axis": "x",
+          "value": 584,
+          "ms": 66.1,
+          "cached": false,
+          "bytes": 514077
+        },
+        {
+          "axis": "x",
+          "value": 644,
+          "ms": 29.5,
+          "cached": false,
+          "bytes": 408653
+        },
+        {
+          "axis": "x",
+          "value": 704,
+          "ms": 45.8,
+          "cached": false,
+          "bytes": 358861
+        },
+        {
+          "axis": "y",
+          "value": -515,
+          "ms": 25.3,
+          "cached": false,
+          "bytes": 198865
+        },
+        {
+          "axis": "y",
+          "value": -445,
+          "ms": 28.5,
+          "cached": false,
+          "bytes": 298149
+        },
+        {
+          "axis": "y",
+          "value": -365,
+          "ms": 28.3,
+          "cached": false,
+          "bytes": 309237
+        },
+        {
+          "axis": "y",
+          "value": -295,
+          "ms": 32.1,
+          "cached": false,
+          "bytes": 488001
+        },
+        {
+          "axis": "y",
+          "value": -215,
+          "ms": 36.3,
+          "cached": false,
+          "bytes": 457149
+        },
+        {
+          "axis": "y",
+          "value": -145,
+          "ms": 60.6,
+          "cached": false,
+          "bytes": 481193
+        },
+        {
+          "axis": "y",
+          "value": -65,
+          "ms": 30,
+          "cached": false,
+          "bytes": 377533
+        },
+        {
+          "axis": "y",
+          "value": 5,
+          "ms": 41.9,
+          "cached": false,
+          "bytes": 476989
+        },
+        {
+          "axis": "y",
+          "value": 85,
+          "ms": 37.7,
+          "cached": false,
+          "bytes": 519729
+        },
+        {
+          "axis": "y",
+          "value": 155,
+          "ms": 34.3,
+          "cached": false,
+          "bytes": 357729
+        },
+        {
+          "axis": "z",
+          "value": 387,
+          "ms": 29,
+          "cached": false,
+          "bytes": 390089
+        },
+        {
+          "axis": "z",
+          "value": 417,
+          "ms": 31.2,
+          "cached": false,
+          "bytes": 401485
+        },
+        {
+          "axis": "z",
+          "value": 457,
+          "ms": 73.7,
+          "cached": false,
+          "bytes": 1252553
+        },
+        {
+          "axis": "z",
+          "value": 487,
+          "ms": 78.1,
+          "cached": false,
+          "bytes": 1413213
+        },
+        {
+          "axis": "z",
+          "value": 527,
+          "ms": 74.7,
+          "cached": false,
+          "bytes": 1342709
+        },
+        {
+          "axis": "z",
+          "value": 557,
+          "ms": 73.1,
+          "cached": false,
+          "bytes": 983593
+        },
+        {
+          "axis": "z",
+          "value": 597,
+          "ms": 39.2,
+          "cached": false,
+          "bytes": 668313
+        },
+        {
+          "axis": "z",
+          "value": 627,
+          "ms": 69.3,
+          "cached": false,
+          "bytes": 722037
+        },
+        {
+          "axis": "z",
+          "value": 667,
+          "ms": 29.4,
+          "cached": false,
+          "bytes": 129405
+        },
+        {
+          "axis": "z",
+          "value": 697,
+          "ms": 26.6,
+          "cached": false,
+          "bytes": 13497
+        }
+      ],
+      "verification": [
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1145427.25,
+            -4168.892578125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 1213,
+          "cells": 1152,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 6,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1504754.875,
+            119617.4921875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4057,
+          "cells": 4526,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 6,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 6,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 12,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1966717.625,
+            119932.71875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4529,
+          "cells": 5020,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 12,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 12,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2126215.25,
+            119977.921875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 5920,
+          "cells": 6727,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 24,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2532884.5,
+            120000
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 6373,
+          "cells": 7184,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 24,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 24,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 29,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2818472.25,
+            119821.8984375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 5906,
+          "cells": 6650,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 29,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 29,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 35,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3156717,
+            29773.078125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 5359,
+          "cells": 5937,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 35,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 35,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3394758.5,
+            29618.671875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4774,
+          "cells": 5211,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 47,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3631686.25,
+            29462.2890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 3838,
+          "cells": 4102,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 47,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 47,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 53,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            29948.923828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 3544,
+          "cells": 3516,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 53,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 53,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3163242.75,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 1988,
+          "cells": 1912,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 7,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3332474.25,
+            119638.703125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 2788,
+          "cells": 3010,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 7,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 7,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 15,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3472934.75,
+            29751.615234375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 2912,
+          "cells": 3147,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 15,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 15,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 22,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3454259.75,
+            102440.75
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4473,
+          "cells": 5056,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 22,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 22,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 30,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3291820,
+            91922.3203125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4174,
+          "cells": 4693,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 30,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 30,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3513306.25,
+            55241.20703125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4453,
+          "cells": 4899,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 45,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3548332.5,
+            119952.875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 3515,
+          "cells": 3817,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 45,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 45,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 52,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3805981.5,
+            119778.3984375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4409,
+          "cells": 4886,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 52,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 52,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 60,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3751010.75,
+            112855.1328125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4791,
+          "cells": 5349,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 60,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 60,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 67,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            103584.78125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 3410,
+          "cells": 3566,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 67,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 67,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3808401,
+            -973604.6875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4109,
+          "cells": 3967,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3291103.75,
+            -616608.625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4133,
+          "cells": 4014,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2758251,
+            -71589.3984375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11857,
+          "cells": 13139,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2365699.75,
+            119812.3984375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 13062,
+          "cells": 14893,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1836976.5,
+            119981.9921875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 12544,
+          "cells": 13887,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1552571,
+            119857.234375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 9199,
+          "cells": 10102,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1008509.6875,
+            80000
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 6175,
+          "cells": 6884,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -661086.5,
+            29909.216796875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 6602,
+          "cells": 7453,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -207966.953125,
+            29586.08203125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 1214,
+          "cells": 1209,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -17046.73828125,
+            28915.466796875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 73,
+          "cells": 59,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        }
+      ],
+      "errors": [],
+      "heapAfterSweepMiB": 16.5,
+      "frameRate": {
+        "frames": 120,
+        "seconds": 1.9933000001907348,
+        "fps": 60.201675607544
+      },
+      "sectionSwitchMedianMs": 38.5,
+      "sectionSwitchMaxMs": 79.9,
+      "verificationPassed": true
+    },
+    {
+      "run": 3,
+      "browser": "161.0.8198.0",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "navigationToFirstImageMs": 1120.9000000953674,
+      "indexToFirstImageMs": 874.1000001430511,
+      "wallClockMs": 1139,
+      "startupBytes": 5521521,
+      "startupFiles": [
+        {
+          "file": "model_cache/exac_23/excavation_surface.vtp",
+          "bytes": 1168346,
+          "fetchMs": 53.7,
+          "parseMs": 179.3
+        },
+        {
+          "file": "model_cache/exac_23/sections/slice_y_-185.vtp",
+          "bytes": 511749,
+          "fetchMs": 234.7,
+          "parseMs": 30.7
+        },
+        {
+          "file": "model_cache/exac_23/exterior_surface.vtp",
+          "bytes": 3841426,
+          "fetchMs": 266.8,
+          "parseMs": 177.3
+        }
+      ],
+      "serverBytesAtStartup": 7087474,
+      "heapAfterStartupMiB": 9.7,
+      "sectionSwitches": [
+        {
+          "axis": "x",
+          "value": 174,
+          "ms": 22.9,
+          "cached": false,
+          "bytes": 122229
+        },
+        {
+          "axis": "x",
+          "value": 234,
+          "ms": 41,
+          "cached": false,
+          "bytes": 435141
+        },
+        {
+          "axis": "x",
+          "value": 294,
+          "ms": 47.6,
+          "cached": false,
+          "bytes": 488061
+        },
+        {
+          "axis": "x",
+          "value": 354,
+          "ms": 71.5,
+          "cached": false,
+          "bytes": 646781
+        },
+        {
+          "axis": "x",
+          "value": 414,
+          "ms": 47.4,
+          "cached": false,
+          "bytes": 692557
+        },
+        {
+          "axis": "x",
+          "value": 464,
+          "ms": 43.6,
+          "cached": false,
+          "bytes": 642937
+        },
+        {
+          "axis": "x",
+          "value": 524,
+          "ms": 37.5,
+          "cached": false,
+          "bytes": 580005
+        },
+        {
+          "axis": "x",
+          "value": 584,
+          "ms": 38.8,
+          "cached": false,
+          "bytes": 514077
+        },
+        {
+          "axis": "x",
+          "value": 644,
+          "ms": 28,
+          "cached": false,
+          "bytes": 408653
+        },
+        {
+          "axis": "x",
+          "value": 704,
+          "ms": 27.5,
+          "cached": false,
+          "bytes": 358861
+        },
+        {
+          "axis": "y",
+          "value": -515,
+          "ms": 26.4,
+          "cached": false,
+          "bytes": 198865
+        },
+        {
+          "axis": "y",
+          "value": -445,
+          "ms": 29.6,
+          "cached": false,
+          "bytes": 298149
+        },
+        {
+          "axis": "y",
+          "value": -365,
+          "ms": 28.9,
+          "cached": false,
+          "bytes": 309237
+        },
+        {
+          "axis": "y",
+          "value": -295,
+          "ms": 30,
+          "cached": false,
+          "bytes": 488001
+        },
+        {
+          "axis": "y",
+          "value": -215,
+          "ms": 34.7,
+          "cached": false,
+          "bytes": 457149
+        },
+        {
+          "axis": "y",
+          "value": -145,
+          "ms": 38.3,
+          "cached": false,
+          "bytes": 481193
+        },
+        {
+          "axis": "y",
+          "value": -65,
+          "ms": 27.5,
+          "cached": false,
+          "bytes": 377533
+        },
+        {
+          "axis": "y",
+          "value": 5,
+          "ms": 32.1,
+          "cached": false,
+          "bytes": 476989
+        },
+        {
+          "axis": "y",
+          "value": 85,
+          "ms": 33.8,
+          "cached": false,
+          "bytes": 519729
+        },
+        {
+          "axis": "y",
+          "value": 155,
+          "ms": 32.1,
+          "cached": false,
+          "bytes": 357729
+        },
+        {
+          "axis": "z",
+          "value": 387,
+          "ms": 28.6,
+          "cached": false,
+          "bytes": 390089
+        },
+        {
+          "axis": "z",
+          "value": 417,
+          "ms": 31.1,
+          "cached": false,
+          "bytes": 401485
+        },
+        {
+          "axis": "z",
+          "value": 457,
+          "ms": 73.7,
+          "cached": false,
+          "bytes": 1252553
+        },
+        {
+          "axis": "z",
+          "value": 487,
+          "ms": 74,
+          "cached": false,
+          "bytes": 1413213
+        },
+        {
+          "axis": "z",
+          "value": 527,
+          "ms": 79.2,
+          "cached": false,
+          "bytes": 1342709
+        },
+        {
+          "axis": "z",
+          "value": 557,
+          "ms": 53.1,
+          "cached": false,
+          "bytes": 983593
+        },
+        {
+          "axis": "z",
+          "value": 597,
+          "ms": 68.9,
+          "cached": false,
+          "bytes": 668313
+        },
+        {
+          "axis": "z",
+          "value": 627,
+          "ms": 43.1,
+          "cached": false,
+          "bytes": 722037
+        },
+        {
+          "axis": "z",
+          "value": 667,
+          "ms": 31.4,
+          "cached": false,
+          "bytes": 129405
+        },
+        {
+          "axis": "z",
+          "value": 697,
+          "ms": 29.6,
+          "cached": false,
+          "bytes": 13497
+        }
+      ],
+      "verification": [
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1145427.25,
+            -4168.892578125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 1213,
+          "cells": 1152,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 6,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 6,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1504754.875,
+            119617.4921875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4057,
+          "cells": 4526,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 6,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 12,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 12,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1966717.625,
+            119932.71875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4529,
+          "cells": 5020,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 12,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2126215.25,
+            119977.921875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 5920,
+          "cells": 6727,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 24,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 24,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2532884.5,
+            120000
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 6373,
+          "cells": 7184,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 24,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 29,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 29,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2818472.25,
+            119821.8984375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 5906,
+          "cells": 6650,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 29,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 35,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 35,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3156717,
+            29773.078125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 5359,
+          "cells": 5937,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 35,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3394758.5,
+            29618.671875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4774,
+          "cells": 5211,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 47,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 47,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3631686.25,
+            29462.2890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 3838,
+          "cells": 4102,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 47,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 53,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 53,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            29948.923828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 3544,
+          "cells": 3516,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 53,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3163242.75,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 1988,
+          "cells": 1912,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 7,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 7,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3332474.25,
+            119638.703125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 2788,
+          "cells": 3010,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 7,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 15,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 15,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3472934.75,
+            29751.615234375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 2912,
+          "cells": 3147,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 15,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 22,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 22,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3454259.75,
+            102440.75
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4473,
+          "cells": 5056,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 22,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 30,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 30,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3291820,
+            91922.3203125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4174,
+          "cells": 4693,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 30,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3513306.25,
+            55241.20703125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4453,
+          "cells": 4899,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 45,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 45,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3548332.5,
+            119952.875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 3515,
+          "cells": 3817,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 45,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 52,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 52,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3805981.5,
+            119778.3984375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4409,
+          "cells": 4886,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 52,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 60,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 60,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3751010.75,
+            112855.1328125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4791,
+          "cells": 5349,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 60,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 67,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 67,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            103584.78125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 3410,
+          "cells": 3566,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 67,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3808401,
+            -973604.6875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4109,
+          "cells": 3967,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3291103.75,
+            -616608.625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 4133,
+          "cells": 4014,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2758251,
+            -71589.3984375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11857,
+          "cells": 13139,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -2365699.75,
+            119812.3984375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 13062,
+          "cells": 14893,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1836976.5,
+            119981.9921875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 12544,
+          "cells": 13887,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1552571,
+            119857.234375
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 9199,
+          "cells": 10102,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -1008509.6875,
+            80000
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 6175,
+          "cells": 6884,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -661086.5,
+            29909.216796875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 6602,
+          "cells": 7453,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -207966.953125,
+            29586.08203125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 1214,
+          "cells": 1209,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -541425.5625,
+            119927.890625
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 11036,
+          "cells": 11131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -17046.73828125,
+            28915.466796875
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 73,
+          "cells": 59,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "Stress_Max_Principal",
+          "association": "cell",
+          "arrayFound": true,
+          "dataRange": [
+            -3899464.5,
+            119999.3828125
+          ],
+          "lutRange": [
+            -1990911.875,
+            20460.05072300307
+          ],
+          "points": 37898,
+          "cells": 38789,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        }
+      ],
+      "errors": [],
+      "heapAfterSweepMiB": 16.6,
+      "frameRate": {
+        "frames": 120,
+        "seconds": 1.994,
+        "fps": 60.18054162487462
+      },
+      "sectionSwitchMedianMs": 34.7,
+      "sectionSwitchMaxMs": 79.2,
+      "verificationPassed": true
+    }
+  ]
+}

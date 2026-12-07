@@ -1,0 +1,19 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "validate",
+    "C:\\swv_r4_20261121\\abaqus\\crankshaft.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\G\\site",
+    "--out",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\paper_evidence\\r14\\candidate\\G\\1\\validate"
+  ],
+  "exit_code": 0,
+  "seconds": 8.301296199904755,
+  "version": "0.2.1",
+  "start_utc": "2026-12-07T12:49:52.058090+00:00",
+  "cpu_busy_percent_before": 47.6,
+  "available_ram_bytes_before": 2973925376
+}

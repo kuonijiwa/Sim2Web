@@ -1,0 +1,99 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\examples\\flac3d_pit_case4\\sim2web.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\D\\site"
+  ],
+  "exit_code": 0,
+  "seconds": 70.00990639999509,
+  "stages": [
+    {
+      "id": "EXC12_dis",
+      "source": {
+        "file": "EXC12_dis.vtu",
+        "sha256": "5accc289db001aef9f82b2da766200fae75f406d564bf1084598d8e5962a1585",
+        "bytes": 102899853,
+        "points": 332510,
+        "cells": 548417
+      },
+      "layers": [
+        {
+          "id": "exterior",
+          "label": "Exterior surface",
+          "kind": "exterior",
+          "role": "primary",
+          "file": "model_cache/EXC12_dis/exterior_surface.vtp",
+          "bytes": 2248234,
+          "sha256": "0ef24f9254d5a0c23c42fa726e076517d95fe664988f08701d480944d79a1436",
+          "points": 22439,
+          "cells": 20294,
+          "point_arrays": [
+            "Source_Point_ID",
+            "Stress_Max_Principal_DisplayOnly",
+            "Stress_Mid_Principal_DisplayOnly",
+            "Stress_Min_Principal_DisplayOnly",
+            "Stress_XX_DisplayOnly",
+            "Stress_YY_DisplayOnly",
+            "Stress_ZZ_DisplayOnly",
+            "TotalDisplacement",
+            "X_Disp",
+            "Y_Disp",
+            "Z_Disp"
+          ],
+          "cell_arrays": [
+            "Group Slot : Default",
+            "Group Slot : Default_ID",
+            "Source_Cell_ID",
+            "Stress_Max_Principal",
+            "Stress_Mid_Principal",
+            "Stress_Min_Principal",
+            "Stress_XX",
+            "Stress_YY",
+            "Stress_ZZ"
+          ]
+        },
+        {
+          "id": "excavation",
+          "label": "Excavation surface",
+          "kind": "excavation",
+          "role": "supplementary",
+          "file": "model_cache/EXC12_dis/excavation_surface.vtp",
+          "bytes": 1785874,
+          "sha256": "53b9359f705143937211f9b9acc3ae46389826af7899b422b7f94633940fde0e",
+          "points": 16878,
+          "cells": 17005,
+          "point_arrays": [
+            "Source_Point_ID",
+            "Stress_Max_Principal_DisplayOnly",
+            "Stress_Mid_Principal_DisplayOnly",
+            "Stress_Min_Principal_DisplayOnly",
+            "Stress_XX_DisplayOnly",
+            "Stress_YY_DisplayOnly",
+            "Stress_ZZ_DisplayOnly",
+            "TotalDisplacement",
+            "X_Disp",
+            "Y_Disp",
+            "Z_Disp"
+          ],
+          "cell_arrays": [
+            "Group Slot : Default",
+            "Group Slot : Default_ID",
+            "Source_Cell_ID",
+            "Stress_Max_Principal",
+            "Stress_Mid_Principal",
+            "Stress_Min_Principal",
+            "Stress_XX",
+            "Stress_YY",
+            "Stress_ZZ"
+          ]
+        }
+      ],
+      "sections": 112
+    }
+  ],
+  "package_bytes": 66179980
+}

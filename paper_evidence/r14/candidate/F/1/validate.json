@@ -1,0 +1,19 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "validate",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\examples\\3dec_slope_case_f\\sim2web.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\F\\site",
+    "--out",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\paper_evidence\\r14\\candidate\\F\\1\\validate"
+  ],
+  "exit_code": 0,
+  "seconds": 237.9564169999212,
+  "version": "0.2.1",
+  "start_utc": "2026-12-07T12:42:29.639173+00:00",
+  "cpu_busy_percent_before": 29.4,
+  "available_ram_bytes_before": 3285090304
+}

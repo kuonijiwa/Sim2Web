@@ -1,0 +1,4 @@
+[slopemodel] files=152 exact arrays=916 (mismatches 0), interpolated arrays=64, max interpolation nRMSE=1.703e-06, failures=0
+Summary: G:\成果\papers\02\SimWebView\paper_evidence\r14\timings\C\1\sample\validation_summary.json
+Pairs:   G:\成果\papers\02\SimWebView\paper_evidence\r14\timings\C\1\sample\validation_pairs.csv
+All checks passed.

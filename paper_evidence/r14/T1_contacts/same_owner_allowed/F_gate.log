@@ -1,0 +1,5 @@
+[kala_final] 442373 points, 393228 cells
+[kala_final] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)
+[kala_final] stress unit MPa: consistent, equivalent unit weight 10.889 kN/m3
+[kala_final] void cells: 0 (disabled)
+[kala_final] connected mesh regions (blocks): 47384

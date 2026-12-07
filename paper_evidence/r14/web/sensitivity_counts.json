@@ -1,0 +1,16 @@
+[
+  {
+    "case": "A",
+    "combinations": 28,
+    "same": 28,
+    "faces": 49677,
+    "area": 31376.719497087186
+  },
+  {
+    "case": "B",
+    "combinations": 28,
+    "same": 28,
+    "faces": 11131,
+    "area": 124208.97522177879
+  }
+]

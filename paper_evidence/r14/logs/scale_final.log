@@ -1,0 +1,6 @@
+smoke 1 build 0 3.0
+smoke 1 validate 0 2.6
+smoke 1 sample 0 2.58
+5M 1 build 0 76.17
+5M 1 validate 0 18.93
+5M 1 sample 0 14.85

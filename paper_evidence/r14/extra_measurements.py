@@ -18,6 +18,9 @@ def sensitivity():
         run([sys.executable,"-m","sim2web","sensitivity",str(config(k)),"--thresholds","1e-10","1e-9","1e-8","1e-7","1e-6","1e-4","1e-2","--tolerances",*tols,"--out",str(out/(k+"_sensitivity.json"))],k+"_sensitivity")
     for k in "CF":
         run([sys.executable,"-m","sim2web","build",str(config(k)),"--no-viewer","--set","sections.enabled=false","--set","geometry.exterior.internal_faces=keep","--set","output.dir="+str(TEMP/k/"generic")],k+"_generic")
+        index=TEMP/k/"generic/model_cache/index.json"
+        if index.is_file():
+            shutil.copy2(index,HERE/"comparison"/(k+"_generic_index.json"))
     run([sys.executable,str(HERE/"comparison/actions.py")],"actions")
     run([sys.executable,str(HERE/"comparison/principal.py")],"principal")
 

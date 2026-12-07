@@ -1,0 +1,6 @@
+[Step_1] 6788 points, 925 cells
+[Step_1] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)
+[Step_1] void cells: 0 (disabled)
+[Step_1] layers: ['exterior'], sections: 52
+Index written to F:\sim2web_r14_measurements\G_plate\site\model_cache\index.json
+Package: F:\sim2web_r14_measurements\G_plate\site

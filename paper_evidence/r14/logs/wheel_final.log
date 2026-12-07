@@ -1,0 +1,22 @@
+Processing g:\成果\papers\02\simwebview
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: sim2web
+  Building wheel for sim2web (pyproject.toml): started
+  Building wheel for sim2web (pyproject.toml): finished with status 'done'
+  Created wheel for sim2web: filename=sim2web-0.2.1-py3-none-any.whl size=490424 sha256=bfd084ec7ca224fa99939c6bc4e26a2def999454e2a61af46246dad7086f4a17
+  Stored in directory: C:\Users\yjche\AppData\Local\Temp\pip-ephem-wheel-cache-p64k9wpo\wheels\05\23\23\33d270742e1487a7614751ebca54bbdf1b3a49bf4dd49ddcd2
+Successfully built sim2web
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\Users\yjche\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe -m pip install --upgrade pip
+Processing f:\sim2web_r14_measurements\release\sim2web-0.2.1-py3-none-any.whl
+Installing collected packages: sim2web
+Successfully installed sim2web-0.2.1
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\Users\yjche\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe -m pip install --upgrade pip

@@ -1,0 +1,153 @@
+{
+  "index": "index.json",
+  "schema": "sim2web-index/2",
+  "stages": {
+    "slopemodel": {
+      "exact_arrays": 916,
+      "exact_tuples": 8293454,
+      "exact_mismatches": 0,
+      "interpolated_arrays": 604,
+      "interpolated_tuples": 6227100,
+      "max_interp_nrmse": 1.7433412646507626e-06,
+      "max_interp_abs_error": {
+        "X_Disp": 1.8125212250698483e-07,
+        "Y_Disp": 1.9128470657172561e-07,
+        "Z_Disp": 2.4486291057680096e-07,
+        "TotalDisplacement": 1.6519034496873235e-07
+      },
+      "unlocated_section_points": 0,
+      "closest_cell_fallback_points": 41,
+      "fallback_max_abs_error": {
+        "X_Disp": 8.731929046699159e-08,
+        "Y_Disp": 5.8901328823038335e-09,
+        "Z_Disp": 4.607551119643633e-08,
+        "TotalDisplacement": 9.87270626657405e-08
+      },
+      "probe_disagreements": 218274,
+      "vertices_on_discontinuities": 22,
+      "cell_restricted_max_abs_error": {
+        "X_Disp": 5.464875604281518e-07,
+        "Y_Disp": 3.116977091046475e-07,
+        "Z_Disp": 6.522102899849357e-07
+      },
+      "max_jump_across_discontinuity": {
+        "X_Disp": 4.5443694399009693e-07,
+        "Y_Disp": 2.515218709040704e-07,
+        "Z_Disp": 3.388473324290029e-07
+      },
+      "magnitude_vs_vector_norm": {
+        "max_abs": 9.607832914676484e-10,
+        "max_relative_to_span": 5.8159653407917076e-08
+      },
+      "files": 152,
+      "max_exact_nrmse_vs_float64": 4.546698080932165e-08,
+      "relative_error_budget": {
+        "limit": 1e-05,
+        "fields": {
+          "direct": {
+            "Stress_XX": {
+              "max_abs_error": 1.5575865717210036e-06,
+              "source_max_abs": 99.72256395340436,
+              "relative_error": 1.5619199005440635e-08,
+              "passed": true
+            },
+            "Stress_YY": {
+              "max_abs_error": 3.1280218593110476e-06,
+              "source_max_abs": 126.36591246774852,
+              "relative_error": 2.4753683950245605e-08,
+              "passed": true
+            },
+            "Stress_ZZ": {
+              "max_abs_error": 5.377812385631842e-06,
+              "source_max_abs": 179.0667320623827,
+              "relative_error": 3.0032448371025926e-08,
+              "passed": true
+            },
+            "X_Disp": {
+              "max_abs_error": 4.642963635087538e-10,
+              "source_max_abs": 0.009245334263023623,
+              "relative_error": 5.021953239329487e-08,
+              "passed": true
+            },
+            "Y_Disp": {
+              "max_abs_error": 4.5831385561689864e-10,
+              "source_max_abs": 0.013225520400655354,
+              "relative_error": 3.4653748339020986e-08,
+              "passed": true
+            },
+            "Z_Disp": {
+              "max_abs_error": 4.6343707864326955e-10,
+              "source_max_abs": 0.013594002027353795,
+              "relative_error": 3.40912909760307e-08,
+              "passed": true
+            }
+          },
+          "derived": {
+            "Stress_Min_Principal": {
+              "max_abs_error": 3.7670331209938013e-06,
+              "source_max_abs": 211.2533999922867,
+              "relative_error": 1.783182245176335e-08,
+              "passed": true
+            },
+            "Stress_Mid_Principal": {
+              "max_abs_error": 2.7143827736608728e-06,
+              "source_max_abs": 117.84453091262496,
+              "relative_error": 2.3033591399107302e-08,
+              "passed": true
+            },
+            "Stress_Max_Principal": {
+              "max_abs_error": 3.1846555259562592e-06,
+              "source_max_abs": 68.10434404434838,
+              "relative_error": 4.6761415452184166e-08,
+              "passed": true
+            },
+            "TotalDisplacement": {
+              "max_abs_error": 4.6532238132113157e-10,
+              "source_max_abs": 0.016519756139689448,
+              "relative_error": 2.816763016272219e-08,
+              "passed": true
+            }
+          },
+          "section_interpolation": {
+            "X_Disp": {
+              "max_abs_error": 5.464875604281518e-07,
+              "source_max_abs": 0.009245334263023623,
+              "relative_error": 5.910955135649437e-05,
+              "passed": false
+            },
+            "Y_Disp": {
+              "max_abs_error": 3.116977091046475e-07,
+              "source_max_abs": 0.013225520400655354,
+              "relative_error": 2.3567897493788008e-05,
+              "passed": false
+            },
+            "Z_Disp": {
+              "max_abs_error": 6.522102899849357e-07,
+              "source_max_abs": 0.013594002027353795,
+              "relative_error": 4.7977798493229645e-05,
+              "passed": false
+            },
+            "TotalDisplacement": {
+              "max_abs_error": 5.997526929691493e-07,
+              "source_max_abs": 0.016519756139689448,
+              "relative_error": 3.630517835116324e-05,
+              "passed": false
+            }
+          }
+        }
+      },
+      "failures": [
+        "section_interpolation: X_Disp relative error 5.910955135649437e-05 exceeds budget 1e-05",
+        "section_interpolation: Y_Disp relative error 2.3567897493788008e-05 exceeds budget 1e-05",
+        "section_interpolation: Z_Disp relative error 4.7977798493229645e-05 exceeds budget 1e-05",
+        "section_interpolation: TotalDisplacement relative error 3.630517835116324e-05 exceeds budget 1e-05"
+      ]
+    }
+  },
+  "failures": [
+    "slopemodel: section_interpolation: X_Disp relative error 5.910955135649437e-05 exceeds budget 1e-05",
+    "slopemodel: section_interpolation: Y_Disp relative error 2.3567897493788008e-05 exceeds budget 1e-05",
+    "slopemodel: section_interpolation: Z_Disp relative error 4.7977798493229645e-05 exceeds budget 1e-05",
+    "slopemodel: section_interpolation: TotalDisplacement relative error 3.630517835116324e-05 exceeds budget 1e-05"
+  ]
+}

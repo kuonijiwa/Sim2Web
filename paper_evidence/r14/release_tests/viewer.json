@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "--test",
+    "viewer/tests/lib.test.js"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 0.2621676998678595,
+  "realdata": null,
+  "release_candidate": "de3c9f13c898ea93e57cbfbc68a226ed7ece3078"
+}

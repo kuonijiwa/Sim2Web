@@ -1,0 +1,4 @@
+[final] files=11 exact arrays=74 (mismatches 0), interpolated arrays=12, max interpolation nRMSE=1.966e-08, failures=0
+Summary: G:\成果\papers\02\SimWebView\paper_evidence\r14\final_sample\smoke\1\sample\validation_summary.json
+Pairs:   G:\成果\papers\02\SimWebView\paper_evidence\r14\final_sample\smoke\1\sample\validation_pairs.csv
+All checks passed.

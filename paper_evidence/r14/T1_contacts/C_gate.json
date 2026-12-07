@@ -1,0 +1,41 @@
+{
+  "product_from": "F:\\sim2web_r14_measurements\\release_contract_realdata\\test_current_configuration_val2\\model_cache\\index.json",
+  "produced_by": "tests/test_realdata.py::test_current_configuration_validates",
+  "processing_seconds": 3.589586899848655,
+  "layers": [
+    {
+      "id": "exterior",
+      "label": "Exterior surface",
+      "kind": "exterior",
+      "role": "primary",
+      "file": "model_cache/slopemodel/exterior_surface.vtp",
+      "bytes": 2776257,
+      "sha256": "e6ed3ca8b10a994ff20e701e9303b28a37beb9d2d86b9b78ebd7c46e23519f1c",
+      "points": 37424,
+      "cells": 22399,
+      "point_arrays": [
+        "Source_Point_ID",
+        "Stress_Max_Principal_DisplayOnly",
+        "Stress_Mid_Principal_DisplayOnly",
+        "Stress_Min_Principal_DisplayOnly",
+        "Stress_XX_DisplayOnly",
+        "Stress_YY_DisplayOnly",
+        "Stress_ZZ_DisplayOnly",
+        "TotalDisplacement",
+        "X_Disp",
+        "Y_Disp",
+        "Z_Disp"
+      ],
+      "cell_arrays": [
+        "Material_ID",
+        "Source_Cell_ID",
+        "Stress_Max_Principal",
+        "Stress_Mid_Principal",
+        "Stress_Min_Principal",
+        "Stress_XX",
+        "Stress_YY",
+        "Stress_ZZ"
+      ]
+    }
+  ]
+}

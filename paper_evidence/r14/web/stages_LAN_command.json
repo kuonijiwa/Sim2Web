@@ -1,0 +1,12 @@
+{
+  "command": [
+    "node",
+    "benchmark/r8/stage_benchmark.mjs",
+    "F:\\sim2web_r14_measurements\\stages\\site",
+    "LAN",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\paper_evidence\\r14\\web\\stages_LAN.json",
+    "3"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 11.217094899853691
+}

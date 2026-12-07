@@ -52,6 +52,8 @@ finally:
 base=Path("C:/swv_r4_20261121/pv_baselines_corrected/C/surface.vtp")
 surf=next((TEMP/"C/site/model_cache").rglob("exterior_surface.vtp"))
 run([sys.executable,recipe/"render_case_c.py",base,surf,work/"plots"],"render_c")
+for file,name in [(work/"captures/fig2.json","Fig3_capture.json"),(work/"captures/fig4.json","Fig4_capture.json"),(work/"plots/fig6.json","Fig6_render.json")]:
+    shutil.copy2(file,out/name)
 stats={}
 for folder,names in [("captures",["steps","diagnostics","pit",*["case_"+k for k in "ABCDEF"]]),("plots",["surface_a","surface_b","detail_a","detail_b"])]:
     for name in names:
@@ -72,7 +74,14 @@ if any(stats["case_"+k].get("fraction_gt16",1)>.0001 for k in "ABCDEF"):
     shutil.copy2(work/"delivery/fig4_published_cases.png",out/"Fig4_published_cases.png")
 
 loaded=json.loads((work/"delivery/print_check.json").read_text(encoding="utf8"))["figures"]
-(out/"print_check.json").write_text(json.dumps({f"Fig{dest}":loaded[str(i)] for i,dest in [(2,3),(4,4),(6,6)] if any(out.glob(f"Fig{dest}_*.png"))},indent=2,ensure_ascii=False)+"\n",encoding="utf8")
+proof={}
+for original, dest in [(2,3),(4,4),(6,6)]:
+    file=next(out.glob(f"Fig{dest}_*.png"),None)
+    if file:
+        details=dict(loaded[str(original)],file=file.name,layout_source=f"r11 Fig{original}")
+        assert details["sha256"]==hashlib.sha256(file.read_bytes()).hexdigest()
+        proof[f"Fig{dest}"]=details
+(out/"print_check.json").write_text(json.dumps(proof,indent=2,ensure_ascii=False)+"\n",encoding="utf8")
 
 for png in out.glob("Fig*.png"):
     with Image.open(png) as image:

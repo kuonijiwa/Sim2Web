@@ -1,0 +1,1328 @@
+{
+  "case": "C",
+  "method": "W",
+  "network": "LAN",
+  "requestedColdRuns": 3,
+  "requestedSwitchRepeats": 5,
+  "cold": [
+    {
+      "run": 1,
+      "pageErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "first": {
+        "ms": 1469.2999999523163,
+        "timeOrigin": 1796662592755.3,
+        "ready": [
+          {
+            "at": 1356.2000000476837,
+            "url": "http://127.0.0.1:50127/model_cache/slopemodel/sections/slice_x_810.vtp",
+            "role": "section",
+            "prefetch": false,
+            "cached": false,
+            "bytes": 1188816,
+            "transferBytes": 882199,
+            "fetchMs": 312.2999999523163,
+            "parseMs": 57.200000047683716,
+            "points": 15683,
+            "cells": 12588
+          }
+        ],
+        "events": {
+          "start": 372.7000000476837,
+          "index": 394.09999990463257,
+          "firstRender": 1469.2999999523163
+        },
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "transferAtFirst": {
+        "httpBytes": 3334180,
+        "incomingWsBytes": 0,
+        "outgoingWsBytes": 0
+      },
+      "browserVersion": "161.0.8198.0",
+      "firstMemory": {
+        "chrome_rss": 744398848,
+        "python_rss": 0,
+        "chrome_max_processes": 9,
+        "samples": 21,
+        "server_cpu_s": 0
+      },
+      "firstJsHeap": 10962832,
+      "status": "ok",
+      "memory": {
+        "chrome_rss": 744398848,
+        "python_rss": 0,
+        "chrome_max_processes": 9,
+        "samples": 21,
+        "server_cpu_s": 0
+      },
+      "jsHeapPeak": 10962832,
+      "jsHeapSamples": 11,
+      "wallMs": 2185.5568
+    },
+    {
+      "run": 2,
+      "pageErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "first": {
+        "ms": 988.8999998569489,
+        "timeOrigin": 1796662595128.3,
+        "ready": [
+          {
+            "at": 739.0999999046326,
+            "url": "http://127.0.0.1:50127/model_cache/slopemodel/sections/slice_x_810.vtp",
+            "role": "section",
+            "prefetch": false,
+            "cached": false,
+            "bytes": 1188816,
+            "transferBytes": 882199,
+            "fetchMs": 69.5,
+            "parseMs": 191.89999985694885,
+            "points": 15683,
+            "cells": 12588
+          }
+        ],
+        "events": {
+          "start": 253.79999995231628,
+          "index": 279.5,
+          "firstRender": 988.8999998569489
+        },
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "transferAtFirst": {
+        "httpBytes": 3334180,
+        "incomingWsBytes": 0,
+        "outgoingWsBytes": 0
+      },
+      "browserVersion": "161.0.8198.0",
+      "firstMemory": {
+        "chrome_rss": 689917952,
+        "python_rss": 0,
+        "chrome_max_processes": 9,
+        "samples": 16,
+        "server_cpu_s": 0
+      },
+      "firstJsHeap": 12026108,
+      "status": "ok",
+      "memory": {
+        "chrome_rss": 689917952,
+        "python_rss": 0,
+        "chrome_max_processes": 9,
+        "samples": 16,
+        "server_cpu_s": 0
+      },
+      "jsHeapPeak": 12026108,
+      "jsHeapSamples": 10,
+      "wallMs": 1677.2751999999996
+    },
+    {
+      "run": 3,
+      "pageErrors": [],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "first": {
+        "ms": 1084.0999999046326,
+        "timeOrigin": 1796662597054.5,
+        "ready": [
+          {
+            "at": 841.2999999523163,
+            "url": "http://127.0.0.1:50127/model_cache/slopemodel/sections/slice_x_810.vtp",
+            "role": "section",
+            "prefetch": false,
+            "cached": false,
+            "bytes": 1188816,
+            "transferBytes": 882199,
+            "fetchMs": 59.700000047683716,
+            "parseMs": 136.59999990463257,
+            "points": 15683,
+            "cells": 12588
+          }
+        ],
+        "events": {
+          "start": 351.09999990463257,
+          "index": 408,
+          "firstRender": 1084.0999999046326
+        },
+        "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "transferAtFirst": {
+        "httpBytes": 3334180,
+        "incomingWsBytes": 0,
+        "outgoingWsBytes": 0
+      },
+      "browserVersion": "161.0.8198.0",
+      "firstMemory": {
+        "chrome_rss": 722235392,
+        "python_rss": 0,
+        "chrome_max_processes": 10,
+        "samples": 17,
+        "server_cpu_s": 0
+      },
+      "firstJsHeap": 10077176,
+      "status": "ok",
+      "memory": {
+        "chrome_rss": 821886976,
+        "python_rss": 0,
+        "chrome_max_processes": 10,
+        "samples": 43,
+        "server_cpu_s": 0
+      },
+      "jsHeapPeak": 17386596,
+      "jsHeapSamples": 34,
+      "wallMs": 4416.5311
+    }
+  ],
+  "switches": [
+    {
+      "round": 1,
+      "target": 0,
+      "x": 570,
+      "timing": {
+        "axis": "x",
+        "value": 570,
+        "ms": 28.600000143051147,
+        "cached": true,
+        "bytes": 472264
+      },
+      "externalWallMs": 33.1858000000002,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 1,
+      "target": 1,
+      "x": 630,
+      "timing": {
+        "axis": "x",
+        "value": 630,
+        "ms": 27.899999856948853,
+        "cached": true,
+        "bytes": 609924
+      },
+      "externalWallMs": 31.18369999999959,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 1,
+      "target": 2,
+      "x": 690,
+      "timing": {
+        "axis": "x",
+        "value": 690,
+        "ms": 31.199999809265137,
+        "cached": true,
+        "bytes": 741756
+      },
+      "externalWallMs": 33.06800000000021,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 1,
+      "target": 3,
+      "x": 750,
+      "timing": {
+        "axis": "x",
+        "value": 750,
+        "ms": 31.600000143051147,
+        "cached": true,
+        "bytes": 997512
+      },
+      "externalWallMs": 33.35390000000007,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 1,
+      "target": 4,
+      "x": 810,
+      "timing": {
+        "axis": "x",
+        "value": 810,
+        "ms": 31.600000143051147,
+        "cached": true,
+        "bytes": 1188816
+      },
+      "externalWallMs": 33.1828000000005,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 1,
+      "target": 5,
+      "x": 870,
+      "timing": {
+        "axis": "x",
+        "value": 870,
+        "ms": 31.600000143051147,
+        "cached": true,
+        "bytes": 866360
+      },
+      "externalWallMs": 33.21050000000014,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 1,
+      "target": 6,
+      "x": 930,
+      "timing": {
+        "axis": "x",
+        "value": 930,
+        "ms": 31.90000009536743,
+        "cached": true,
+        "bytes": 771148
+      },
+      "externalWallMs": 33.62880000000041,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 1,
+      "target": 7,
+      "x": 990,
+      "timing": {
+        "axis": "x",
+        "value": 990,
+        "ms": 31.600000143051147,
+        "cached": true,
+        "bytes": 697252
+      },
+      "externalWallMs": 33.281199999999444,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 1,
+      "target": 8,
+      "x": 1050,
+      "timing": {
+        "axis": "x",
+        "value": 1050,
+        "ms": 31.5,
+        "cached": true,
+        "bytes": 608432
+      },
+      "externalWallMs": 33.1277999999993,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 1,
+      "target": 9,
+      "x": 1110,
+      "timing": {
+        "axis": "x",
+        "value": 1110,
+        "ms": 31.700000047683716,
+        "cached": true,
+        "bytes": 506604
+      },
+      "externalWallMs": 33.28830000000016,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 2,
+      "target": 0,
+      "x": 570,
+      "timing": {
+        "axis": "x",
+        "value": 570,
+        "ms": 31.100000143051147,
+        "cached": true,
+        "bytes": 472264
+      },
+      "externalWallMs": 32.973400000000765,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 2,
+      "target": 1,
+      "x": 630,
+      "timing": {
+        "axis": "x",
+        "value": 630,
+        "ms": 30.90000009536743,
+        "cached": true,
+        "bytes": 609924
+      },
+      "externalWallMs": 33.046299999999974,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 2,
+      "target": 2,
+      "x": 690,
+      "timing": {
+        "axis": "x",
+        "value": 690,
+        "ms": 31.799999952316284,
+        "cached": true,
+        "bytes": 741756
+      },
+      "externalWallMs": 33.78009999999995,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 2,
+      "target": 3,
+      "x": 750,
+      "timing": {
+        "axis": "x",
+        "value": 750,
+        "ms": 30.799999952316284,
+        "cached": true,
+        "bytes": 997512
+      },
+      "externalWallMs": 32.681400000000394,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 2,
+      "target": 4,
+      "x": 810,
+      "timing": {
+        "axis": "x",
+        "value": 810,
+        "ms": 32,
+        "cached": true,
+        "bytes": 1188816
+      },
+      "externalWallMs": 33.911699999999655,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 2,
+      "target": 5,
+      "x": 870,
+      "timing": {
+        "axis": "x",
+        "value": 870,
+        "ms": 30.899999856948853,
+        "cached": true,
+        "bytes": 866360
+      },
+      "externalWallMs": 32.562300000000505,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 2,
+      "target": 6,
+      "x": 930,
+      "timing": {
+        "axis": "x",
+        "value": 930,
+        "ms": 31.899999856948853,
+        "cached": true,
+        "bytes": 771148
+      },
+      "externalWallMs": 33.438600000000406,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 2,
+      "target": 7,
+      "x": 990,
+      "timing": {
+        "axis": "x",
+        "value": 990,
+        "ms": 31.799999952316284,
+        "cached": true,
+        "bytes": 697252
+      },
+      "externalWallMs": 33.52210000000014,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 2,
+      "target": 8,
+      "x": 1050,
+      "timing": {
+        "axis": "x",
+        "value": 1050,
+        "ms": 31.40000009536743,
+        "cached": true,
+        "bytes": 608432
+      },
+      "externalWallMs": 33.21349999999984,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 2,
+      "target": 9,
+      "x": 1110,
+      "timing": {
+        "axis": "x",
+        "value": 1110,
+        "ms": 31,
+        "cached": true,
+        "bytes": 506604
+      },
+      "externalWallMs": 33.15520000000015,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 3,
+      "target": 0,
+      "x": 570,
+      "timing": {
+        "axis": "x",
+        "value": 570,
+        "ms": 30.799999952316284,
+        "cached": true,
+        "bytes": 472264
+      },
+      "externalWallMs": 33.42959999999948,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 3,
+      "target": 1,
+      "x": 630,
+      "timing": {
+        "axis": "x",
+        "value": 630,
+        "ms": 31.300000190734863,
+        "cached": true,
+        "bytes": 609924
+      },
+      "externalWallMs": 33.31680000000051,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 3,
+      "target": 2,
+      "x": 690,
+      "timing": {
+        "axis": "x",
+        "value": 690,
+        "ms": 30.799999952316284,
+        "cached": true,
+        "bytes": 741756
+      },
+      "externalWallMs": 33.75869999999941,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 3,
+      "target": 3,
+      "x": 750,
+      "timing": {
+        "axis": "x",
+        "value": 750,
+        "ms": 29.600000143051147,
+        "cached": true,
+        "bytes": 997512
+      },
+      "externalWallMs": 34.49079999999958,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 3,
+      "target": 4,
+      "x": 810,
+      "timing": {
+        "axis": "x",
+        "value": 810,
+        "ms": 27.40000009536743,
+        "cached": true,
+        "bytes": 1188816
+      },
+      "externalWallMs": 31.491800000000694,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 3,
+      "target": 5,
+      "x": 870,
+      "timing": {
+        "axis": "x",
+        "value": 870,
+        "ms": 30.40000009536743,
+        "cached": true,
+        "bytes": 866360
+      },
+      "externalWallMs": 33.965400000000045,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 3,
+      "target": 6,
+      "x": 930,
+      "timing": {
+        "axis": "x",
+        "value": 930,
+        "ms": 29.09999990463257,
+        "cached": true,
+        "bytes": 771148
+      },
+      "externalWallMs": 35.751000000000204,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 3,
+      "target": 7,
+      "x": 990,
+      "timing": {
+        "axis": "x",
+        "value": 990,
+        "ms": 26.90000009536743,
+        "cached": true,
+        "bytes": 697252
+      },
+      "externalWallMs": 30.235199999999168,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 3,
+      "target": 8,
+      "x": 1050,
+      "timing": {
+        "axis": "x",
+        "value": 1050,
+        "ms": 30.09999990463257,
+        "cached": true,
+        "bytes": 608432
+      },
+      "externalWallMs": 33.88630000000012,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 3,
+      "target": 9,
+      "x": 1110,
+      "timing": {
+        "axis": "x",
+        "value": 1110,
+        "ms": 28.40000009536743,
+        "cached": true,
+        "bytes": 506604
+      },
+      "externalWallMs": 44.02210000000014,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 4,
+      "target": 0,
+      "x": 570,
+      "timing": {
+        "axis": "x",
+        "value": 570,
+        "ms": 17.5,
+        "cached": true,
+        "bytes": 472264
+      },
+      "externalWallMs": 24.2549999999992,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 4,
+      "target": 1,
+      "x": 630,
+      "timing": {
+        "axis": "x",
+        "value": 630,
+        "ms": 24.5,
+        "cached": true,
+        "bytes": 609924
+      },
+      "externalWallMs": 30.363600000000588,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 4,
+      "target": 2,
+      "x": 690,
+      "timing": {
+        "axis": "x",
+        "value": 690,
+        "ms": 30.200000047683716,
+        "cached": true,
+        "bytes": 741756
+      },
+      "externalWallMs": 32.600899999999456,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 4,
+      "target": 3,
+      "x": 750,
+      "timing": {
+        "axis": "x",
+        "value": 750,
+        "ms": 30.700000047683716,
+        "cached": true,
+        "bytes": 997512
+      },
+      "externalWallMs": 32.697000000000116,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 4,
+      "target": 4,
+      "x": 810,
+      "timing": {
+        "axis": "x",
+        "value": 810,
+        "ms": 32.09999990463257,
+        "cached": true,
+        "bytes": 1188816
+      },
+      "externalWallMs": 34.96360000000095,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 4,
+      "target": 5,
+      "x": 870,
+      "timing": {
+        "axis": "x",
+        "value": 870,
+        "ms": 29.700000047683716,
+        "cached": true,
+        "bytes": 866360
+      },
+      "externalWallMs": 32.378499999998894,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 4,
+      "target": 6,
+      "x": 930,
+      "timing": {
+        "axis": "x",
+        "value": 930,
+        "ms": 30,
+        "cached": true,
+        "bytes": 771148
+      },
+      "externalWallMs": 33.239700000000084,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 4,
+      "target": 7,
+      "x": 990,
+      "timing": {
+        "axis": "x",
+        "value": 990,
+        "ms": 32.200000047683716,
+        "cached": true,
+        "bytes": 697252
+      },
+      "externalWallMs": 34.796400000001086,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 4,
+      "target": 8,
+      "x": 1050,
+      "timing": {
+        "axis": "x",
+        "value": 1050,
+        "ms": 29,
+        "cached": true,
+        "bytes": 608432
+      },
+      "externalWallMs": 32.92400000000089,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 4,
+      "target": 9,
+      "x": 1110,
+      "timing": {
+        "axis": "x",
+        "value": 1110,
+        "ms": 30.100000143051147,
+        "cached": true,
+        "bytes": 506604
+      },
+      "externalWallMs": 33.418400000000474,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 5,
+      "target": 0,
+      "x": 570,
+      "timing": {
+        "axis": "x",
+        "value": 570,
+        "ms": 28.09999990463257,
+        "cached": true,
+        "bytes": 472264
+      },
+      "externalWallMs": 32.140699999999924,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 5,
+      "target": 1,
+      "x": 630,
+      "timing": {
+        "axis": "x",
+        "value": 630,
+        "ms": 29.5,
+        "cached": true,
+        "bytes": 609924
+      },
+      "externalWallMs": 33.50220000000081,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 5,
+      "target": 2,
+      "x": 690,
+      "timing": {
+        "axis": "x",
+        "value": 690,
+        "ms": 28.899999856948853,
+        "cached": true,
+        "bytes": 741756
+      },
+      "externalWallMs": 34.81049999999959,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 5,
+      "target": 3,
+      "x": 750,
+      "timing": {
+        "axis": "x",
+        "value": 750,
+        "ms": 25,
+        "cached": true,
+        "bytes": 997512
+      },
+      "externalWallMs": 30.933399999999892,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 5,
+      "target": 4,
+      "x": 810,
+      "timing": {
+        "axis": "x",
+        "value": 810,
+        "ms": 30,
+        "cached": true,
+        "bytes": 1188816
+      },
+      "externalWallMs": 32.150000000001455,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 5,
+      "target": 5,
+      "x": 870,
+      "timing": {
+        "axis": "x",
+        "value": 870,
+        "ms": 31.700000047683716,
+        "cached": true,
+        "bytes": 866360
+      },
+      "externalWallMs": 33.62350000000151,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 5,
+      "target": 6,
+      "x": 930,
+      "timing": {
+        "axis": "x",
+        "value": 930,
+        "ms": 31.59999990463257,
+        "cached": true,
+        "bytes": 771148
+      },
+      "externalWallMs": 33.3104000000003,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 5,
+      "target": 7,
+      "x": 990,
+      "timing": {
+        "axis": "x",
+        "value": 990,
+        "ms": 30.799999952316284,
+        "cached": true,
+        "bytes": 697252
+      },
+      "externalWallMs": 33.14570000000094,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 5,
+      "target": 8,
+      "x": 1050,
+      "timing": {
+        "axis": "x",
+        "value": 1050,
+        "ms": 31.199999809265137,
+        "cached": true,
+        "bytes": 608432
+      },
+      "externalWallMs": 33.66900000000169,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "round": 5,
+      "target": 9,
+      "x": 1110,
+      "timing": {
+        "axis": "x",
+        "value": 1110,
+        "ms": 30.799999952316284,
+        "cached": true,
+        "bytes": 506604
+      },
+      "externalWallMs": 33.05709999999999,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    }
+  ],
+  "warmup": [
+    {
+      "target": 0,
+      "x": 570,
+      "timing": {
+        "axis": "x",
+        "value": 570,
+        "ms": 66.79999995231628,
+        "cached": false,
+        "bytes": 472264
+      },
+      "externalWallMs": 70.72100000000046,
+      "wire": {
+        "httpBytes": 350335,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "target": 1,
+      "x": 630,
+      "timing": {
+        "axis": "x",
+        "value": 630,
+        "ms": 81,
+        "cached": false,
+        "bytes": 609924
+      },
+      "externalWallMs": 83.98479999999927,
+      "wire": {
+        "httpBytes": 453049,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "target": 2,
+      "x": 690,
+      "timing": {
+        "axis": "x",
+        "value": 690,
+        "ms": 79,
+        "cached": false,
+        "bytes": 741756
+      },
+      "externalWallMs": 82.09769999999935,
+      "wire": {
+        "httpBytes": 551240,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "target": 3,
+      "x": 750,
+      "timing": {
+        "axis": "x",
+        "value": 750,
+        "ms": 96.89999985694885,
+        "cached": false,
+        "bytes": 997512
+      },
+      "externalWallMs": 100.13599999999951,
+      "wire": {
+        "httpBytes": 740700,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "target": 4,
+      "x": 810,
+      "timing": {
+        "axis": "x",
+        "value": 810,
+        "ms": 30.40000009536743,
+        "cached": true,
+        "bytes": 1188816
+      },
+      "externalWallMs": 32.29440000000068,
+      "wire": {
+        "httpBytes": 0,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "target": 5,
+      "x": 870,
+      "timing": {
+        "axis": "x",
+        "value": 870,
+        "ms": 82.09999990463257,
+        "cached": false,
+        "bytes": 866360
+      },
+      "externalWallMs": 84.17420000000038,
+      "wire": {
+        "httpBytes": 644336,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "target": 6,
+      "x": 930,
+      "timing": {
+        "axis": "x",
+        "value": 930,
+        "ms": 80.89999985694885,
+        "cached": false,
+        "bytes": 771148
+      },
+      "externalWallMs": 85.03899999999976,
+      "wire": {
+        "httpBytes": 573242,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "target": 7,
+      "x": 990,
+      "timing": {
+        "axis": "x",
+        "value": 990,
+        "ms": 78.29999995231628,
+        "cached": false,
+        "bytes": 697252
+      },
+      "externalWallMs": 81.4322000000002,
+      "wire": {
+        "httpBytes": 518319,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "target": 8,
+      "x": 1050,
+      "timing": {
+        "axis": "x",
+        "value": 1050,
+        "ms": 80.79999995231628,
+        "cached": false,
+        "bytes": 608432
+      },
+      "externalWallMs": 83.52129999999943,
+      "wire": {
+        "httpBytes": 452352,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    },
+    {
+      "target": 9,
+      "x": 1110,
+      "timing": {
+        "axis": "x",
+        "value": 1110,
+        "ms": 80.40000009536743,
+        "cached": false,
+        "bytes": 506604
+      },
+      "externalWallMs": 83.5684999999994,
+      "wire": {
+        "httpBytes": 376618,
+        "wsIn": 0,
+        "wsOut": 0,
+        "delayed": 0
+      }
+    }
+  ],
+  "switchCpuStart": {
+    "chrome_rss": 786243584,
+    "python_rss": 0,
+    "chrome_max_processes": 10,
+    "samples": 25,
+    "server_cpu_s": 0
+  },
+  "switchCpuEnd": {
+    "chrome_rss": 813858816,
+    "python_rss": 0,
+    "chrome_max_processes": 10,
+    "samples": 42,
+    "server_cpu_s": 0
+  }
+}

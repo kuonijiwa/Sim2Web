@@ -25,7 +25,7 @@ def collect():
         peak=max((r for r in rows if (r["category"],r["field"])==(category,field)),key=lambda r:r["relative_error"])
         maxima.append(peak)
     table(HERE/"field_maxima.csv",maxima)
-    old=Path("F:/sim2web_r14_reference/paper_evidence/r13")
+    old=HERE/"r13_baseline"
     before=read(old/"T9_scale/5M_3_validate.json")
     after=read(HERE/"scale_final/5M/1/validate/validation_summary.json")
     totals=dict(applies_to="A–H, additional G plate and five-stage package",source_aligned_tuples=sum(x["tuple_count"] for x in validations),exact_mismatches=sum(x["mismatches"] for x in validations),max_ratio={c:max(x["relative_error"] for x in rows if x["category"]==c) for c in set(x["category"] for x in rows)},budget_limit=5e-5,above_original_1e_minus_5=[dict(case=x["case"],stage=x["stage"],field=x["field"],ratio=x["relative_error"]) for x in rows if x["relative_error"]>1e-5],max_section_displacement_error=max(x["max_abs_error"] for x in rows if x["category"]=="section_interpolation" and x["field"] in ("X_Disp","Y_Disp","Z_Disp","TotalDisplacement") and x["case"] in "ABCDEF"),five_million=dict(before_exit=before["exit_code"],after_failures=after["failures"]))
@@ -45,7 +45,7 @@ def collect():
     save(web/"sensitivity_counts.json",checks)
     rows=[]
     for k in "CF":
-        idx=read(TEMP/k/"generic/model_cache/index.json")["stages"][0]
+        idx=read(HERE/"comparison"/(k+"_generic_index.json"))["stages"][0]
         gen=next(l for l in idx["layers"] if l["id"]=="exterior")
         pub=next(l for l in trials(k,"build")[0]["stages"][0]["layers"] if l["id"]=="exterior")
         rows.append(dict(case=k,source_bytes=idx["source"]["bytes"],generic_faces=gen["cells"],generic_bytes=gen["bytes"],generic_percent=100*gen["bytes"]/idx["source"]["bytes"],published_faces=pub["cells"],published_bytes=pub["bytes"],published_percent=100*pub["bytes"]/idx["source"]["bytes"]))

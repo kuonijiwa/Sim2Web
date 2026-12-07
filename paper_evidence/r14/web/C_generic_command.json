@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\examples\\3dec_slope\\sim2web.yaml",
+    "--no-viewer",
+    "--set",
+    "sections.enabled=false",
+    "--set",
+    "geometry.exterior.internal_faces=keep",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\C\\generic"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 23.681650599930435
+}

@@ -1,0 +1,4 @@
+[gravity] files=31 exact arrays=41 (mismatches 0), interpolated arrays=300, max interpolation nRMSE=5.575e-08, failures=0
+Summary: G:\成果\papers\02\SimWebView\paper_evidence\r14\timings\E\3\validate\validation_summary.json
+Pairs:   G:\成果\papers\02\SimWebView\paper_evidence\r14\timings\E\3\validate\validation_pairs.csv
+All checks passed.

@@ -1,0 +1,165 @@
+{
+  "index": "index.json",
+  "schema": "sim2web-index/2",
+  "stages": {
+    "IV-2": {
+      "exact_arrays": 935,
+      "exact_tuples": 6396076,
+      "exact_mismatches": 0,
+      "interpolated_arrays": 56,
+      "interpolated_tuples": 352660,
+      "max_interp_nrmse": 1.6617755214672597e-07,
+      "max_interp_abs_error": {
+        "X_Disp": 9.016547136459115e-08,
+        "Y_Disp": 4.5887513164689225e-08,
+        "Z_Disp": 2.266727539345387e-07,
+        "TotalDisplacement": 1.6463392359892387e-07
+      },
+      "unlocated_section_points": 0,
+      "closest_cell_fallback_points": 406,
+      "fallback_max_abs_error": {
+        "X_Disp": 4.545597674283521e-13,
+        "Y_Disp": 1.2463390858898113e-12,
+        "Z_Disp": 2.4510235525187272e-12,
+        "TotalDisplacement": 2.75385875193243e-12
+      },
+      "probe_disagreements": 0,
+      "vertices_on_discontinuities": 0,
+      "cell_restricted_max_abs_error": {},
+      "max_jump_across_discontinuity": {},
+      "magnitude_vs_vector_norm": {
+        "max_abs": 1.5589283440531343e-09,
+        "max_relative_to_span": 9.185104960289077e-08
+      },
+      "files": 133,
+      "max_exact_nrmse_vs_float64": 1.694261901452693e-07,
+      "edge_probe_points": 88571,
+      "volume_only_probe_points": 0,
+      "relative_error_budget": {
+        "limit": 5e-05,
+        "fields": {
+          "direct": {
+            "Stress_XX": {
+              "max_abs_error": 4.6832280986564e-07,
+              "source_max_abs": 13.406745036072891,
+              "relative_error": 3.4931880080179496e-08,
+              "passed": true,
+              "file": "model_cache/IV-2/sections/slice_y_16.vtp",
+              "vertex": null
+            },
+            "Stress_YY": {
+              "max_abs_error": 6.96724772097923e-07,
+              "source_max_abs": 25.5507863318482,
+              "relative_error": 2.7268232102488327e-08,
+              "passed": true,
+              "file": "model_cache/IV-2/excavation_surface.vtp",
+              "vertex": null
+            },
+            "Stress_ZZ": {
+              "max_abs_error": 9.517906285338995e-07,
+              "source_max_abs": 34.89703065713877,
+              "relative_error": 2.7274258313986232e-08,
+              "passed": true,
+              "file": "model_cache/IV-2/excavation_surface.vtp",
+              "vertex": null
+            },
+            "X_Disp": {
+              "max_abs_error": 2.32763534141478e-10,
+              "source_max_abs": 0.007506276252535389,
+              "relative_error": 3.100918835259462e-08,
+              "passed": true,
+              "file": "model_cache/IV-2/excavation_surface.vtp",
+              "vertex": null
+            },
+            "Y_Disp": {
+              "max_abs_error": 4.656425731108804e-10,
+              "source_max_abs": 0.011651849038188385,
+              "relative_error": 3.996297682751972e-08,
+              "passed": true,
+              "file": "model_cache/IV-2/excavation_surface.vtp",
+              "vertex": null
+            },
+            "Z_Disp": {
+              "max_abs_error": 9.299555604747045e-10,
+              "source_max_abs": 0.01697183640839474,
+              "relative_error": 5.479404456283369e-08,
+              "passed": true,
+              "file": "model_cache/IV-2/excavation_surface.vtp",
+              "vertex": null
+            }
+          },
+          "derived": {
+            "Stress_Min_Principal": {
+              "max_abs_error": 1.7413957706935435e-06,
+              "source_max_abs": 45.14997431865718,
+              "relative_error": 3.8569141997805124e-08,
+              "passed": true,
+              "file": "model_cache/IV-2/excavation_surface.vtp",
+              "vertex": null
+            },
+            "Stress_Mid_Principal": {
+              "max_abs_error": 4.4782505526086425e-07,
+              "source_max_abs": 13.765892978154943,
+              "relative_error": 3.253149330533926e-08,
+              "passed": true,
+              "file": "model_cache/IV-2/excavation_surface.vtp",
+              "vertex": null
+            },
+            "Stress_Max_Principal": {
+              "max_abs_error": 4.33773212904498e-07,
+              "source_max_abs": 12.632434284286916,
+              "relative_error": 3.4338054182007876e-08,
+              "passed": true,
+              "file": "model_cache/IV-2/excavation_surface.vtp",
+              "vertex": null
+            },
+            "TotalDisplacement": {
+              "max_abs_error": 9.300082197405413e-10,
+              "source_max_abs": 0.01697235198501282,
+              "relative_error": 5.4795482709866665e-08,
+              "passed": true,
+              "file": "model_cache/IV-2/excavation_surface.vtp",
+              "vertex": null
+            }
+          },
+          "section_interpolation": {
+            "X_Disp": {
+              "max_abs_error": 3.9327751064424654e-09,
+              "source_max_abs": 0.007506276252535389,
+              "relative_error": 5.239315706125384e-07,
+              "passed": true,
+              "file": "model_cache/IV-2/sections/slice_z_13.vtp",
+              "vertex": 1217
+            },
+            "Y_Disp": {
+              "max_abs_error": 3.5620337102007862e-09,
+              "source_max_abs": 0.011651849038188385,
+              "relative_error": 3.057054462795037e-07,
+              "passed": true,
+              "file": "model_cache/IV-2/sections/slice_z_13.vtp",
+              "vertex": 937
+            },
+            "Z_Disp": {
+              "max_abs_error": 9.457131951683129e-09,
+              "source_max_abs": 0.01697183640839474,
+              "relative_error": 5.572250240996531e-07,
+              "passed": true,
+              "file": "model_cache/IV-2/sections/slice_y_31.vtp",
+              "vertex": 354
+            },
+            "TotalDisplacement": {
+              "max_abs_error": 9.355196683730888e-09,
+              "source_max_abs": 0.01697235198501282,
+              "relative_error": 5.512021369808882e-07,
+              "passed": true,
+              "file": "model_cache/IV-2/sections/slice_y_31.vtp",
+              "vertex": 354
+            }
+          }
+        }
+      },
+      "failures": []
+    }
+  },
+  "failures": []
+}

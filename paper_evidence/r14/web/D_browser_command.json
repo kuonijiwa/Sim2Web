@@ -1,0 +1,18 @@
+{
+  "command": [
+    "node",
+    "benchmark/browser_benchmark.mjs",
+    "--site",
+    "F:\\sim2web_r14_measurements\\D\\site",
+    "--browser",
+    "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "--runs",
+    "3",
+    "--sections",
+    "10",
+    "--out",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\paper_evidence\\r14\\web\\D_browser.json"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 16.839123799931258
+}

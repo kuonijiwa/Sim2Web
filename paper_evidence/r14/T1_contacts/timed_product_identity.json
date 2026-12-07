@@ -1,0 +1,110 @@
+[
+  {
+    "case": "C",
+    "trial": 1,
+    "layer": "exterior",
+    "sha256": "e6ed3ca8b10a994ff20e701e9303b28a37beb9d2d86b9b78ebd7c46e23519f1c",
+    "cells": 22399,
+    "bytes": 2776257,
+    "identical": true
+  },
+  {
+    "case": "C",
+    "trial": 2,
+    "layer": "exterior",
+    "sha256": "e6ed3ca8b10a994ff20e701e9303b28a37beb9d2d86b9b78ebd7c46e23519f1c",
+    "cells": 22399,
+    "bytes": 2776257,
+    "identical": true
+  },
+  {
+    "case": "C",
+    "trial": 3,
+    "layer": "exterior",
+    "sha256": "e6ed3ca8b10a994ff20e701e9303b28a37beb9d2d86b9b78ebd7c46e23519f1c",
+    "cells": 22399,
+    "bytes": 2776257,
+    "identical": true
+  },
+  {
+    "case": "D",
+    "trial": 1,
+    "layer": "exterior",
+    "sha256": "0ef24f9254d5a0c23c42fa726e076517d95fe664988f08701d480944d79a1436",
+    "cells": 20294,
+    "bytes": 2248234,
+    "identical": true
+  },
+  {
+    "case": "D",
+    "trial": 1,
+    "layer": "excavation",
+    "sha256": "53b9359f705143937211f9b9acc3ae46389826af7899b422b7f94633940fde0e",
+    "cells": 17005,
+    "bytes": 1785874,
+    "identical": true
+  },
+  {
+    "case": "D",
+    "trial": 2,
+    "layer": "exterior",
+    "sha256": "0ef24f9254d5a0c23c42fa726e076517d95fe664988f08701d480944d79a1436",
+    "cells": 20294,
+    "bytes": 2248234,
+    "identical": true
+  },
+  {
+    "case": "D",
+    "trial": 2,
+    "layer": "excavation",
+    "sha256": "53b9359f705143937211f9b9acc3ae46389826af7899b422b7f94633940fde0e",
+    "cells": 17005,
+    "bytes": 1785874,
+    "identical": true
+  },
+  {
+    "case": "D",
+    "trial": 3,
+    "layer": "exterior",
+    "sha256": "0ef24f9254d5a0c23c42fa726e076517d95fe664988f08701d480944d79a1436",
+    "cells": 20294,
+    "bytes": 2248234,
+    "identical": true
+  },
+  {
+    "case": "D",
+    "trial": 3,
+    "layer": "excavation",
+    "sha256": "53b9359f705143937211f9b9acc3ae46389826af7899b422b7f94633940fde0e",
+    "cells": 17005,
+    "bytes": 1785874,
+    "identical": true
+  },
+  {
+    "case": "F",
+    "trial": 1,
+    "layer": "exterior",
+    "sha256": "0acc9c1e75721d21f20777e63310f78a030b006ff50716871ed19c3633e69421",
+    "cells": 20233,
+    "bytes": 2463556,
+    "identical": true
+  },
+  {
+    "case": "F",
+    "trial": 2,
+    "layer": "exterior",
+    "sha256": "0acc9c1e75721d21f20777e63310f78a030b006ff50716871ed19c3633e69421",
+    "cells": 20233,
+    "bytes": 2463556,
+    "identical": true
+  },
+  {
+    "case": "F",
+    "trial": 3,
+    "layer": "exterior",
+    "sha256": "0acc9c1e75721d21f20777e63310f78a030b006ff50716871ed19c3633e69421",
+    "cells": 20233,
+    "bytes": 2463556,
+    "identical": true
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "assets": [
+    {
+      "apiUrl": "https://api.github.com/repos/kuonijiwa/Sim2Web/releases/assets/845874492",
+      "contentType": "application/octet-stream",
+      "createdAt": "2026-12-07T14:16:29Z",
+      "digest": "sha256:bfd084ec7ca224fa99939c6bc4e26a2def999454e2a61af46246dad7086f4a17",
+      "downloadCount": 0,
+      "id": "RA_kwDOV3cO5s4yawU8",
+      "label": "",
+      "name": "sim2web-0.2.1-py3-none-any.whl",
+      "size": 490424,
+      "state": "uploaded",
+      "updatedAt": "2026-12-07T14:16:30Z",
+      "url": "https://github.com/kuonijiwa/Sim2Web/releases/download/v0.2.1/sim2web-0.2.1-py3-none-any.whl"
+    }
+  ],
+  "isDraft": false,
+  "isPrerelease": false,
+  "publishedAt": "2026-12-07T14:16:30Z",
+  "tagName": "v0.2.1",
+  "url": "https://github.com/kuonijiwa/Sim2Web/releases/tag/v0.2.1",
+  "commit": "2783255ebc0ce91e070609b3fe381dbdf5bf94f1",
+  "doi": "10.5281/zenodo.24939556",
+  "zenodo_url": "https://zenodo.org/records/24939556",
+  "zenodo_status": "confirmed",
+  "zenodo_checked_utc": "2026-12-07T16:59:21.558346+00:00"
+}

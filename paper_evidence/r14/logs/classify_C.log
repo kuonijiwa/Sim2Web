@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "G:\成果\papers\02\SimWebView\paper_evidence\r14\T1_contacts\classify.py", line 115, in <module>
+    run(k)
+  File "G:\成果\papers\02\SimWebView\paper_evidence\r14\T1_contacts\classify.py", line 98, in run
+    cover=polygon.intersection(unary_union(patches)).area/polygon.area if patches and polygon.area else 0.
+                               ^^^^^^^^^^^^^^^^^^^^
+  File "F:\sim2web_r14_reference\qa_deps\shapely\ops.py", line 123, in unary_union
+    return shapely.union_all(geoms, axis=None)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\sim2web_r14_reference\qa_deps\shapely\decorators.py", line 184, in wrapper
+    result = func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "F:\sim2web_r14_reference\qa_deps\shapely\set_operations.py", line 545, in union_all
+    return lib.unary_union(collections, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+shapely.errors.GEOSException: TopologyException: side location conflict at 4.96509028210893 6.6630133323153657. This can occur if the input geometry is invalid.

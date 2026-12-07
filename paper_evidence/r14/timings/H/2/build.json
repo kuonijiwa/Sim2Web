@@ -1,0 +1,67 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "C:\\swv_r4_20261121\\moose\\case.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\H\\site"
+  ],
+  "exit_code": 0,
+  "seconds": 1.837848600000143,
+  "version": "0.2.1",
+  "runtime_package": "F:\\sim2web_r14_measurements\\release\\install\\sim2web\\__init__.py",
+  "start_utc": "2026-12-07T16:27:20.644482+00:00",
+  "cpu_busy_percent_before": 23.0,
+  "available_ram_bytes_before": 5168828416,
+  "stages": [
+    {
+      "id": "final_t2",
+      "source": {
+        "file": "moose.vtu",
+        "sha256": "ebe99d1de7548973cdf4761362f37e718c8c4f5b3e3ad140c83372cfb218d8e1",
+        "bytes": 6420,
+        "points": 16,
+        "cells": 7
+      },
+      "layers": [
+        {
+          "id": "exterior",
+          "label": "Exterior surface",
+          "kind": "exterior",
+          "role": "primary",
+          "file": "model_cache/final_t2/exterior_surface.vtp",
+          "bytes": 6508,
+          "sha256": "91c15f276a101fed25cd779fde692502f1d0ecd1f1334562c571fef49e8305dc",
+          "points": 8,
+          "cells": 6,
+          "point_arrays": [
+            "Source_Point_ID",
+            "Stress_Max_Principal_DisplayOnly",
+            "Stress_Mid_Principal_DisplayOnly",
+            "Stress_Min_Principal_DisplayOnly",
+            "Stress_XX_DisplayOnly",
+            "Stress_YY_DisplayOnly",
+            "Stress_ZZ_DisplayOnly",
+            "TotalDisplacement",
+            "X_Disp",
+            "Y_Disp",
+            "Z_Disp"
+          ],
+          "cell_arrays": [
+            "Source_Cell_ID",
+            "Stress_Max_Principal",
+            "Stress_Mid_Principal",
+            "Stress_Min_Principal",
+            "Stress_XX",
+            "Stress_YY",
+            "Stress_ZZ"
+          ]
+        }
+      ],
+      "sections": 12
+    }
+  ],
+  "package_bytes": 1496012
+}

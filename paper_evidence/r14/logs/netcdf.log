@@ -1,0 +1,14 @@
+Collecting netCDF4
+  Using cached netcdf4-1.7.5.1.post1-cp312-cp312-win_amd64.whl.metadata (1.8 kB)
+Collecting cftime
+  Using cached cftime-1.6.6.1-cp311-abi3-win_amd64.whl.metadata (9.0 kB)
+Collecting certifi
+  Using cached certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Using cached netcdf4-1.7.5.1.post1-cp312-cp312-win_amd64.whl (22.4 MB)
+Using cached cftime-1.6.6.1-cp311-abi3-win_amd64.whl (512 kB)
+Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+Installing collected packages: netCDF4, cftime, certifi
+Successfully installed certifi-2026.11.20 cftime-1.6.6.1 netCDF4-1.7.5.1.post1
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\Users\yjche\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe -m pip install --upgrade pip

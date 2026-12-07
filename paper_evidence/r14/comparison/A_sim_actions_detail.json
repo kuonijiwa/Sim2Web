@@ -1,0 +1,143 @@
+{
+  "settings": [
+    {
+      "setting": "description",
+      "before": "",
+      "after": "Underground cavern; the excavation surface is extracted from within the surrounding rock domain and inspected together with axis-aligned sections."
+    },
+    {
+      "setting": "fields.categories[0].label",
+      "before": "Group Slot : Default",
+      "after": "Group (slot Default)"
+    },
+    {
+      "setting": "fields.stress.order",
+      "before": "from_file",
+      "after": "XX,YY,ZZ,XY,XZ,YZ"
+    },
+    {
+      "setting": "fields.stress.sign_convention",
+      "before": "tension positive",
+      "after": "FLAC3D convention: tension positive, compression negative"
+    },
+    {
+      "setting": "fields.stress.unit",
+      "before": "Pa",
+      "after": "MPa"
+    },
+    {
+      "setting": "geometry.display_averaging",
+      "before": "per_group",
+      "after": "whole_solid"
+    },
+    {
+      "setting": "geometry.excavation.contact_tolerance",
+      "before": 0.001,
+      "after": 1e-05
+    },
+    {
+      "setting": "geometry.excavation.enabled",
+      "before": false,
+      "after": true
+    },
+    {
+      "setting": "geometry.excavation.required",
+      "before": false,
+      "after": true
+    },
+    {
+      "setting": "geometry.excavation.strategy",
+      "before": "labels_then_stress",
+      "after": "stress"
+    },
+    {
+      "setting": "geometry.exterior.enabled",
+      "before": true,
+      "after": false
+    },
+    {
+      "setting": "geometry.groups.field",
+      "before": "Group Slot : Default",
+      "after": ""
+    },
+    {
+      "setting": "geometry.primary",
+      "before": "exterior",
+      "after": "excavation"
+    },
+    {
+      "setting": "input.stages[0].name",
+      "before": "",
+      "after": "IV-2"
+    },
+    {
+      "setting": "sections.positions.x",
+      "before": null,
+      "after": [
+        0.0,
+        54.0,
+        108.0,
+        162.0,
+        189.0,
+        234.0
+      ]
+    },
+    {
+      "setting": "sections.spacing",
+      "before": 10.0,
+      "after": 5.0
+    },
+    {
+      "setting": "solver",
+      "before": "",
+      "after": "FLAC3D"
+    },
+    {
+      "setting": "title",
+      "before": "IV-2",
+      "after": "Case A: FLAC3D underground cavern (IV-2)"
+    },
+    {
+      "setting": "viewer.default_axis",
+      "before": "",
+      "after": "x"
+    },
+    {
+      "setting": "viewer.default_field",
+      "before": "",
+      "after": "TotalDisplacement"
+    },
+    {
+      "setting": "viewer.subtitle",
+      "before": "",
+      "after": "Inner excavation surface and sections"
+    }
+  ],
+  "actions": [
+    "Open VTU in inspect",
+    "Save draft",
+    "Set description",
+    "Set fields.categories[0].label",
+    "Set fields.stress.order",
+    "Set fields.stress.sign_convention",
+    "Set fields.stress.unit",
+    "Set geometry.display_averaging",
+    "Set geometry.excavation.contact_tolerance",
+    "Set geometry.excavation.enabled",
+    "Set geometry.excavation.required",
+    "Set geometry.excavation.strategy",
+    "Set geometry.exterior.enabled",
+    "Set geometry.groups.field",
+    "Set geometry.primary",
+    "Set input.stages[0].name",
+    "Set sections.positions.x",
+    "Set sections.spacing",
+    "Set solver",
+    "Set title",
+    "Set viewer.default_axis",
+    "Set viewer.default_field",
+    "Set viewer.subtitle",
+    "Run build",
+    "Run full validate"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\examples\\3dec_slope_case_f\\sim2web.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\F\\site"
+  ],
+  "exit_code": 0,
+  "seconds": 791.940168700181,
+  "version": "0.2.1",
+  "runtime_package": "F:\\sim2web_r14_measurements\\release\\install\\sim2web\\__init__.py",
+  "start_utc": "2026-12-07T16:00:22.196195+00:00",
+  "cpu_busy_percent_before": 7.9,
+  "available_ram_bytes_before": 4678438912,
+  "stages": [
+    {
+      "id": "kala_final",
+      "source": {
+        "file": "kala_final.vtu",
+        "sha256": "2e02f30a8040c38a522bfd5b57370eb26dd904293c505de4e324ea6977e4bd3f",
+        "bytes": 74976421,
+        "points": 442373,
+        "cells": 393228
+      },
+      "layers": [
+        {
+          "id": "exterior",
+          "label": "Exterior surface",
+          "kind": "exterior",
+          "role": "primary",
+          "file": "model_cache/kala_final/exterior_surface.vtp",
+          "bytes": 2463556,
+          "sha256": "0acc9c1e75721d21f20777e63310f78a030b006ff50716871ed19c3633e69421",
+          "points": 32142,
+          "cells": 20233,
+          "point_arrays": [
+            "Source_Point_ID",
+            "Stress_Max_Principal_DisplayOnly",
+            "Stress_Mid_Principal_DisplayOnly",
+            "Stress_Min_Principal_DisplayOnly",
+            "Stress_XX_DisplayOnly",
+            "Stress_YY_DisplayOnly",
+            "Stress_ZZ_DisplayOnly",
+            "TotalDisplacement",
+            "X_Disp",
+            "Y_Disp",
+            "Z_Disp"
+          ],
+          "cell_arrays": [
+            "Source_Cell_ID",
+            "Stress_Max_Principal",
+            "Stress_Mid_Principal",
+            "Stress_Min_Principal",
+            "Stress_XX",
+            "Stress_YY",
+            "Stress_ZZ"
+          ]
+        }
+      ],
+      "sections": 150
+    }
+  ],
+  "package_bytes": 112049181
+}

@@ -1,0 +1,173 @@
+{
+  "index": "index.json",
+  "schema": "sim2web-index/2",
+  "stages": {
+    "EXC12_dis": {
+      "exact_arrays": 806,
+      "exact_tuples": 7586578,
+      "exact_mismatches": 0,
+      "interpolated_arrays": 52,
+      "interpolated_tuples": 252624,
+      "max_interp_nrmse": 2.2671310290144907e-07,
+      "max_interp_abs_error": {
+        "X_Disp": 2.88699621786917e-08,
+        "Y_Disp": 1.8407025126343513e-08,
+        "Z_Disp": 1.1186982443113676e-07,
+        "TotalDisplacement": 7.380824943174942e-08
+      },
+      "unlocated_section_points": 0,
+      "closest_cell_fallback_points": 14,
+      "fallback_max_abs_error": {
+        "X_Disp": 1.2421809593302427e-12,
+        "Y_Disp": 3.936297617609767e-12,
+        "Z_Disp": 1.1507536080718889e-11,
+        "TotalDisplacement": 1.4672530822702062e-11
+      },
+      "probe_disagreements": 1439,
+      "vertices_on_discontinuities": 1344,
+      "cell_restricted_max_abs_error": {
+        "X_Disp": 6.507310532435917e-10,
+        "Y_Disp": 2.998588328594759e-10,
+        "Z_Disp": 6.044128632917006e-10
+      },
+      "max_jump_across_discontinuity": {
+        "X_Disp": 0.007345606221775329,
+        "Y_Disp": 0.0034691841554852394,
+        "Z_Disp": 0.0018666191671006835
+      },
+      "magnitude_vs_vector_norm": {
+        "max_abs": 7.453618000585749e-10,
+        "max_relative_to_span": 6.889534323605741e-08
+      },
+      "files": 114,
+      "max_exact_nrmse_vs_float64": 2.0327059272856228e-07,
+      "edge_probe_points": 64609,
+      "volume_only_probe_points": 0,
+      "relative_error_budget": {
+        "limit": 5e-05,
+        "fields": {
+          "direct": {
+            "Stress_XX": {
+              "max_abs_error": 2.3560599515803915e-07,
+              "source_max_abs": 6.3908362998461925,
+              "relative_error": 3.6866222839053075e-08,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/sections/slice_y_-2.vtp",
+              "vertex": null
+            },
+            "Stress_YY": {
+              "max_abs_error": 2.3399390780554086e-07,
+              "source_max_abs": 6.424832897490002,
+              "relative_error": 3.6420232485261303e-08,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/sections/slice_y_10.vtp",
+              "vertex": null
+            },
+            "Stress_ZZ": {
+              "max_abs_error": 2.3802186177590556e-07,
+              "source_max_abs": 7.551464942034532,
+              "relative_error": 3.151995852499809e-08,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/sections/slice_y_14.vtp",
+              "vertex": null
+            },
+            "X_Disp": {
+              "max_abs_error": 2.328172611296142e-10,
+              "source_max_abs": 0.007353675648851334,
+              "relative_error": 3.165998505332241e-08,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/exterior_surface.vtp",
+              "vertex": null
+            },
+            "Y_Disp": {
+              "max_abs_error": 2.322092578985191e-10,
+              "source_max_abs": 0.007262000691389858,
+              "relative_error": 3.197593442449495e-08,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/exterior_surface.vtp",
+              "vertex": null
+            },
+            "Z_Disp": {
+              "max_abs_error": 4.256919400313919e-10,
+              "source_max_abs": 0.010791900176337436,
+              "relative_error": 3.944550385712181e-08,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/exterior_surface.vtp",
+              "vertex": null
+            }
+          },
+          "derived": {
+            "Stress_Min_Principal": {
+              "max_abs_error": 4.7264212277298157e-07,
+              "source_max_abs": 10.219283656391053,
+              "relative_error": 4.6250024822179705e-08,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/sections/slice_x_13.743.vtp",
+              "vertex": null
+            },
+            "Stress_Mid_Principal": {
+              "max_abs_error": 1.1903306784688539e-07,
+              "source_max_abs": 3.780342910606502,
+              "relative_error": 3.148737314620706e-08,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/sections/slice_z_-20.vtp",
+              "vertex": null
+            },
+            "Stress_Max_Principal": {
+              "max_abs_error": 1.1870211213960147e-07,
+              "source_max_abs": 5.386120088494028,
+              "relative_error": 2.203851941459234e-08,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/sections/slice_x_2.vtp",
+              "vertex": null
+            },
+            "TotalDisplacement": {
+              "max_abs_error": 4.38126592297583e-10,
+              "source_max_abs": 0.010818754433151277,
+              "relative_error": 4.0496953231053777e-08,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/exterior_surface.vtp",
+              "vertex": null
+            }
+          },
+          "section_interpolation": {
+            "X_Disp": {
+              "max_abs_error": 1.6274657721731395e-09,
+              "source_max_abs": 0.007353675648851334,
+              "relative_error": 2.2131323842483513e-07,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/sections/slice_y_-6.vtp",
+              "vertex": 5317
+            },
+            "Y_Disp": {
+              "max_abs_error": 1.1814050007914224e-09,
+              "source_max_abs": 0.007262000691389858,
+              "relative_error": 1.6268312975956437e-07,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/sections/slice_z_-20.vtp",
+              "vertex": 2278
+            },
+            "Z_Disp": {
+              "max_abs_error": 1.0860487669774044e-09,
+              "source_max_abs": 0.010791900176337436,
+              "relative_error": 1.0063554603282001e-07,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/sections/slice_y_-6.vtp",
+              "vertex": 939
+            },
+            "TotalDisplacement": {
+              "max_abs_error": 1.7398698456353584e-09,
+              "source_max_abs": 0.010818754433151277,
+              "relative_error": 1.6081979273916938e-07,
+              "passed": true,
+              "file": "model_cache/EXC12_dis/sections/slice_y_-6.vtp",
+              "vertex": 5317
+            }
+          }
+        }
+      },
+      "failures": []
+    }
+  },
+  "failures": []
+}
