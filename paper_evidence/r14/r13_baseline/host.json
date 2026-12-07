@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-07T16:17:24.7924926+09:00",
+  "cpu": [
+    {
+      "Name": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "NumberOfCores": 6,
+      "NumberOfLogicalProcessors": 12
+    }
+  ],
+  "ram_bytes": 16919121920,
+  "gpu": [
+    {
+      "Name": "OrayIddDriver Device",
+      "DriverVersion": "17.50.19.949"
+    },
+    {
+      "Name": "Intel(R) UHD Graphics",
+      "DriverVersion": "31.0.101.2134"
+    },
+    {
+      "Name": "NVIDIA Quadro P620",
+      "DriverVersion": "32.0.15.7391"
+    }
+  ],
+  "os": {
+    "Caption": "Microsoft Windows 11 家庭版 中文版",
+    "Version": "10.0.26300",
+    "BuildNumber": "26300"
+  },
+  "browser": [
+    {
+      "FullName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "version": "160.0.8171.0"
+    },
+    {
+      "FullName": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "version": "158.0.4370.61"
+    },
+    {
+      "FullName": "C:\\swv_run_20261121\\playwright_browsers\\firefox-1466\\firefox\\firefox.exe",
+      "version": "132.0"
+    }
+  ],
+  "commit": "16dc5bbffd931bc3af94828d54438336e181a3cb"
+}

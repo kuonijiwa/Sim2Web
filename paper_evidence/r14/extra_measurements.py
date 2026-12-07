@@ -1,0 +1,44 @@
+"""Supplemental r14 measurements; each external command is recorded on completion."""
+import json, shutil, subprocess, sys, time, os
+from pathlib import Path
+from common import HERE, TEMP, ROOT, NAMES
+from run_cases import config
+out=HERE/"web"
+out.mkdir(exist_ok=True)
+def run(args, name):
+    started=time.perf_counter()
+    with (out/(name+".log")).open("w",encoding="utf8") as f:
+        rc=subprocess.run(args,stdout=f,stderr=subprocess.STDOUT).returncode
+    (out/(name+"_command.json")).write_text(json.dumps(dict(command=list(map(str,args)),exit_code=rc,wall_seconds=time.perf_counter()-started),indent=2),encoding="utf8")
+    print(name,rc,flush=True)
+    return rc
+
+def sensitivity():
+    for k,tols in (("A",["1e-6","1e-5","1e-4","1e-3"]),("B",["1e-5","1e-4","1e-3","1e-2"])):
+        run([sys.executable,"-m","sim2web","sensitivity",str(config(k)),"--thresholds","1e-10","1e-9","1e-8","1e-7","1e-6","1e-4","1e-2","--tolerances",*tols,"--out",str(out/(k+"_sensitivity.json"))],k+"_sensitivity")
+    for k in "CF":
+        run([sys.executable,"-m","sim2web","build",str(config(k)),"--no-viewer","--set","sections.enabled=false","--set","geometry.exterior.internal_faces=keep","--set","output.dir="+str(TEMP/k/"generic")],k+"_generic")
+    run([sys.executable,str(HERE/"comparison/actions.py")],"actions")
+    run([sys.executable,str(HERE/"comparison/principal.py")],"principal")
+
+def browser():
+    chrome="C:/Program Files/Google/Chrome/Application/chrome.exe"
+    for k in "ACD":
+        run(["node","benchmark/browser_benchmark.mjs","--site",str(TEMP/k/"site"),"--browser",chrome,"--runs","3","--sections","10","--out",str(out/(k+"_browser.json"))],k+"_browser")
+    work=TEMP/"web_slicing";work.mkdir(exist_ok=True)
+    for k in "AC":
+        d=work/("data_"+k);d.mkdir(exist_ok=True)
+        shutil.copy2(Path("C:/swv_r6_20261121")/d.name/"case.json",d/"case.json")
+        # Detached benchmark directory, reusing the r6 camera, positions and protocol.
+        site=work/("site_"+k)
+        if not site.exists():
+            shutil.copytree(TEMP/k/"site",site)
+        for net in ["LAN","4G"]:
+            rc=run(["node","benchmark/web_slicing/measure.mjs",str(work),k,"W",net,sys.executable,"5","5"],k+"_"+net)
+            record=work/f"trial_{k}_W_{net}/trial.json"
+            if record.exists():shutil.copy2(record,out/(k+"_W_"+net+".json"))
+    for net in ["LAN","4G"]:
+        run(["node","benchmark/r8/stage_benchmark.mjs",str(TEMP/"stages/site"),net,str(out/("stages_"+net+".json")),"3"],"stages_"+net)
+if __name__=="__main__":
+    if "web" in sys.argv:browser()
+    if "data" in sys.argv:sensitivity()
