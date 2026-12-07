@@ -1,0 +1,326 @@
+[
+  {
+    "case": "A",
+    "images": [
+      "screenshots/A_chromium_1.png",
+      "screenshots/A_chromium_2.png"
+    ],
+    "crossBrowser": false,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.0,
+    "channelDifferenceGreaterThan10Fraction": 0.0,
+    "meanAbsoluteChannelDifference": 0.0
+  },
+  {
+    "case": "A",
+    "images": [
+      "screenshots/A_chromium_1.png",
+      "screenshots/A_chromium_3.png"
+    ],
+    "crossBrowser": false,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.0,
+    "channelDifferenceGreaterThan10Fraction": 0.0,
+    "meanAbsoluteChannelDifference": 0.0
+  },
+  {
+    "case": "A",
+    "images": [
+      "screenshots/A_chromium_1.png",
+      "screenshots/A_firefox_1.png"
+    ],
+    "crossBrowser": true,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.025738960113960114,
+    "channelDifferenceGreaterThan10Fraction": 0.0006870251661918328,
+    "meanAbsoluteChannelDifference": 0.029619242640075972
+  },
+  {
+    "case": "A",
+    "images": [
+      "screenshots/A_chromium_2.png",
+      "screenshots/A_chromium_3.png"
+    ],
+    "crossBrowser": false,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.0,
+    "channelDifferenceGreaterThan10Fraction": 0.0,
+    "meanAbsoluteChannelDifference": 0.0
+  },
+  {
+    "case": "A",
+    "images": [
+      "screenshots/A_chromium_2.png",
+      "screenshots/A_firefox_2.png"
+    ],
+    "crossBrowser": true,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.025738960113960114,
+    "channelDifferenceGreaterThan10Fraction": 0.0006870251661918328,
+    "meanAbsoluteChannelDifference": 0.029619242640075972
+  },
+  {
+    "case": "A",
+    "images": [
+      "screenshots/A_chromium_3.png",
+      "screenshots/A_firefox_3.png"
+    ],
+    "crossBrowser": true,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.025738960113960114,
+    "channelDifferenceGreaterThan10Fraction": 0.0006870251661918328,
+    "meanAbsoluteChannelDifference": 0.029619242640075972
+  },
+  {
+    "case": "C",
+    "images": [
+      "screenshots/C_chromium_1.png",
+      "screenshots/C_chromium_2.png"
+    ],
+    "crossBrowser": false,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.0,
+    "channelDifferenceGreaterThan10Fraction": 0.0,
+    "meanAbsoluteChannelDifference": 0.0
+  },
+  {
+    "case": "C",
+    "images": [
+      "screenshots/C_chromium_1.png",
+      "screenshots/C_chromium_3.png"
+    ],
+    "crossBrowser": false,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.0,
+    "channelDifferenceGreaterThan10Fraction": 0.0,
+    "meanAbsoluteChannelDifference": 0.0
+  },
+  {
+    "case": "C",
+    "images": [
+      "screenshots/C_chromium_1.png",
+      "screenshots/C_firefox_1.png"
+    ],
+    "crossBrowser": true,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.05289500237416904,
+    "channelDifferenceGreaterThan10Fraction": 0.0002329653371320038,
+    "meanAbsoluteChannelDifference": 0.026532822886989552
+  },
+  {
+    "case": "C",
+    "images": [
+      "screenshots/C_chromium_2.png",
+      "screenshots/C_chromium_3.png"
+    ],
+    "crossBrowser": false,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.0,
+    "channelDifferenceGreaterThan10Fraction": 0.0,
+    "meanAbsoluteChannelDifference": 0.0
+  },
+  {
+    "case": "C",
+    "images": [
+      "screenshots/C_chromium_2.png",
+      "screenshots/C_firefox_2.png"
+    ],
+    "crossBrowser": true,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.05289500237416904,
+    "channelDifferenceGreaterThan10Fraction": 0.0002329653371320038,
+    "meanAbsoluteChannelDifference": 0.026532822886989552
+  },
+  {
+    "case": "C",
+    "images": [
+      "screenshots/C_chromium_3.png",
+      "screenshots/C_firefox_3.png"
+    ],
+    "crossBrowser": true,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.05289500237416904,
+    "channelDifferenceGreaterThan10Fraction": 0.0002329653371320038,
+    "meanAbsoluteChannelDifference": 0.026532822886989552
+  },
+  {
+    "case": "A",
+    "images": [
+      "screenshots/A_firefox_1.png",
+      "screenshots/A_firefox_2.png"
+    ],
+    "crossBrowser": false,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.0,
+    "channelDifferenceGreaterThan10Fraction": 0.0,
+    "meanAbsoluteChannelDifference": 0.0
+  },
+  {
+    "case": "A",
+    "images": [
+      "screenshots/A_firefox_1.png",
+      "screenshots/A_firefox_3.png"
+    ],
+    "crossBrowser": false,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.0,
+    "channelDifferenceGreaterThan10Fraction": 0.0,
+    "meanAbsoluteChannelDifference": 0.0
+  },
+  {
+    "case": "A",
+    "images": [
+      "screenshots/A_firefox_2.png",
+      "screenshots/A_firefox_3.png"
+    ],
+    "crossBrowser": false,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.0,
+    "channelDifferenceGreaterThan10Fraction": 0.0,
+    "meanAbsoluteChannelDifference": 0.0
+  },
+  {
+    "case": "C",
+    "images": [
+      "screenshots/C_firefox_1.png",
+      "screenshots/C_firefox_2.png"
+    ],
+    "crossBrowser": false,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.0,
+    "channelDifferenceGreaterThan10Fraction": 0.0,
+    "meanAbsoluteChannelDifference": 0.0
+  },
+  {
+    "case": "C",
+    "images": [
+      "screenshots/C_firefox_1.png",
+      "screenshots/C_firefox_3.png"
+    ],
+    "crossBrowser": false,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.0,
+    "channelDifferenceGreaterThan10Fraction": 0.0,
+    "meanAbsoluteChannelDifference": 0.0
+  },
+  {
+    "case": "C",
+    "images": [
+      "screenshots/C_firefox_2.png",
+      "screenshots/C_firefox_3.png"
+    ],
+    "crossBrowser": false,
+    "cropLTRB": [
+      448,
+      45,
+      1280,
+      855
+    ],
+    "pixels": 673920,
+    "differentRGBFraction": 0.0,
+    "channelDifferenceGreaterThan10Fraction": 0.0,
+    "meanAbsoluteChannelDifference": 0.0
+  }
+]

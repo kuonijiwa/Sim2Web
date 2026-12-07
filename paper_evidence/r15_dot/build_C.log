@@ -1,0 +1,12 @@
+[slopemodel] 599508 points, 495965 cells
+[slopemodel] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[slopemodel] void cells: 0 (stress (no label matched))
+[slopemodel] connected mesh regions (blocks): 70021
+[slopemodel] internal block-contact faces removed from the exterior: 895769
+[slopemodel] layers: ['exterior'], sections: 151
+Index written to examples/3dec_slope/site/model_cache/index.json
+Package: examples/3dec_slope/site
+
+real	1m5.989s
+user	1m3.572s
+sys	0m4.151s

@@ -1,0 +1,578 @@
+[
+  {
+    "case": "A",
+    "browser": "chromium",
+    "run": 1,
+    "field": "TotalDisplacement",
+    "indexedRange": [
+      0.0,
+      0.01697235181927681
+    ],
+    "actorChecks": {
+      "section": {
+        "file": "model_cache/IV-2/sections/slice_x_63.vtp",
+        "vtpRange": [
+          0.0,
+          0.016923075541853905
+        ],
+        "browserRange": [
+          0,
+          0.016923075541853905
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "lutMatchesIndex": true
+      },
+      "layer:excavation": {
+        "file": "model_cache/IV-2/excavation_surface.vtp",
+        "vtpRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "browserRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "lutMatchesIndex": true
+      }
+    },
+    "coloringMatchesIndex": true,
+    "pass": true
+  },
+  {
+    "case": "A",
+    "browser": "chromium",
+    "run": 2,
+    "field": "TotalDisplacement",
+    "indexedRange": [
+      0.0,
+      0.01697235181927681
+    ],
+    "actorChecks": {
+      "section": {
+        "file": "model_cache/IV-2/sections/slice_x_63.vtp",
+        "vtpRange": [
+          0.0,
+          0.016923075541853905
+        ],
+        "browserRange": [
+          0,
+          0.016923075541853905
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "lutMatchesIndex": true
+      },
+      "layer:excavation": {
+        "file": "model_cache/IV-2/excavation_surface.vtp",
+        "vtpRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "browserRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "lutMatchesIndex": true
+      }
+    },
+    "coloringMatchesIndex": true,
+    "pass": true
+  },
+  {
+    "case": "A",
+    "browser": "chromium",
+    "run": 3,
+    "field": "TotalDisplacement",
+    "indexedRange": [
+      0.0,
+      0.01697235181927681
+    ],
+    "actorChecks": {
+      "layer:excavation": {
+        "file": "model_cache/IV-2/excavation_surface.vtp",
+        "vtpRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "browserRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "lutMatchesIndex": true
+      },
+      "section": {
+        "file": "model_cache/IV-2/sections/slice_x_63.vtp",
+        "vtpRange": [
+          0.0,
+          0.016923075541853905
+        ],
+        "browserRange": [
+          0,
+          0.016923075541853905
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "lutMatchesIndex": true
+      }
+    },
+    "coloringMatchesIndex": true,
+    "pass": true
+  },
+  {
+    "case": "C",
+    "browser": "chromium",
+    "run": 1,
+    "field": "TotalDisplacement",
+    "indexedRange": [
+      0.0,
+      0.014239802025258541
+    ],
+    "actorChecks": {
+      "section": {
+        "file": "model_cache/slopemodel/sections/slice_x_840.vtp",
+        "vtpRange": [
+          0.0,
+          0.0034516160376369953
+        ],
+        "browserRange": [
+          0,
+          0.0034516160376369953
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "lutMatchesIndex": true
+      },
+      "layer:exterior": {
+        "file": "model_cache/slopemodel/exterior_surface.vtp",
+        "vtpRange": [
+          0.0,
+          0.014239802025258541
+        ],
+        "browserRange": [
+          0,
+          0.014239802025258541
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "lutMatchesIndex": true
+      }
+    },
+    "coloringMatchesIndex": true,
+    "pass": true
+  },
+  {
+    "case": "C",
+    "browser": "chromium",
+    "run": 2,
+    "field": "TotalDisplacement",
+    "indexedRange": [
+      0.0,
+      0.014239802025258541
+    ],
+    "actorChecks": {
+      "layer:exterior": {
+        "file": "model_cache/slopemodel/exterior_surface.vtp",
+        "vtpRange": [
+          0.0,
+          0.014239802025258541
+        ],
+        "browserRange": [
+          0,
+          0.014239802025258541
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "lutMatchesIndex": true
+      },
+      "section": {
+        "file": "model_cache/slopemodel/sections/slice_x_840.vtp",
+        "vtpRange": [
+          0.0,
+          0.0034516160376369953
+        ],
+        "browserRange": [
+          0,
+          0.0034516160376369953
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "lutMatchesIndex": true
+      }
+    },
+    "coloringMatchesIndex": true,
+    "pass": true
+  },
+  {
+    "case": "C",
+    "browser": "chromium",
+    "run": 3,
+    "field": "TotalDisplacement",
+    "indexedRange": [
+      0.0,
+      0.014239802025258541
+    ],
+    "actorChecks": {
+      "section": {
+        "file": "model_cache/slopemodel/sections/slice_x_840.vtp",
+        "vtpRange": [
+          0.0,
+          0.0034516160376369953
+        ],
+        "browserRange": [
+          0,
+          0.0034516160376369953
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "lutMatchesIndex": true
+      },
+      "layer:exterior": {
+        "file": "model_cache/slopemodel/exterior_surface.vtp",
+        "vtpRange": [
+          0.0,
+          0.014239802025258541
+        ],
+        "browserRange": [
+          0,
+          0.014239802025258541
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "lutMatchesIndex": true
+      }
+    },
+    "coloringMatchesIndex": true,
+    "pass": true
+  },
+  {
+    "case": "A",
+    "browser": "firefox",
+    "run": 1,
+    "field": "TotalDisplacement",
+    "indexedRange": [
+      0.0,
+      0.01697235181927681
+    ],
+    "actorChecks": {
+      "section": {
+        "file": "model_cache/IV-2/sections/slice_x_63.vtp",
+        "vtpRange": [
+          0.0,
+          0.016923075541853905
+        ],
+        "browserRange": [
+          0,
+          0.016923075541853905
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "lutMatchesIndex": true
+      },
+      "layer:excavation": {
+        "file": "model_cache/IV-2/excavation_surface.vtp",
+        "vtpRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "browserRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "lutMatchesIndex": true
+      }
+    },
+    "coloringMatchesIndex": true,
+    "pass": true
+  },
+  {
+    "case": "A",
+    "browser": "firefox",
+    "run": 2,
+    "field": "TotalDisplacement",
+    "indexedRange": [
+      0.0,
+      0.01697235181927681
+    ],
+    "actorChecks": {
+      "section": {
+        "file": "model_cache/IV-2/sections/slice_x_63.vtp",
+        "vtpRange": [
+          0.0,
+          0.016923075541853905
+        ],
+        "browserRange": [
+          0,
+          0.016923075541853905
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "lutMatchesIndex": true
+      },
+      "layer:excavation": {
+        "file": "model_cache/IV-2/excavation_surface.vtp",
+        "vtpRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "browserRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "lutMatchesIndex": true
+      }
+    },
+    "coloringMatchesIndex": true,
+    "pass": true
+  },
+  {
+    "case": "A",
+    "browser": "firefox",
+    "run": 3,
+    "field": "TotalDisplacement",
+    "indexedRange": [
+      0.0,
+      0.01697235181927681
+    ],
+    "actorChecks": {
+      "section": {
+        "file": "model_cache/IV-2/sections/slice_x_63.vtp",
+        "vtpRange": [
+          0.0,
+          0.016923075541853905
+        ],
+        "browserRange": [
+          0,
+          0.016923075541853905
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "lutMatchesIndex": true
+      },
+      "layer:excavation": {
+        "file": "model_cache/IV-2/excavation_surface.vtp",
+        "vtpRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "browserRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "lutMatchesIndex": true
+      }
+    },
+    "coloringMatchesIndex": true,
+    "pass": true
+  },
+  {
+    "case": "C",
+    "browser": "firefox",
+    "run": 1,
+    "field": "TotalDisplacement",
+    "indexedRange": [
+      0.0,
+      0.014239802025258541
+    ],
+    "actorChecks": {
+      "section": {
+        "file": "model_cache/slopemodel/sections/slice_x_840.vtp",
+        "vtpRange": [
+          0.0,
+          0.0034516160376369953
+        ],
+        "browserRange": [
+          0,
+          0.0034516160376369953
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "lutMatchesIndex": true
+      },
+      "layer:exterior": {
+        "file": "model_cache/slopemodel/exterior_surface.vtp",
+        "vtpRange": [
+          0.0,
+          0.014239802025258541
+        ],
+        "browserRange": [
+          0,
+          0.014239802025258541
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "lutMatchesIndex": true
+      }
+    },
+    "coloringMatchesIndex": true,
+    "pass": true
+  },
+  {
+    "case": "C",
+    "browser": "firefox",
+    "run": 2,
+    "field": "TotalDisplacement",
+    "indexedRange": [
+      0.0,
+      0.014239802025258541
+    ],
+    "actorChecks": {
+      "section": {
+        "file": "model_cache/slopemodel/sections/slice_x_840.vtp",
+        "vtpRange": [
+          0.0,
+          0.0034516160376369953
+        ],
+        "browserRange": [
+          0,
+          0.0034516160376369953
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "lutMatchesIndex": true
+      },
+      "layer:exterior": {
+        "file": "model_cache/slopemodel/exterior_surface.vtp",
+        "vtpRange": [
+          0.0,
+          0.014239802025258541
+        ],
+        "browserRange": [
+          0,
+          0.014239802025258541
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "lutMatchesIndex": true
+      }
+    },
+    "coloringMatchesIndex": true,
+    "pass": true
+  },
+  {
+    "case": "C",
+    "browser": "firefox",
+    "run": 3,
+    "field": "TotalDisplacement",
+    "indexedRange": [
+      0.0,
+      0.014239802025258541
+    ],
+    "actorChecks": {
+      "section": {
+        "file": "model_cache/slopemodel/sections/slice_x_840.vtp",
+        "vtpRange": [
+          0.0,
+          0.0034516160376369953
+        ],
+        "browserRange": [
+          0,
+          0.0034516160376369953
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "lutMatchesIndex": true
+      },
+      "layer:exterior": {
+        "file": "model_cache/slopemodel/exterior_surface.vtp",
+        "vtpRange": [
+          0.0,
+          0.014239802025258541
+        ],
+        "browserRange": [
+          0,
+          0.014239802025258541
+        ],
+        "matchesVTP": true,
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "lutMatchesIndex": true
+      }
+    },
+    "coloringMatchesIndex": true,
+    "pass": true
+  }
+]
