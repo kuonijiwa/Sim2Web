@@ -6,6 +6,8 @@ orthonormal face basis. No publication classifier or normal ray is called.
 """
 import sys
 from pathlib import Path
+import hashlib
+import json
 from collections import Counter
 import csv
 import numpy as np
@@ -43,11 +45,21 @@ def run(k):
     cfg, source = case(k)
     if "--release" in sys.argv:
         cfg.output.dir = str(Path(cfg.output_dir).parent/"geometry_release")
+    product_file=next(cfg.cache_dir.rglob("exterior_surface.vtp"))
+    with source.open("rb") as stream:
+        source_hash=hashlib.file_digest(stream,"sha256").hexdigest()
+    fingerprints={"product":hashlib.sha256(product_file.read_bytes()).hexdigest(),
+                  "source":source_hash,
+                  "script":hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
+    receipt=out/(k+"_classification_inputs.json")
+    if receipt.exists() and json.loads(receipt.read_text(encoding="utf8"))==fingerprints and (out/(k+"_classification.csv")).exists():
+        print(k, "completed classification matches both source and product",flush=True)
+        return
     mesh = pv.read(source)
     mesh.cell_data["owner"] = np.arange(mesh.n_cells)
     solid = mesh.extract_cells(~identify_void(mesh,cfg).mask)
     ref = solid.clean(tolerance=1e-7,produce_merge_map=False,average_point_data=False).extract_surface()
-    product = pv.read(next(cfg.cache_dir.rglob("exterior_surface.vtp")))
+    product = pv.read(product_file)
     copy = ref.copy()
     copy.points = copy.points.astype("float32")
     multiset = Counter(face_keys(product))
@@ -119,6 +131,8 @@ def run(k):
         plot.add_mesh(bad,color="red",show_edges=True)
         plot.camera_position="iso"
         plot.show(screenshot=str(out/(k+"_exposed.png")))
+    save(receipt,fingerprints)
+
 if __name__=="__main__":
     for k in [v for v in sys.argv[1:] if not v.startswith("--")] or ["C","F"]:
         run(k)

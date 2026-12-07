@@ -66,9 +66,12 @@ def build():
     numbers.append(["图 3 图题 / D","17,004 面、6,418 m²、89,901 内部面",f"{d['faces']:,} 面、{d['area']:,.3f} m²；开挖层剔除 {d['internal_faces_removed']:,}，外表面剔除 {d['internal_contact_faces']:,}",ref("timings/D/1/build_report.json")])
     lines=["# SOFTX-D-26-01689 · r14 返修与发布核验","","## 修复清单","",*table(["问题","修复","回归","结果"],fix),"","## 论文数字对照","","表 3 一行中的数字依次为主表面面数、主表面 MB、剖面数、完整包 MB、Windows 构建秒数。所有 MB 为十进制。","",*table(["位置","原稿或来源","v0.2.1 实测","记录"],numbers)]
     lines+=["","## 几何与数值核验","","默认缝宽容差为原始阶段包围盒对角线的 10⁻⁶，随单位缩放，独立于两侧网格尺寸。接触要求严格小于容差；等号按真实缝处理。整面覆盖试验补足五点采样可能遗漏的边角。不协调界面仍可出现 T 形网格边。"]
+    open_cases=[x for x in syn if int(x["open_edges"])]
+    lines+=["",f"全部 {len(syn)} 个合成模型的面集都与参考对应。{len(open_cases)} 个不协调网格存在未细分的 T 形边；逐边统计为 "+", ".join(f"{x['test']} {x['open_edges']}（参考 {x['reference_open_edges']}）" for x in open_cases)+"。面积和覆盖检查不能替代网格拓扑闭合检查。"+ref("T1_contacts/synthetic.csv")]
     for k in "CDF":
+        gap=read(HERE/f"timings/{k}/1/build_report.json")["stages"][0]["contact_gap_tolerance"]
         x=read(HERE/f"T1_contacts/{k}.json");old=read(HERE/f"r13_baseline/T1_contacts/{k}.json")
-        lines.append(f"- {k} 外表面 {old['published_faces']:,} → {x['published_faces']:,} 面；焊合参考 {x['reference_faces']:,} 面，参考独有 {x['missing']:,} 面、{x['missing_area']:,.6g} m²，发布独有 {x['extra']:,} 面、{x['extra_area']:,.6g} m²。"+ref(f"T1_contacts/{k}.json"))
+        lines.append(f"- {k} 外表面 {old['published_faces']:,} → {x['published_faces']:,} 面，实际缝宽容差 {gap:.8g} m；焊合参考 {x['reference_faces']:,} 面，参考独有 {x['missing']:,} 面、{x['missing_area']:,.6g} m²，发布独有 {x['extra']:,} 面、{x['extra_area']:,.6g} m²。"+ref(f"T1_contacts/{k}.json"))
         if k in "CF":
             cl=read(HERE/f"T1_contacts/{k}_classification.json")
             lines.append("  分类（面积指整面面积）"+ "；".join(f"({g}) {cl[g]['faces']:,} 面 / {cl[g]['area']:,.6g} m²" for g in "abc")+f"。其中 (b) 未覆盖面积 {cl['b']['uncovered_area']:.6g} m²。"+ref(f"T1_contacts/{k}_classification.csv"))
