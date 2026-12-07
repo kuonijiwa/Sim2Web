@@ -100,3 +100,13 @@ def test_coincident_same_side_is_not_an_internal_contact():
     solid = pv.merge([cube, cube], merge_points=False)
     outer, _, n = split_internal_faces(solid.extract_surface(), solid)
     assert n == 0 and outer.n_cells == 12
+
+
+def test_partial_contact_keeps_face_with_exposed_border():
+    large = pv.ImageData(dimensions=(2, 2, 2)).cast_to_unstructured_grid()
+    neighbour = pv.ImageData(dimensions=(2, 2, 2), origin=(1, .01, .01),
+                             spacing=(1, .98, .98)).cast_to_unstructured_grid()
+    solid = pv.merge([large, neighbour], merge_points=False)
+    outer, _, removed = split_internal_faces(solid.extract_surface(), solid)
+    # The small face is covered; the large one has a narrow exposed rim.
+    assert removed == 1 and outer.n_cells == 11

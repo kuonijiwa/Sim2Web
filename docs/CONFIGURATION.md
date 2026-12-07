@@ -239,7 +239,10 @@ box diagonal. This scales with a change of coordinate units and decouples the
 decision from face size, which can vary strongly on either side of a contact.
 Use a smaller value for openings close to the acquisition resolution.
 Exact shared vertex sets are identified first. The geometric method checks
-the opposing boundary at multiple locations, including nonconforming contacts.
+the opposing boundary at multiple locations and confirms full overlap by
+subtracting the projected opposing triangles within the gap slab. A partially
+covered face with an exposed rim is retained. Area residuals below 1e-10 of
+the tested triangle area are treated as arithmetic roundoff.
 The upper distance limit is exclusive. The separate excavation
 `contact_tolerance` selects solid/void boundary vertices or bounding planes.
 The build report records the effective absolute contact gap.

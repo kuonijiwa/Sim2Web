@@ -151,6 +151,109 @@ def contact_gap(bounds, configured=None):
     return configured if configured is not None else 1e-6 * float(np.linalg.norm(b[1::2] - b[0::2]))
 
 
+def _clip_polygon(vertices, signed):
+    """Clip a convex polygon by signed distances to a half-space boundary."""
+    if len(vertices) == 0 or np.all(signed < 0):
+        return vertices[:0]
+    if np.all(signed >= 0):
+        return vertices
+    kept = []
+    for j, b in enumerate(vertices):
+        a, da, db = vertices[j - 1], signed[j - 1], signed[j]
+        if (da < 0) != (db < 0):
+            kept.append(a + (b - a) * (da / (da - db)))
+        if db >= 0:
+            kept.append(b)
+    return np.asarray(kept)
+
+
+def _subtract_convex(polygon, cover):
+    """Partition the portion of a convex polygon outside a CCW convex cover."""
+    outside = []
+    for a, b in zip(cover, np.roll(cover, -1, axis=0)):
+        if not len(polygon):
+            break
+        edge = b - a
+        if not np.any(edge):
+            continue
+        delta = polygon - a
+        signed = edge[0] * delta[:, 1] - edge[1] * delta[:, 0]
+        if np.any(signed < 0):
+            piece = _clip_polygon(polygon, -signed)
+            if len(piece) >= 3:
+                outside.append(piece)
+        polygon = _clip_polygon(polygon, signed)
+    return outside
+
+
+def _twice_area(poly):
+    return float(np.dot(poly[:, 0], np.roll(poly[:, 1], -1)) -
+                 np.dot(poly[:, 1], np.roll(poly[:, 0], -1)))
+
+
+def _covered_samples(surface, shell, candidates, gap):
+    """Confirm full projected coverage of every candidate triangle within the gap.
+
+    A contact can span multiple nonconforming neighbours. Subtract their
+    slab-clipped projections from the source triangle; a finite uncovered
+    patch keeps the entire source face. No geometry is clipped for publication.
+    """
+    result = candidates.copy()
+    subset = surface.copy(deep=False)
+    subset.cell_data["_candidate_face"] = np.arange(surface.n_cells)
+    src = subset.extract_cells(candidates).extract_surface().triangulate()
+    src_face = np.asarray(src.cell_data["_candidate_face"])
+    target = shell.triangulate()
+    tri = np.asarray(target.points, dtype=float)[target.faces.reshape(-1, 4)[:, 1:]]
+    lo, hi = tri.min(axis=1), tri.max(axis=1)
+    normals = np.cross(tri[:, 1] - tri[:, 0], tri[:, 2] - tri[:, 0])
+    locator = vtk.vtkStaticCellLocator()
+    locator.SetDataSet(target)
+    locator.BuildLocator()
+    ids = vtk.vtkIdList()
+    src_tri = np.asarray(src.points, dtype=float)[src.faces.reshape(-1, 4)[:, 1:]]
+    for face, corners in zip(src_face, src_tri):
+        if not result[face]:
+            continue
+        ab, ac = corners[1:] - corners[0]
+        normal = np.cross(ab, ac)
+        area2 = np.linalg.norm(normal)
+        if not area2:
+            result[face] = False
+            continue
+        normal /= area2
+        u = ab / np.linalg.norm(ab)
+        basis = np.column_stack((u, np.cross(normal, u), normal))
+        small, large = corners.min(axis=0) - gap, corners.max(axis=0) + gap
+        ids.Reset()
+        locator.FindCellsWithinBounds(np.column_stack((small, large)).ravel(), ids)
+        group = np.fromiter((ids.GetId(j) for j in range(ids.GetNumberOfIds())), dtype=int)
+        select = ((lo[group] <= large).all(axis=1) & (hi[group] >= small).all(axis=1)
+                  & ((normals[group] @ normal) < 0))
+        remaining = [((corners - corners[0]) @ basis)[:, :2]]
+        for xyz in tri[group[select]]:
+            local = (xyz - corners[0]) @ basis
+            if np.min(local[:, 2]) >= gap or np.max(local[:, 2]) <= -gap:
+                continue
+            clip = _clip_polygon(local, gap - local[:, 2])
+            clip = _clip_polygon(clip, gap + clip[:, 2]) if len(clip) else clip
+            if len(clip) < 3:
+                continue
+            cover = clip[:, :2]
+            signed_area = _twice_area(cover)
+            if not signed_area:
+                continue
+            if signed_area < 0:
+                cover = cover[::-1]
+            remaining = [piece for poly in remaining for piece in _subtract_convex(poly, cover)
+                         if abs(_twice_area(piece)) > area2 * 1e-12]
+            if not remaining:
+                break
+        if sum(abs(_twice_area(poly)) for poly in remaining) > area2 * 1e-10:
+            result[face] = False
+    return result
+
+
 def enclosed_faces(surface, solid, gap_tolerance=None, candidates=None):
     """Test for an opposing solid boundary within a short outward normal segment.
 
@@ -198,7 +301,7 @@ def enclosed_faces(surface, solid, gap_tolerance=None, candidates=None):
                 break
         else:
             mask[face] = True
-    return mask
+    return _covered_samples(surface, shell, mask, gap) if mask.any() else mask
 
 
 def split_internal_faces(surface, solid=None, method: str = "geometric", gap_tolerance=None):
