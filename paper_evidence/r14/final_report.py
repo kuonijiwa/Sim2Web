@@ -79,7 +79,7 @@ def build():
         "单位检查中，两组非重力低梯度应力场（Pa 声明为 kPa、kPa 声明为 MPa）推得约 20 kN/m³，错配仍通过。独立实验为单位自检的局限提供了反例。T4 的无名无声明、显式矛盾和未支持顺序按预期拒绝，受支持的 Abaqus 别名可构建并验证。显式启用覆盖时，矛盾顺序可构建，独立验证仍报告矛盾并退出 1。","",
         "## 实验条件与交付","","Windows 同机、同一 GPT 会话；正式构建与验证串行独立启动进程。三轮分别保留命令、退出码、时间、空闲内存和运行前 CPU 负载；未清除操作系统文件缓存。无 Linux 环境。ParaView 5.13.3 和 trame/browser 两列使用 r13、r6 已归档数据。控制量和随输出改变的体积均有来源记录。",
         "", "修复文件按功能列示：草稿和工作台使用 inspect.py、workbench/src/lib/model.js；字段归属、别名和计算精度使用 fields.py、vtkxml.py、pipeline.py；单位状态使用 checks.py、pipeline.py；整面接触判据使用 geometry.py、config.py；预算使用 validate.py、config.py。算例 D 配置启用按连通区域保留剖面间断。Python 回归在 tests/test_release_contract.py、test_workbench.py 和 test_convert.py；Exodus 测试网格生成器修复了 HEX8 节点顺序。", "",
-        "C、F 的独立分类使用焊合参考三角形与容差带内相向面的投影交集面积；(a) 为整面覆盖，(b) 有真实露出，(c) 为零面积或无法归类。面积单位 m²。诊断用的仅抽样算法曾把部分外露边带当作接触面，原始坐标与位置图保存在 T1_contacts/centre_samples_only。", "",
+        "C、F 的独立分类使用焊合参考三角形与容差带内相向面的投影交集面积；(a) 为整面覆盖，(b) 有真实露出，(c) 为其他情形。F 有两张参考面在焊合后顶点移动 4.24×10⁻⁵ m，按坐标键会落入参考独有。原始母单元和 Float32 顶点逐位核对分别定位到发布面 20144、20134，两张都保留在输出中。详细记录见 T1_contacts/F_native_face_check.json。面积单位 m²。诊断用的仅抽样算法曾把部分外露边带当作接触面，原始坐标与位置图保存在 T1_contacts/centre_samples_only。", "",
         "正式输入清单见 "+ref("source_check.csv")+"；生成表 1 时逐案断言输入 SHA-256、字节数和单元数与 r13 相同。"]
     volume=p["max_volume_probe_displacement_error"]
     lines+=["",f"作为与旧版探针列的直接对照，保留的全体积 vtkProbeFilter 位移统计最大差为 {volume['volume_max_abs_m']:.7g} m（{volume['case']} / {volume['field']}）。不连续边界处体积定位器可能选择另一侧。来源边预算另外采用已知母单元和独立插值。"+ref("volume_probe.csv")]

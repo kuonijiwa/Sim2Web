@@ -69,6 +69,6 @@ if __name__=="__main__":
             p.check_returncode()
             counts=json.loads((measure.out/(k+"_classification.json")).read_text(encoding="utf8"))
             if counts["b"]["faces"]:
-                for script in ("exposed_detail.py","trace_overlap.py"):
+                for script in ("exposed_detail.py","trace_overlap.py","reconcile.py"):
                     subprocess.run([sys.executable,str(measure.out/script),k],check=True)
         print("Audited",k,flush=True)

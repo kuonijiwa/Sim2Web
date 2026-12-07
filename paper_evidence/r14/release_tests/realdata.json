@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "-m",
+    "realdata",
+    "--disable-warnings",
+    "--basetemp=F:\\sim2web_r14_measurements\\release_contract_realdata"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 2675.076313599944,
+  "realdata": "1",
+  "release_candidate": "de3c9f13c898ea93e57cbfbc68a226ed7ece3078"
+}
