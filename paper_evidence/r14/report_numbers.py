@@ -12,7 +12,7 @@ def collect():
         v=read(d); assert not v["failures"], (k,v["failures"])
         for stage,s in v["stages"].items():
             assert s["relative_error_budget"]["limit"]==5e-5
-            validations.append(dict(case=k,stage=stage,exact_arrays=s["exact_arrays"],tuple_count=s["exact_tuples"],mismatches=s["exact_mismatches"],files=s["files"],field_edge_probes=s["edge_probe_points"],volume_probes=s["volume_only_probe_points"],unlocated_volume=s["unlocated_section_points"]))
+            validations.append(dict(case=k,stage=stage,exact_arrays=s["exact_arrays"],tuple_count=s["exact_tuples"],mismatches=s["exact_mismatches"],files=s["files"],field_edge_probes=s.get("edge_probe_points",0),volume_probes=s.get("volume_only_probe_points",0),unlocated_volume=s["unlocated_section_points"]))
             for cat,fields in s["relative_error_budget"]["fields"].items():
                 for field,x in fields.items():
                     rows.append(dict(case=k,stage=stage,category=cat,field=field,**x))

@@ -2,7 +2,7 @@
 import csv,json,re
 from pathlib import Path
 from statistics import median
-from common import HERE, save
+from common import HERE, ROOT, save
 from tables import table,read,med
 def rows(p):
     with (HERE/p).open(encoding="utf-8-sig",newline="") as f:return list(csv.DictReader(f))
@@ -25,7 +25,7 @@ def build():
     numbers=[]
     for i,r in enumerate(num):
         k=r['case']
-        numbers.append(["表 1 / "+k,"初稿相应输入",f"{r['cells']:,} 单元；{r['source_bytes']:,} B",ref("case_numbers.jsonl",i+1)])
+        numbers.append(["表 1 / "+k,"与 r13 源 VTU 的 SHA-256、字节、单元数逐项相同",f"{r['cells']:,} 单元；{r['source_bytes']:,} B",ref("case_numbers.jsonl",i+1)])
         if k in old:
             numbers.append(["表 3 / "+k,old[k],f"{r['main_faces']:,} / {r['main_bytes']/1e6:.3f} / {r['sections']} / {median(r['package_MB']):.3f} / {median(r['build_s']):.2f}",ref("case_numbers.jsonl",i+1)])
     base=[x for x in num if x["case"] in list("ABCDEF")]
@@ -42,6 +42,13 @@ def build():
         ["§3.3 / 浏览器核对","A/C/D 180/180/270",", ".join(f"{a['case']} {a['checks']} 次，失败 {a['failed']}" for a in br),ref("web/render_checks.json")],
         ["§3.3 / 参数扫描","28 次","；".join(f"{a['case']} {a['same']}/{a['combinations']} 一致" for a in power),ref("web/sensitivity_counts.json")],
         ["§3.3 / 预算","新增，作者最终设为 5e-5","；".join(f"{c} {x:.7g}" for c,x in p['max_ratio'].items()),ref("field_maxima.csv")]]
+    old_table=(ROOT/"paper_evidence/web_slicing_figures_stages/web_slicing/table6.md").read_text(encoding="utf8").splitlines()
+    new_table=(HERE/"r14_TABLE_4.md").read_text(encoding="utf8").splitlines()
+    for prefix in ("Transfer before", "Time to first", "Per-section switch", "Browser memory", "First-visit section"):
+        before=[l.split("|")[-2].strip() for l in old_table if l.startswith("| "+prefix)]
+        after=[(i,l.split("|")[-2].strip()) for i,l in enumerate(new_table,1) if l.startswith("| "+prefix)]
+        for j,(line,val) in enumerate(after):
+            numbers.append(["表 4 / "+("LAN","4G")[j]+" / "+prefix,before[j] if before else "原表未单列",val,ref("r14_TABLE_4.md",line)])
     test_counts=[]
     for kind in ["python","viewer","workbench","realdata"]:
         t=(HERE/f"release_tests/{kind}.log").read_text(encoding="utf8",errors="replace")
@@ -66,9 +73,28 @@ def build():
             cl=read(HERE/f"T1_contacts/{k}_classification.json")
             lines.append("  分类（面积指整面面积）"+ "；".join(f"({g}) {cl[g]['faces']:,} 面 / {cl[g]['area']:,.6g} m²" for g in "abc")+f"。其中 (b) 未覆盖面积 {cl['b']['uncovered_area']:.6g} m²。"+ref(f"T1_contacts/{k}_classification.csv"))
     lines+=["","Abaqus 预算以角点线性化后的 VTU 为起点。r13 T5 的曲轴中主应力相对完整二次 ODB 的最大误差 36.02% 色标跨度、RMS 1.00%；该简化单独报告。节点平均显示副本、类别与来源 ID 不参与定量预算。全零参考字段仅允许零误差。","",
-        "单位检查结果表达重力梯度相容性；构造应力可形成物理假阳性。独立实验为单位自检的局限提供了反例。T4 的无名无声明、显式矛盾和未支持顺序按预期拒绝，受支持的 Abaqus 别名可构建并验证。","",
+        "单位检查中，两组非重力低梯度应力场（Pa 声明为 kPa、kPa 声明为 MPa）推得约 20 kN/m³，错配仍通过。独立实验为单位自检的局限提供了反例。T4 的无名无声明、显式矛盾和未支持顺序按预期拒绝，受支持的 Abaqus 别名可构建并验证。显式启用覆盖时，矛盾顺序可构建，独立验证仍报告矛盾并退出 1。","",
         "## 实验条件与交付","","Windows 同机、同一 GPT 会话；正式构建与验证串行独立启动进程。三轮分别保留命令、退出码、时间、空闲内存和运行前 CPU 负载；未清除操作系统文件缓存。无 Linux 环境。ParaView 5.13.3 和 trame/browser 两列使用 r13、r6 已归档数据。控制量和随输出改变的体积均有来源记录。",
-        "", "改动文件见修复分支的 Git 差异。详细步骤和拍图差异见证据目录。"]
+        "", "修复文件按功能列示：草稿和工作台使用 inspect.py、workbench/src/lib/model.js；字段归属、别名和计算精度使用 fields.py、vtkxml.py、pipeline.py；单位状态使用 checks.py、pipeline.py；整面接触判据使用 geometry.py、config.py；预算使用 validate.py、config.py。算例 D 配置启用按连通区域保留剖面间断。Python 回归在 tests/test_release_contract.py、test_workbench.py 和 test_convert.py；Exodus 测试网格生成器修复了 HEX8 节点顺序。", "",
+        "C、F 的独立分类使用焊合参考三角形与容差带内相向面的投影交集面积；(a) 为整面覆盖，(b) 有真实露出，(c) 为零面积或无法归类。面积单位 m²。诊断用的仅抽样算法曾把部分外露边带当作接触面，原始坐标与位置图保存在 T1_contacts/centre_samples_only。", "",
+        "正式输入清单见 "+ref("r13_baseline/source_inventory.json")+"；生成表 1 时逐案断言输入 SHA-256、字节数和单元数与 r13 相同。"]
+    prior_syn=rows("r13_baseline/T1_contacts/synthetic.csv")
+    previous={x["test"]:x for x in prior_syn}
+    changes=[x["test"] for x in syn if x["test"] in previous and (x["missing"],x["extra"])!=(previous[x["test"]]["missing"],previous[x["test"]]["extra"])]
+    prior_unit={tuple(x[n] for n in ("scenario","true","declared")):x for x in rows("r13_baseline/T3_units/matrix.csv")}
+    n_unit=sum(x["result"]!=prior_unit[tuple(x[n] for n in ("scenario","true","declared"))]["result"] for x in unit)
+    lines+=["","## r13 回归对照","",f"T1 共 {len(syn)} 个解析或焊合参考的合成网格。逐面多删、少删数发生变化的模型为 {', '.join(changes)}。薄层和非协调网格边数见原始 CSV。"+ref("T1_contacts/synthetic.csv"),"",
+        f"T3 相同 81 个场与单位组合中，{n_unit} 个改变了判定。r13 为 17 一致、46 警告、18 无法判定。算例 A 的开挖重分布场垂直梯度拟合度不足，标为无法判定。"+ref("T3_units/matrix.csv"),""]
+    old_order={r["test"]:r for r in read(HERE/"r13_baseline/T4_order/builds.json")}
+    current_order=read(HERE/"T4_order/builds.json")
+    lines+=table(["T4 输入","r13 构建退出码","v0.2.1 构建退出码","v0.2.1 验证退出码"],[[x["test"],old_order.get(x["test"],{}).get("exit","—"),x["exit"],x.get("validation",{}).get("exit","—")] for x in current_order])
+    figs=HERE/"figure_check"
+    if (figs/"print_check.json").exists():
+        checked=read(figs/"print_check.json");delta=read(figs/"comparison.json")
+        lines+=["","## 图件核对","",f"按 r11 原相机重新渲染并对齐像素，归档更新的图为 {', '.join(sorted(checked))}。保留 Turbo、16.5 cm 印刷宽度和 600 dpi。图 3 为稿件的工作台图。图 6 的通用网格与 §3.2 的紧凑 VTP 使用不同字段和序列化选项，分别引用各自实际文件字节数。"+ref("figure_check/print_check.json")]
+        fractions=", ".join(f"{k}: {100*delta['case_'+k].get('fraction_gt16',1):.4f}%" for k in "ABCDEF")
+        lines+=["","图 4 原相机下每个面板 RGB 最大通道差超过 16/255 的像素占比为 "+fractions+"。"+ref("figure_check/comparison.json")]
+    lines+=["",f"T9 的 4,999,700 单元输入采用自动保留外表面。r13 完整验证退出 1，v0.2.1 完整验证退出 0。{s['exact_arrays']} 个源对齐数组中逐位核对失败 {s['exact_mismatches']} 个。"+ref("candidate/5M/1/validate/validation_summary.json")]
     rel=read(HERE/"release.json")
     lines+=["","## Release 与归档","",f"GitHub Release：{rel['url']}。Zenodo：{rel.get('doi') or rel.get('zenodo_status','待查')}。","","## 需要作者决定的事项","","使用 5e-5 默认上限，并在论文中报告各字段的实际最大值。请依据表中的新测量替换正文、英文表格和图题，区分完整输出和抽样输出。"]
     (HERE/"r14_REPORT.md").write_text("\n".join(lines)+"\n",encoding="utf8")

@@ -23,7 +23,7 @@ def sensitivity():
 
 def browser():
     chrome="C:/Program Files/Google/Chrome/Application/chrome.exe"
-    for k in "ACD":
+    for k in "ACDBF":
         run(["node","benchmark/browser_benchmark.mjs","--site",str(TEMP/k/"site"),"--browser",chrome,"--runs","3","--sections","10","--out",str(out/(k+"_browser.json"))],k+"_browser")
     work=TEMP/"web_slicing";work.mkdir(exist_ok=True)
     for k in "AC":

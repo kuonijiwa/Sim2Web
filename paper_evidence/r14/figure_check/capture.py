@@ -41,7 +41,7 @@ finally:
     srv.shutdown();srv.server_close()
 base=Path("C:/swv_r4_20261121/pv_baselines_corrected/C/surface.vtp")
 surf=next((TEMP/"C/site/model_cache").rglob("exterior_surface.vtp"))
-run([sys.executable,suite/"render_case_c.py",base,surf,work/"plots"],"render_c")
+run([sys.executable,out/"render_case_c.py",base,surf,work/"plots"],"render_c")
 stats={}
 for folder,names in [("captures",["steps","diagnostics","pit",*["case_"+k for k in "ABCDEF"]]),("plots",["surface_a","surface_b","detail_a","detail_b"])]:
     for name in names:
@@ -60,6 +60,9 @@ for i,name,final in [(2,"fig2_workbench.png","Fig3_workbench.png"),(6,"fig6_inte
     shutil.copy2(work/"delivery"/name,out/final)
 if any(stats["case_"+k].get("fraction_gt16",1)>.0001 for k in "ABCDEF"):
     shutil.copy2(work/"delivery/fig4_published_cases.png",out/"Fig4_published_cases.png")
+
+loaded=json.loads((work/"delivery/print_check.json").read_text(encoding="utf8"))["figures"]
+(out/"print_check.json").write_text(json.dumps({f"Fig{dest}":loaded[str(i)] for i,dest in [(2,3),(4,4),(6,6)] if any(out.glob(f"Fig{dest}_*.png"))},indent=2,ensure_ascii=False)+"\n",encoding="utf8")
 
 for png in out.glob("Fig*.png"):
     with Image.open(png) as image:

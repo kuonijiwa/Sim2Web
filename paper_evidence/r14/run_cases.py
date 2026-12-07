@@ -27,6 +27,7 @@ def measure(k, trial, tasks, batch):
     cfg = config(k)
     site = TEMP / k / "site"
     cache = site / load_config(cfg).output.cache
+    success = True
     for task in tasks:
         action = "validate" if task == "sample" else task
         args = [sys.executable, "-m", "sim2web", action, str(cfg), "--set", "output.dir="+str(site)]
@@ -56,8 +57,11 @@ def measure(k, trial, tasks, batch):
             shutil.copy2(cache/"build_report.json", folder/"build_report.json")
         (folder/(task+".json")).write_text(json.dumps(result,indent=2)+"\n",encoding="utf8")
         print(k,trial,task,rc,round(result["seconds"],2),flush=True)
-        if action=="build" and rc:
-            break
+        if rc:
+            success=False
+            if action=="build":
+                break
+    return success
 
 if __name__ == "__main__":
     ap=argparse.ArgumentParser()
@@ -66,6 +70,8 @@ if __name__ == "__main__":
     ap.add_argument("--trials",type=int,default=3)
     ap.add_argument("--tasks",nargs="+",default=["build","validate","sample"])
     a=ap.parse_args()
+    success=True
     for i in range(1,a.trials+1):
         for k in a.cases:
-            measure(k,i,a.tasks,a.batch)
+            success=measure(k,i,a.tasks,a.batch) and success
+    sys.exit(0 if success else 1)
