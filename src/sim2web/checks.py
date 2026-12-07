@@ -33,7 +33,8 @@ def stress_unit_check(mesh, stress_name: str, zz_column: int, declared: str = ""
     z = coords[keep, 2]
     szz = s[keep, zz_column]
     if szz.size < 100 or np.ptp(z) <= 0:
-        return {"status": "not enough stressed cells"}
+        return {"status": "not enough stressed cells", "assessment": "indeterminate", "reason": "not enough stressed cells",
+                "equivalent_unit_weight_kN_m3": None}
     edges = np.linspace(z.min(), z.max(), bins + 1)
     idx = np.clip(np.digitize(z, edges) - 1, 0, bins - 1)
     zc, med = [], []
@@ -43,7 +44,8 @@ def stress_unit_check(mesh, stress_name: str, zz_column: int, declared: str = ""
             zc.append(z[sel].mean())
             med.append(np.median(szz[sel]))
     if len(zc) < 4:
-        return {"status": "not enough depth bins"}
+        return {"status": "not enough depth bins", "assessment": "indeterminate", "reason": "not enough depth bins",
+                "equivalent_unit_weight_kN_m3": None}
     slope, intercept = np.polyfit(zc, med, 1)        # σzz per metre of elevation
     resid = np.asarray(med) - (slope * np.asarray(zc) + intercept)
     r2 = 1 - float(np.sum(resid ** 2)) / float(np.sum((np.asarray(med) - np.mean(med)) ** 2) or 1)
@@ -60,4 +62,13 @@ def stress_unit_check(mesh, stress_name: str, zz_column: int, declared: str = ""
     if declared:
         result["declared"] = declared
         result["declared_consistent"] = declared in consistent
+    result["equivalent_unit_weight_kN_m3"] = result.get(f"implied_unit_weight_kN_m3_if_{declared}")
+    if not consistent or slope <= 0 or r2 < 0.5:
+        result.update(assessment="indeterminate", reason="no supported gravity-like vertical stress gradient")
+        result.pop("declared_consistent", None)
+        result["consistent_units"] = []
+    elif not declared:
+        result.update(assessment="indeterminate", reason="no declared unit")
+    else:
+        result["assessment"] = "consistent" if declared in consistent else "inconsistent"
     return result

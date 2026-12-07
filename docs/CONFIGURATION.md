@@ -38,6 +38,12 @@ independently of the build. Accepted orders:
 | `XX,YY,ZZ,XY,YZ,XZ` | Voigt order used by several FE codes |
 | `XX,YY,ZZ,XY,YZ,ZX` | Voigt-type order (ZX is the same component as XZ) |
 
+When names are missing, inspection writes an empty required order. The CLI
+rejects that draft until the analyst declares the solver order, and the
+workbench requires an explicit choice. Inspection does not assume a column
+for vertical stress. A complete named set S11, S22, S33, S12, S13, S23 is
+mapped to XX, YY, ZZ, XY, XZ, YZ in the order actually stored.
+
 Declaring the wrong order changes the principal stresses, not the normal
 components. Sim2Web v0.1 assumed `XY,YZ,XZ` for the FLAC3D cases although the
 files declare `XY,XZ,YZ`; see `CHANGELOG.md` for the effect.
@@ -48,6 +54,13 @@ vertical stress gradient: under gravity |σzz| grows by the unit weight
 order of magnitude decides. `build` warns when the declared unit is implausible
 (`fields.stress.unit_check: false` disables the check, e.g. for models without
 gravity).
+
+The stage report records `stress_unit_check.assessment` and
+`equivalent_unit_weight_kN_m3`. A plausible gravity-like fit whose inferred
+unit matches the declaration is consistent. A fit supporting a different unit
+emits an inconsistent warning. Insufficient occupied depth bins, an unsupported
+gradient, a reversed slope or a poor linear fit (R² below 0.5) give an explicit
+indeterminate result. A plausible gradient alone cannot establish the physical unit.
 
 Units and signs are never changed. Principal stresses are sorted
 algebraically: with the compression-negative convention of FLAC3D and 3DEC,
@@ -115,7 +128,7 @@ input:
 | `exterior.enabled` | `true` | extract the boundary of the retained solid |
 | `exterior.split_by_group` | `true` | one surface per group, so internal group boundaries are kept |
 | `exterior.internal_faces` | `auto` | faces with solid on both sides (block contacts, zones generated without merged gridpoints): `auto` drops them when the solid has more than one connected mesh region and otherwise leaves the surface unchanged; `keep`, `drop`, or write them as a separate `layer`. With `excavation.strategy: removed_zones` such faces are always removed from the excavation surface |
-| `exterior.internal_faces_method` | `geometric` | `geometric`: a face is a contact when points just off both of its sides lie inside the solid (finds conforming and non-conforming contacts); `coincident`: only faces that match another face vertex for vertex |
+| `exterior.internal_faces_method` | `geometric` | `geometric`: a face is a contact when samples find an opposing boundary within the configured gap (finds conforming and non-conforming contacts); `coincident`: only faces that match another face vertex for vertex |
 | `excavation.enabled` | `false` | extract the solid-side boundary of void cells |
 | `excavation.strategy` | `labels_then_stress` | `labels`, `stress`, `labels_then_stress`, `field` or `removed_zones` |
 | `excavation.null_threshold` | `1e-8` | `stress`: a cell is void when all six components are below this magnitude (native units) |
@@ -216,3 +229,23 @@ stress; use `labels`, `field` or `removed_zones` with nodal stress.
 4. **Daylighting excavations.** Faces that share only a vertex with the void
    surface are included, so where an excavation reaches the model boundary a
    one-face rim of exterior faces belongs to the excavation layer.
+
+
+## Contact gaps and field precision
+
+`geometry.contact_gap_tolerance` is a positive absolute distance in model
+length units. By default each stage uses one millionth of its original bounding
+box diagonal. This scales with a change of coordinate units and decouples the
+decision from face size, which can vary strongly on either side of a contact.
+Use a smaller value for openings close to the acquisition resolution.
+Exact shared vertex sets are identified first. The geometric method checks
+the opposing boundary at multiple locations, including nonconforming contacts.
+The upper distance limit is exclusive. The separate excavation
+`contact_tolerance` selects solid/void boundary vertices or bounding planes.
+The build report records the effective absolute contact gap.
+
+The default relative error budget is `validation.relative_error_budget: 5.0e-5`.
+To preserve intricate interfaces, set `sections.preserve_discontinuities: true`.
+`sections.coordinate_precision: float64` retains higher precision cut coordinates
+when a small coordinate change would substantially alter the interpolated field.
+Quantitative field products remain Float32.

@@ -13,6 +13,7 @@ from __future__ import annotations
 import glob
 import hashlib
 import json
+import math
 import re
 from dataclasses import asdict, dataclass, field, fields, is_dataclass
 from pathlib import Path
@@ -176,6 +177,7 @@ class GroupsConfig:
 class GeometryConfig:
     #: Which product is the primary browser object: ``exterior`` or ``excavation``.
     primary: str = "exterior"
+    contact_gap_tolerance: float | None = None
     exterior: ExteriorConfig = field(default_factory=ExteriorConfig)
     excavation: ExcavationConfig = field(default_factory=ExcavationConfig)
     groups: GroupsConfig = field(default_factory=GroupsConfig)
@@ -209,6 +211,7 @@ class SectionsConfig:
     #: example 3DEC blocks) apart, so that displacement jumps across joints are
     #: not averaged away by point merging.  v0.1 merged them.
     preserve_discontinuities: bool = False
+    coordinate_precision: str = "float32"
 
 
 @dataclass
@@ -227,6 +230,11 @@ class ViewerConfig:
 
 
 @dataclass
+class ValidationConfig:
+    relative_error_budget: float = 5e-5
+
+
+@dataclass
 class CaseConfig:
     schema: str = SCHEMA_ID
     title: str = ""
@@ -237,6 +245,7 @@ class CaseConfig:
     fields: FieldsConfig = field(default_factory=FieldsConfig)
     geometry: GeometryConfig = field(default_factory=GeometryConfig)
     sections: SectionsConfig = field(default_factory=SectionsConfig)
+    validation: ValidationConfig = field(default_factory=ValidationConfig)
     viewer: ViewerConfig = field(default_factory=ViewerConfig)
 
     #: Directory against which relative paths are resolved (not serialized).
@@ -261,10 +270,10 @@ class CaseConfig:
 
     def resolve_stress_order(self, path: str | Path) -> tuple[list[str], str]:
         """Component order for one stage file and how it was established."""
-        from .vtkxml import component_names
+        from .vtkxml import component_names, tensor_names
 
         s = self.fields.stress
-        in_file = component_names(path).get(s.name)
+        in_file = tensor_names(component_names(path).get(s.name, []))
         declared = self.stress_order
         name = Path(path).name
         if declared is None:
@@ -348,6 +357,8 @@ def _coerce(tp, value, where):
     origin = get_origin(tp)
     if is_dataclass(tp):
         return _build(tp, value, where)
+    if tp == (float | None):
+        return None if value is None else _coerce(float, value, where)
     if origin is list:
         (item,) = get_args(tp)
         if not isinstance(value, list):
@@ -380,6 +391,16 @@ def _coerce(tp, value, where):
 
 
 def _validate(cfg: CaseConfig) -> None:
+    if cfg.sections.coordinate_precision not in ("float32", "float64"):
+        raise ConfigError("sections.coordinate_precision must be float32 or float64")
+    gap = cfg.geometry.contact_gap_tolerance
+    if gap is not None and (not math.isfinite(gap) or gap <= 0):
+        raise ConfigError("geometry.contact_gap_tolerance must be finite and positive")
+    budget = cfg.validation.relative_error_budget
+    if not math.isfinite(budget) or budget < 0:
+        raise ConfigError("validation.relative_error_budget must be finite and nonnegative")
+    if cfg.fields.stress.name and not cfg.fields.stress.order.strip():
+        raise ConfigError("fields.stress.order is required: declare the order explicitly")
     if cfg.schema in LEGACY_SCHEMA_IDS:
         cfg.schema = SCHEMA_ID
     if cfg.schema != SCHEMA_ID:

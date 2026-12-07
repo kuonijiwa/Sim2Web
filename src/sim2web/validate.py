@@ -43,12 +43,12 @@ def reference_order(cfg: CaseConfig, path) -> tuple[list[str] | None, list[str]]
     is used only when the file names no components.  A disagreement between
     the two is reported as a failure even when the build was told to ignore it.
     """
-    from .vtkxml import component_names
+    from .vtkxml import component_names, tensor_names
 
     s = cfg.fields.stress
     if not s.name:
         return None, []
-    in_file = component_names(path).get(s.name)
+    in_file = tensor_names(component_names(path).get(s.name, []))
     declared = cfg.stress_order
     problems = []
     if in_file and declared and in_file != declared:
@@ -91,6 +91,21 @@ def reference_fields(source, cfg: CaseConfig, order: list[str] | None = None):
     return point, cell
 
 
+def budget_entry(error, scale, limit):
+    """A zero source field admits zero error only; null denotes unbounded error."""
+    ratio = error / scale if scale else (0.0 if error == 0 else None)
+    return {"max_abs_error": error, "source_max_abs": scale, "relative_error": ratio,
+            "passed": ratio is not None and ratio <= limit}
+
+
+def reference_eigenvalues(columns, order):
+    tensor = np.zeros((len(columns), 3, 3), dtype=np.float64)
+    for k, component in enumerate(order):
+        i, j = _PAIRS[component]
+        tensor[:, i, j] = tensor[:, j, i] = columns[:, k]
+    return np.linalg.eigvalsh(tensor)
+
+
 def compare(actual, expected) -> dict:
     a = np.asarray(actual)
     e = np.asarray(expected, dtype=np.float64)
@@ -100,7 +115,7 @@ def compare(actual, expected) -> dict:
     if np.issubdtype(a.dtype, np.integer):
         equal32 = bool(np.array_equal(a, expected))
     else:
-        equal32 = bool(np.array_equal(a, e.astype(np.float32)))
+        equal32 = a.dtype == np.float32 and bool(np.array_equal(a.view(np.uint32), e.astype(np.float32).view(np.uint32)))
     return {"tuples": int(e.size), "max_abs_error": float(np.max(np.abs(delta))) if e.size else 0.0,
             "rmse": rmse, "reference_span": span, "nrmse": rmse / span if span else None,
             "equals_float32_reference": equal32}
@@ -184,6 +199,52 @@ def _interpolate_in_cell(source, cell_id, x, arrays):
     return {n: float(np.dot(w, a[ids])) for n, a in arrays.items()}, float(np.sqrt(d2.get()))
 
 
+def probe_owner_edges(source, source_cells, coordinates, arrays, tolerance):
+    """Probe the nearest edge of each provenance cell at its projected coordinate.
+
+    vtkCutter emits edge intersections. An isolated parametric line per query
+    keeps vtkProbeFilter on that edge even where different blocks coincide.
+    Edge selection uses geometry alone. The lane translation does not affect
+    the linear line shape functions.
+    """
+    count = len(coordinates)
+    endpoints = np.empty((count, 2), dtype=np.int64)
+    fraction = np.zeros(count)
+    distance = np.full(count, np.inf)
+    types = np.asarray(source.celltypes)[source_cells]
+    conn, offsets = source.cell_connectivity, source.offset
+    for kind in np.unique(types):
+        sel = np.flatnonzero(types == kind)
+        cells = source_cells[sel]
+        template = source.GetCell(int(cells[0]))
+        local = {template.GetPointId(j): j for j in range(template.GetNumberOfPoints())}
+        for e in range(template.GetNumberOfEdges()):
+            edge = template.GetEdge(e)
+            a, b = (conn[offsets[cells] + local[edge.GetPointId(j)]] for j in (0, 1))
+            start = np.asarray(source.points)[a]
+            direction = np.asarray(source.points)[b] - start
+            norm2 = np.einsum("ij,ij->i", direction, direction)
+            v = coordinates[sel] - start
+            param = np.clip(np.einsum("ij,ij->i", v, direction) / np.where(norm2, norm2, 1.), 0., 1.)
+            delta = np.linalg.norm(v - param[:, None] * direction, axis=1)
+            use = (delta < distance[sel]) & (norm2 > 0)
+            idx = sel[use]
+            endpoints[idx, 0], endpoints[idx, 1] = a[use], b[use]
+            fraction[idx], distance[idx] = param[use], delta[use]
+
+    valid = distance <= tolerance
+    endpoints[~valid] = 0
+    lanes = np.arange(count, dtype=float)
+    edge_points = np.column_stack((np.tile([0., 1.], count), np.repeat(lanes, 2), np.zeros(2*count)))
+    edges = np.column_stack((np.full(count, 2), np.arange(2*count).reshape(-1, 2))).ravel()
+    lines = pv.PolyData(edge_points, lines=edges)
+    for n, values in arrays.items():
+        lines.point_data[n] = values[endpoints.ravel()]
+    targets = np.column_stack((fraction, lanes, np.zeros(count)))
+    values, located, _ = probe(lines, targets, list(arrays), 1e-9)
+    return values, valid & located
+
+
 def cell_restricted_check(mesh, source, arrays, flagged, tolerance_by_field):
     """Re-evaluate flagged section vertices inside each incident source cell.
 
@@ -232,6 +293,15 @@ def validate_package(cfg: CaseConfig, sections: str | int = "all", log=print) ->
         source = pv.read(spec.file)
         order, failures = reference_order(cfg, spec.file)
         point_ref, cell_ref = reference_fields(source, cfg, order)
+        limit = cfg.validation.relative_error_budget
+        scales = {name: float(np.max(np.abs(arr))) for refs in (point_ref, cell_ref)
+                  for name, arr in refs.items() if meta.get(name, {}).get("kind") == "continuous"}
+        budgets = {}
+        def record_budget(name, kind, error, vertex=None):
+            group = budgets.setdefault(kind, {})
+            if name not in group or error > group[name]["max_abs_error"]:
+                group[name] = dict(budget_entry(error, scales[name], limit), file=product["file"], vertex=vertex)
+
         if sha256_file(spec.file) != stage["source"]["sha256"]:
             failures.append("Source file hash differs from the hash recorded at build time")
         # probe source: geometry + raw displacement only (independent of build arrays)
@@ -268,8 +338,11 @@ def validate_package(cfg: CaseConfig, sections: str | int = "all", log=print) ->
                 continue
             for name, ref in cell_ref.items():
                 if name not in mesh.cell_data:
+                    failures.append(f"{product['file']}: missing CellData {name}")
                     continue
                 m = compare(mesh.cell_data[name], ref[ids])
+                if name in scales:
+                    record_budget(name, "derived" if name.endswith("_Principal") else "direct", m["max_abs_error"])
                 rows.append({"stage": stage["id"], "file": product["file"], "check": "exact", "association": "cell",
                              "field": name, **m})
                 summary["exact_arrays"] += 1
@@ -289,12 +362,19 @@ def validate_package(cfg: CaseConfig, sections: str | int = "all", log=print) ->
                     failures.append(f"{product['file']}: Source_Point_ID missing on a surface product")
                     continue
                 pids = np.asarray(mesh.point_data["Source_Point_ID"])
+                if not np.issubdtype(pids.dtype, np.integer) or pids.min() < 0 or pids.max() >= source.n_points:
+                    failures.append(f"{product['file']}: invalid Source_Point_ID")
+                    continue
                 if not np.array_equal(np.asarray(mesh.points), np.asarray(source.points[pids], dtype=np.float32)):
                     failures.append(f"{product['file']}: coordinates differ from source nodes")
                 for name, ref in point_ref.items():
                     if name not in mesh.point_data:
+                        failures.append(f"{product['file']}: missing PointData {name}")
                         continue
                     m = compare(mesh.point_data[name], ref[pids])
+                    if name in scales:
+                        derived = name == "TotalDisplacement" or name.endswith("_Principal")
+                        record_budget(name, "derived" if derived else "direct", m["max_abs_error"])
                     rows.append({"stage": stage["id"], "file": product["file"], "check": "exact",
                                  "association": "point", "field": name, **m})
                     summary["exact_arrays"] += 1
@@ -315,14 +395,14 @@ def validate_package(cfg: CaseConfig, sections: str | int = "all", log=print) ->
                 if product["_k"] % stride:
                     continue
                 names = [n for n in point_ref if n in mesh.point_data]
+                for missing in set(point_ref) - set(names):
+                    failures.append(f"{product['file']}: missing section PointData {missing}")
                 if not names:
                     continue
                 extra = [f"_sigma{k}" for k in range(6)] if nodal_stress else []
                 expected, valid, fell_back = probe(probe_src, coords, names + extra, tolerance)
                 if nodal_stress:
-                    from .fields import principal_values as _pv
-
-                    eig = _pv(np.column_stack([expected.pop(f"_sigma{k}") for k in range(6)]), order)
+                    eig = reference_eigenvalues(np.column_stack([expected.pop(f"_sigma{k}") for k in range(6)]), order)
                     for k, pname in enumerate(("Stress_Min_Principal", "Stress_Mid_Principal", "Stress_Max_Principal")):
                         if pname in expected:
                             expected[pname] = eig[:, k]
@@ -352,11 +432,35 @@ def validate_package(cfg: CaseConfig, sections: str | int = "all", log=print) ->
                         summary["cell_restricted_max_abs_error"][n] = max(summary["cell_restricted_max_abs_error"].get(n, 0.0), worst[n])
                         summary["max_jump_across_discontinuity"][n] = max(summary["max_jump_across_discontinuity"].get(n, 0.0), jump[n])
                     main_pts &= ~flagged
+                # Choose the budget reference from geometry and provenance alone.
+                # Coincident points on opposite sides of a joint are independent.
+                polygon_ids, starts = _vertex_cells(mesh)
+                owners = ids[polygon_ids[starts[:-1]]]
+                inputs = {n: np.asarray(probe_src.point_data[n]) for n in names + extra}
+                edge_reference, on_edge = probe_owner_edges(probe_src, owners, coords, inputs, tolerance)
+                if nodal_stress:
+                    eig = reference_eigenvalues(np.column_stack([edge_reference[n] for n in extra]), order)
+                    for k, n in enumerate(("Stress_Min_Principal", "Stress_Mid_Principal", "Stress_Max_Principal")):
+                        edge_reference[n] = eig[:, k]
+                if magnitude_rule == "vector_norm" and "TotalDisplacement" in edge_reference:
+                    edge_reference["TotalDisplacement"] = np.linalg.norm(
+                        np.column_stack([edge_reference[n] for n in ("X_Disp", "Y_Disp", "Z_Disp")]), axis=1)
+                summary["edge_probe_points"] = summary.get("edge_probe_points", 0) + int(on_edge.sum())
+                summary["volume_only_probe_points"] = summary.get("volume_only_probe_points", 0) + int((valid & ~on_edge).sum())
+                covered = valid | on_edge
+                if not covered.all():
+                    failures.append(f"{product['file']}: {int((~covered).sum())} vertices without a reference value")
                 for name in names:
                     fb = fell_back & valid & ~flagged  # flagged vertices are judged in their incident cells
                     if fb.any():
                         err = float(np.max(np.abs(np.asarray(mesh.point_data[name])[fb] - expected[name][fb])))
                         summary["fallback_max_abs_error"][name] = max(summary["fallback_max_abs_error"].get(name, 0.0), err)
+                    values = np.asarray(mesh.point_data[name], dtype=np.float64)
+                    if covered.any():
+                        budget_reference = np.where(on_edge, edge_reference[name], expected[name])
+                        errors = np.where(covered, np.abs(values - budget_reference), -1.)
+                        vertex = int(np.argmax(errors))
+                        record_budget(name, "section_interpolation", float(errors[vertex]), vertex)
                     actual = np.asarray(mesh.point_data[name])[main_pts]
                     m = compare(actual, expected[name][main_pts])
                     m["section_value"] = product["value"]
@@ -384,6 +488,11 @@ def validate_package(cfg: CaseConfig, sections: str | int = "all", log=print) ->
                 lo, hi = stage["fields"][name]["min"], stage["fields"][name]["max"]
                 if arr.size and (arr.min() < lo or arr.max() > hi):
                     failures.append(f"{product['file']}: {name} outside recorded range")
+        summary["relative_error_budget"] = {"limit": limit, "fields": budgets}
+        for kind, fields in budgets.items():
+            for name, result in fields.items():
+                if not result["passed"]:
+                    failures.append(f"{kind}: {name} relative error {result['relative_error']} exceeds budget {limit:g}")
         summary["failures"] = failures
         report["stages"][stage["id"]] = summary
         report["failures"] += [f"{stage['id']}: {f}" for f in failures]

@@ -168,3 +168,13 @@ def test_unnamed_stress_components_must_be_chosen(server):
     cfg["fields"]["stress"]["order"] = "XX,YY,ZZ,XY,YZ,XZ"
     status, state = _call(srv, "PUT", "/api/config", {"config": cfg})
     assert state["errors"] == []
+
+
+def test_unnamed_stress_requires_workbench_selection(server):
+    srv, model, _ = server
+    mesh, _ = make_block_model(name_components=False)
+    mesh.save(model)
+    _job(srv, "inspect", {"files": [str(model)]})
+    _, state = _call(srv, "GET", "/api/project")
+    assert state["config"]["fields"]["stress"]["order"] == "from_file"
+    assert any("declare the order" in error for error in state["errors"])

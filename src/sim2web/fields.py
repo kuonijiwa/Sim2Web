@@ -91,11 +91,12 @@ def derive_fields(mesh, cfg, stress_order: list[str] | None = None) -> FieldSumm
     disp_assoc = None
     if fcfg.displacement.name:
         container, disp_assoc = _locate(mesh, fcfg.displacement.name)
-        data = container[fcfg.displacement.name]
+        data = np.asarray(container[fcfg.displacement.name], dtype=np.float64)
         if data.ndim != 2 or data.shape[1] < 3:
             raise ValueError(f"Displacement '{fcfg.displacement.name}' must have three components")
         container["TotalDisplacement"] = np.linalg.norm(data, axis=1)
-        container["X_Disp"], container["Y_Disp"], container["Z_Disp"] = data.T[:3]
+        for column, name in enumerate(("X_Disp", "Y_Disp", "Z_Disp")):
+            container[name] = data[:, column].copy()
 
     stress_assoc = None
     if fcfg.stress.name:
@@ -107,7 +108,7 @@ def derive_fields(mesh, cfg, stress_order: list[str] | None = None) -> FieldSumm
         if order is None:
             raise ValueError("Resolve the stress component order first (cfg.resolve_stress_order)")
         for name, comp in zip(STRESS_COMPONENT_FIELDS, ("XX", "YY", "ZZ")):
-            container[name] = s[:, order.index(comp)]
+            container[name] = np.asarray(s[:, order.index(comp)], dtype=np.float64).copy()
         eig = principal_values(s, order)
         container["Stress_Min_Principal"] = eig[:, 0]
         container["Stress_Mid_Principal"] = eig[:, 1]
@@ -170,8 +171,8 @@ class OutputContract:
                 if name not in keep and not name.endswith(DISPLAY_SUFFIX):
                     del container[name]
 
-    def to_float32(self, mesh) -> None:
-        mesh.points = np.asarray(mesh.points, dtype=np.float32)
+    def to_float32(self, mesh, coordinate_dtype=np.float32) -> None:
+        mesh.points = np.asarray(mesh.points, dtype=coordinate_dtype)
         for container in (mesh.point_data, mesh.cell_data):
             for name in list(container.keys()):
                 if container[name].dtype == np.float64:

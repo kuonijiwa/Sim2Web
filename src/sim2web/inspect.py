@@ -10,7 +10,7 @@ _CELL_TYPES = {10: "tetra", 12: "hexahedron", 13: "wedge", 14: "pyramid", 5: "tr
 
 
 def inspect_vtu(path: str | Path) -> dict:
-    from .vtkxml import component_names
+    from .vtkxml import component_names, tensor_names
 
     names = component_names(path)
     mesh = pv.read(Path(path))
@@ -25,8 +25,12 @@ def inspect_vtu(path: str | Path) -> dict:
     if stress:
         from .checks import stress_unit_check
 
-        zz = names.get(stress, ["XX", "YY", "ZZ"]).index("ZZ") if "ZZ" in names.get(stress, ["XX", "YY", "ZZ"]) else 2
-        info["stress_unit_check"] = {"array": stress, **stress_unit_check(mesh, stress, zz)}
+        components = tensor_names(names.get(stress, []))
+        if "ZZ" in components:
+            info["stress_unit_check"] = {"array": stress, **stress_unit_check(mesh, stress, components.index("ZZ"))}
+        else:
+            info["stress_unit_check"] = {"array": stress, "status": "indeterminate",
+                                         "reason": "vertical stress component is unnamed"}
     for assoc, container in (("point_arrays", mesh.point_data), ("cell_arrays", mesh.cell_data)):
         for name in container:
             arr = np.asarray(container[name])
@@ -60,7 +64,7 @@ def draft_config(info: dict, stage_file: str) -> str:
     if named:
         order_line = f"order: from_file                # the file declares {','.join(named)}"
     else:
-        order_line = 'order: "XX,YY,ZZ,XY,XZ,YZ"     # REVIEW: the file does not name the components'
+        order_line = 'order:                         # REQUIRED: declare component order, e.g. XX,YY,ZZ,XY,YZ,XZ'
     cats = [n for n, e in info["cell_arrays"].items() if "unique_values" in e and e["components"] == 1]
     lines = [
         "schema: sim2web-config/1",

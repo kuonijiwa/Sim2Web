@@ -124,101 +124,88 @@ def coincident_faces(surface, quantum: float | None = None) -> np.ndarray:
     """
     offsets, conn = polygons(surface)
     if quantum is None:
-        b = np.asarray(surface.bounds, dtype=float)
-        quantum = 1e-7 * float(np.linalg.norm(b[1::2] - b[0::2]) or 1.0)
-    loc = _location_ids(surface.points, quantum)[conn]
+        ids = np.unique(np.asarray(surface.points), axis=0, return_inverse=True)[1].ravel()
+    else:
+        ids = _location_ids(surface.points, quantum)
+    loc = ids[conn]
     sizes = np.diff(offsets)
     width = int(sizes.max()) if sizes.size else 0
     keys = np.full((len(sizes), width), -1, dtype=np.int64)
     col = np.arange(len(conn)) - np.repeat(offsets[:-1], sizes)
     keys[np.repeat(np.arange(len(sizes)), sizes), col] = loc
+    # A duplicate on the same side is not an internal interface. Opposite
+    # winding reverses the two neighbours of the smallest vertex in the cycle.
+    pivot = np.argmin(np.where(keys < 0, len(surface.points), keys), axis=1)
+    rows = np.arange(len(sizes))
+    clockwise = keys[rows, (pivot + 1) % sizes] > keys[rows, (pivot - 1) % sizes]
     keys.sort(axis=1)
     _, inverse, counts = np.unique(keys, axis=0, return_inverse=True, return_counts=True)
-    return counts[inverse.ravel()] > 1
+    groups = inverse.ravel()
+    forward = np.bincount(groups, weights=clockwise)
+    return (forward[groups] > 0) & (forward[groups] < counts[groups])
 
 
-def _inside_solid(solid, points: np.ndarray, tolerance: float) -> np.ndarray:
-    """True where a point lies inside a cell of ``solid`` (vtkProbeFilter mask)."""
-    import vtk
-    from vtk.util.numpy_support import numpy_to_vtk, vtk_to_numpy
-
-    geometry = pv.UnstructuredGrid(solid.cells, solid.celltypes, np.asarray(solid.points, dtype=np.float64))
-    geometry.cell_data["_one"] = np.ones(geometry.n_cells, dtype=np.uint8)
-    pts = vtk.vtkPoints()
-    pts.SetData(numpy_to_vtk(np.ascontiguousarray(points, dtype=np.float64), deep=True))
-    target = vtk.vtkPolyData()
-    target.SetPoints(pts)
-    probe = vtk.vtkProbeFilter()
-    probe.SetInputData(target)
-    probe.SetSourceData(geometry)
-    probe.ComputeToleranceOff()
-    probe.SetTolerance(tolerance)
-    # locate cells with a cell locator: the default point-locator strategy
-    # fails in block models whose blocks share no nodes
-    probe.SetFindCellStrategy(vtk.vtkCellLocatorStrategy())
-    probe.Update()
-    out = probe.GetOutput()
-    return vtk_to_numpy(out.GetPointData().GetArray(probe.GetValidPointMaskArrayName())).astype(bool)
+def contact_gap(bounds, configured=None):
+    """Absolute distance in model units, scaled to the original stage bounds."""
+    b = np.asarray(bounds, dtype=float)
+    return configured if configured is not None else 1e-6 * float(np.linalg.norm(b[1::2] - b[0::2]))
 
 
-def enclosed_faces(surface, solid, relative_offset: float = 0.02, candidates: np.ndarray | None = None) -> np.ndarray:
-    """Boolean mask of surface faces that are enclosed by the solid on both sides.
+def enclosed_faces(surface, solid, gap_tolerance=None, candidates=None):
+    """Test for an opposing solid boundary within a short outward normal segment.
 
-    For every face, sample points (the centroid and the midpoints between the
-    centroid and each vertex) are moved a small distance along the face normal
-    to *both* sides.  A face is internal when every moved point lies inside
-    some cell of ``solid``: one side inside its own block, the other inside a
-    neighbour.  This finds block contacts whose two sides are meshed
-    differently (non-conforming contacts), which a vertex-matching test misses.
-    A face with any sample point outside the solid is kept as exterior.
+    The centroid and each centroid-to-corner midpoint must all meet an opposing
+    face. Exact-coordinate duplicates have already been handled separately.
+    Intersecting the boundary avoids jumping across a thin neighbouring cell.
     """
-    n = surface.n_cells
-    mask = np.zeros(n, dtype=bool)
-    faces = np.arange(n) if candidates is None else np.flatnonzero(candidates)
-    if faces.size == 0:
+    gap = contact_gap(solid.bounds, gap_tolerance)
+    mask = np.zeros(surface.n_cells, dtype=bool)
+    faces = np.arange(surface.n_cells) if candidates is None else np.flatnonzero(candidates)
+    if not faces.size or gap <= 0:
         return mask
+    shell = solid.extract_surface(pass_pointid=False, pass_cellid=False)
+    def normals(poly):
+        return np.asarray(poly.compute_normals(cell_normals=True, point_normals=False,
+                          consistent_normals=False, auto_orient_normals=False).cell_data["Normals"], dtype=float)
+    target_normals = normals(shell)
+    directions = normals(surface)
+    locator = vtk.vtkStaticCellLocator()
+    locator.SetDataSet(shell)
+    locator.BuildLocator()
+    hits = vtk.vtkPoints()
+    hits.SetDataTypeToDouble()
+    ids = vtk.vtkIdList()
     offsets, conn = polygons(surface)
-    pts = np.asarray(surface.points, dtype=np.float64)
-    sizes = np.diff(offsets)
-    owner = np.repeat(np.arange(n), sizes)
-    centroid = np.zeros((n, 3))
-    np.add.at(centroid, owner, pts[conn])
-    centroid /= sizes[:, None]
-    normals = np.asarray(surface.compute_normals(cell_normals=True, point_normals=False, split_vertices=False,
-                                                 consistent_normals=False, auto_orient_normals=False)
-                         .cell_data["Normals"], dtype=np.float64)
-    area = np.asarray(surface.compute_cell_sizes(length=False, volume=False).cell_data["Area"], dtype=np.float64)
-    delta = relative_offset * np.sqrt(np.maximum(area, 1e-300))
-    # sample points: centroid, and centroid-to-vertex midpoints
-    sel = np.isin(owner, faces)
-    samples = [centroid[faces]]
-    sample_face = [faces]
-    mids = 0.5 * (centroid[owner[sel]] + pts[conn[sel]])
-    samples.append(mids)
-    sample_face.append(owner[sel])
-    samples = np.vstack(samples)
-    sample_face = np.concatenate(sample_face)
-    shift = normals[sample_face] * delta[sample_face, None]
-    b = np.asarray(solid.bounds, dtype=float)
-    tol = 1e-9 * float(np.linalg.norm(b[1::2] - b[0::2]) or 1.0)
-    inside = _inside_solid(solid, np.vstack([samples + shift, samples - shift]), tol)
-    both = inside[: len(samples)] & inside[len(samples):]
-    ok = np.ones(n, dtype=bool)
-    np.logical_and.at(ok, sample_face, both)
-    mask[faces] = ok[faces]
+    points = np.asarray(surface.points, dtype=float)
+    # Account only for roundoff in the distance subtraction, never enlarge the gap.
+    eps = min(gap * 1e-5, 32 * np.finfo(float).eps * max(1., np.max(np.abs(solid.bounds))))
+    for face in faces:
+        normal = directions[face]
+        corners = points[conn[offsets[face]:offsets[face + 1]]]
+        centre = corners.mean(axis=0)
+        for sample in np.vstack((centre, (centre + corners) * 0.5)):
+            hits.Reset()
+            ids.Reset()
+            locator.IntersectWithLine(sample - eps * normal, sample + gap * normal,
+                                      0., hits, ids)
+            for k in range(ids.GetNumberOfIds()):
+                if np.dot(normal, target_normals[ids.GetId(k)]) >= 0:
+                    continue
+                distance = np.dot(np.asarray(hits.GetPoint(k)) - sample, normal)
+                if -eps <= distance < gap - eps:
+                    break
+            else:
+                break
+        else:
+            mask[face] = True
     return mask
 
 
-def split_internal_faces(surface, solid=None, method: str = "geometric"):
-    """Return ``(outer, internal, n_internal)`` of an extracted block-model surface.
-
-    ``coincident`` removes faces whose vertices coincide with another face
-    (conforming contacts only).  ``geometric`` additionally removes faces that
-    are enclosed by the solid on both sides (non-conforming contacts).
-    """
+def split_internal_faces(surface, solid=None, method: str = "geometric", gap_tolerance=None):
+    """Split exact vertex matches and geometrically confirmed opposing contacts."""
     mask = coincident_faces(surface)
     if method == "geometric" and solid is not None:
-        mask |= enclosed_faces(surface, solid, candidates=~mask)
+        mask |= enclosed_faces(surface, solid, gap_tolerance, candidates=~mask)
     if not mask.any():  # nothing to remove: return the surface untouched
         return surface, None, 0
     outer = surface.extract_cells(np.flatnonzero(~mask)).extract_surface(pass_pointid=False, pass_cellid=False)
@@ -311,7 +298,7 @@ def section_per_group(display_blocks, axis: str, value, min_points: int):
     return pv.merge(parts, merge_points=False).clean()
 
 
-def section_discontinuous(display_solid, axis: str, value, min_points: int):
+def section_discontinuous(display_solid, axis: str, value, min_points: int, coordinate_precision="float32"):
     """Section that merges coincident vertices only within one mesh region.
 
     The cut is computed without point merging; vertices are then merged when
@@ -323,6 +310,8 @@ def section_discontinuous(display_solid, axis: str, value, min_points: int):
     plane.SetNormal(*{"x": (1, 0, 0), "y": (0, 1, 0), "z": (0, 0, 1)}[axis])
     cutter = vtk.vtkCutter()
     cutter.SetInputData(display_solid)
+    if coordinate_precision == "float64":
+        cutter.SetOutputPointsPrecision(vtk.vtkAlgorithm.DOUBLE_PRECISION)
     cutter.SetCutFunction(plane)
     cutter.SetLocator(vtk.vtkNonMergingPointLocator())
     cutter.Update()
@@ -333,7 +322,8 @@ def section_discontinuous(display_solid, axis: str, value, min_points: int):
     sizes = np.diff(offsets)
     region = np.asarray(raw.cell_data[REGION])
     b = np.asarray(display_solid.bounds, dtype=float)
-    quantum = 1e-7 * float(np.linalg.norm(b[1::2] - b[0::2]) or 1.0)
+    relative_quantum = 1e-13 if coordinate_precision == "float64" else 1e-7
+    quantum = relative_quantum * float(np.linalg.norm(b[1::2] - b[0::2]) or 1.0)
     q = np.round(np.asarray(raw.points, dtype=np.float64)[conn] / quantum).astype(np.int64)
     owner = np.repeat(region, sizes)
     loc = np.unique(np.column_stack([owner, q]), axis=0, return_inverse=True)[1].ravel()

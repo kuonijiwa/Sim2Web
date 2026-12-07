@@ -154,13 +154,14 @@ export function diagnostics(state) {
     if (b.internal_faces_removed) items.push({ level: 'ok', title: `Mesh interfaces (${s.stage})`, detail: `${fmt(b.internal_faces_removed)} faces with rock on both sides left out of the excavation surface` });
     if (b.internal_contact_faces) items.push({ level: 'ok', title: `Internal faces (${s.stage})`, detail: `${fmt(b.internal_contact_faces)} block-contact faces removed from the exterior` });
     const u = s.stress_unit_check;
+    if (u?.assessment === 'indeterminate') items.push({ level: 'info', title: `Stress unit (${s.stage})`, detail: `Indeterminate: ${u.reason}` });
     if (u && u.declared_consistent === false) items.push({ level: 'warn', title: `Stress unit (${s.stage})`, detail: 'The declared unit disagrees with the vertical stress gradient.' });
     if (s.void_diagnostics?.near_null_retained_cells > 0) items.push({ level: 'warn', title: `Void classification (${s.stage})`, detail: `${fmt(s.void_diagnostics.near_null_retained_cells)} retained cells carry almost no stress` });
   }
   const v = state?.validation;
   if (v) {
     items.push(v.passed
-      ? { level: 'ok', title: 'Validation', detail: 'Every published value matches the source model' }
+      ? { level: 'ok', title: 'Validation', detail: 'Source-copy and interpolation checks passed within the configured error budget' }
       : { level: 'error', title: 'Validation', detail: `${v.failures.length} failure(s): ${v.failures[0] ?? ''}` });
   }
   return items;

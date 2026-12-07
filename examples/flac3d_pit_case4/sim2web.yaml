@@ -38,6 +38,7 @@ geometry:
   display_averaging: per_group
 
 sections:
+  preserve_discontinuities: true          # five disconnected regions have coincident nodes with different values
   axes: [x, y, z]
   spacing: 4
   placement: integer_grid
