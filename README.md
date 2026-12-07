@@ -59,7 +59,7 @@ solver wheels may require library versions that conflict with the pinned
 
 ```bash
 sim2web inspect mymodel.vtu --draft-config case.yaml   # lists arrays, drafts a configuration
-# edit case.yaml: check every line marked REVIEW (stress order, units, sign, void rule)
+# edit case.yaml: fill every REQUIRED entry and check every line marked REVIEW (stress order, units, sign, void rule)
 sim2web build case.yaml                                # writes site/
 sim2web validate case.yaml                             # independent checks; exit code 1 on failure
 sim2web serve site                                     # http://127.0.0.1:8000/
@@ -157,3 +157,21 @@ and `simwebview` is an alias for `sim2web`. See the [changes since v0.1](CHANGEL
 Code and documentation: MIT. Example data: CC BY 4.0 with attribution to
 HydroChina Itasca (see `DATA_LICENSE.md`). Please cite the software using
 `CITATION.cff`.
+
+
+### Error-controlled publication
+
+By default each quantitative field must satisfy a maximum relative error
+of 5e-5 against an independent Float64 reference, normalized by the maximum
+absolute source value for that field. Direct copies also undergo a Float32
+bit comparison. The component order must come from metadata or an explicit
+declaration. Contact removal uses a configurable gap distance; the unit check
+distinguishes consistency, inconsistency and insufficient physical evidence.
+See [configuration](docs/CONFIGURATION.md) and [validation](docs/VALIDATION.md)
+for the scope, including high-order Abaqus export.
+
+On the Windows r13 workstation, A and C were exercised with Chrome, Edge and
+Firefox. No Linux or macOS browser timing was obtained. The 4,999,700-cell
+model built in all three r13 trials; a 9,984,600-cell build reached the
+workstation's remaining commit reserve. These measurements do not establish
+a universal maximum mesh size.

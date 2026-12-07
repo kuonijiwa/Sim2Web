@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.2.1
+
+- Unnamed six-component stress arrays require an explicit declaration in an
+  inspection draft. Named Abaqus component aliases are recognized.
+- Scalar component arrays own one-dimensional storage, including on one-cell
+  meshes. Displacement magnitude and principal values are evaluated in Float64.
+- The gravity-gradient check reports consistent, inconsistent, or indeterminate,
+  the reason when indeterminate and the equivalent unit weight when available.
+- Contact removal checks opposing boundaries against a stage-specific distance.
+  The effective distance is recorded in the build report.
+- Validation retains exact source-copy checks and reports a configurable
+  maximum-absolute-error budget for direct, derived and section fields.
+- Case D preserves the displacement jump between its five disconnected regions.
+  Double-precision section coordinates are available for high-gradient models.
+- The synthetic Exodus fixture generator converts voxel connectivity to HEX8
+  ordering. The regression checks all eight cell volumes on readback.
+
 ## 0.2.0.dev0 — unreleased
 
 ### Workbench

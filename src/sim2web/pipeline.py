@@ -30,7 +30,7 @@ from . import __version__
 from .config import CaseConfig
 from .fields import (FIELD_ORDER, OutputContract, attach_source_ids, category_output_name, derive_fields,
                      field_metadata, principal_values)
-from .geometry import (count_regions, excavation_boundary, exterior_surface, format_position, inner_boundary, label_regions,
+from .geometry import (contact_gap, count_regions, excavation_boundary, exterior_surface, format_position, inner_boundary, label_regions,
                        partition,
                        section_discontinuous, section_per_group, section_positions, section_whole,
                        split_internal_faces, triangle_quality, with_display_points)
@@ -85,7 +85,7 @@ class _Publisher:
         path = self.stage_dir / relative
         path.parent.mkdir(parents=True, exist_ok=True)
         self.contract.prune(mesh)
-        self.contract.to_float32(mesh)
+        self.contract.to_float32(mesh, self.cfg.sections.coordinate_precision if is_section else np.float32)
         self.contract.finalize(mesh, is_section, self.ranges)
         write_vtp(mesh, path)
         for name in set(mesh.point_data) | set(mesh.cell_data):
@@ -125,10 +125,13 @@ def build_stage(cfg: CaseConfig, spec, cache_dir: Path, quality: bool = True, lo
 
         unit_check = stress_unit_check(mesh, cfg.fields.stress.name, order.index("ZZ"), cfg.fields.stress.unit)
         unit_check["association"] = "point" if cfg.fields.stress.name in mesh.point_data else "cell"
-        if unit_check.get("status") == "ok" and not unit_check.get("declared_consistent", True):
-            log(f"[{spec.name}] WARNING: stress unit '{cfg.fields.stress.unit}' is not consistent with the vertical "
-                f"stress gradient ({unit_check['gradient_per_m']:.4g} per m); consistent: "
-                f"{unit_check['consistent_units'] or 'none'}")
+        state = unit_check["assessment"]
+        weight = unit_check["equivalent_unit_weight_kN_m3"]
+        detail = f", equivalent unit weight {weight:.5g} kN/m3" if weight is not None else ""
+        if state == "indeterminate":
+            detail += ": " + unit_check["reason"]
+        prefix = "WARNING: " if state == "inconsistent" else ""
+        log(f"[{spec.name}] {prefix}stress unit {cfg.fields.stress.unit}: {state}{detail}")
     with t("fields"):
         summary = derive_fields(mesh, cfg, order)
         contract.stress_association = summary.stress_association or "cell"
@@ -159,6 +162,7 @@ def build_stage(cfg: CaseConfig, spec, cache_dir: Path, quality: bool = True, lo
         if regions is not None:
             log(f"[{spec.name}] connected mesh regions (blocks): {regions}")
         whole_display = with_display_points(part.solid)
+    gap = contact_gap(mesh.bounds, geo.contact_gap_tolerance)
     internal_mode = geo.exterior.internal_faces
     if internal_mode == "auto":
         internal_mode = "drop" if (regions or 1) > 1 else "keep"
@@ -172,7 +176,7 @@ def build_stage(cfg: CaseConfig, spec, cache_dir: Path, quality: bool = True, lo
                 if boundary is not None and (regions or 1) > 1:
                     # mesh interfaces without shared gridpoints are boundaries of
                     # the topology but have rock on both sides: not excavation
-                    boundary, _, n_hidden = split_internal_faces(boundary, part.solid, "geometric")
+                    boundary, _, n_hidden = split_internal_faces(boundary, part.solid, "geometric", gap)
                     boundary_info["internal_faces_removed"] = n_hidden
                     log(f"[{spec.name}] interface faces removed from the excavation surface: {n_hidden}")
                     if boundary.n_cells:
@@ -192,7 +196,7 @@ def build_stage(cfg: CaseConfig, spec, cache_dir: Path, quality: bool = True, lo
             internal = None
             if internal_mode != "keep":
                 exterior, internal, n_internal = split_internal_faces(exterior, part.solid,
-                                                                      geo.exterior.internal_faces_method)
+                                                                      geo.exterior.internal_faces_method, gap)
                 boundary_info["internal_contact_faces"] = n_internal
                 log(f"[{spec.name}] internal block-contact faces removed from the exterior: {n_internal}")
         with t("write"):
@@ -219,7 +223,8 @@ def build_stage(cfg: CaseConfig, spec, cache_dir: Path, quality: bool = True, lo
                 entries = []
                 for value in values:
                     if cfg.sections.preserve_discontinuities:
-                        cut = section_discontinuous(whole_display, axis, value, cfg.sections.min_points)
+                        cut = section_discontinuous(whole_display, axis, value, cfg.sections.min_points,
+                                                    cfg.sections.coordinate_precision)
                     elif per_group:
                         cut = section_per_group(blocks, axis, value, cfg.sections.min_points)
                     else:
@@ -270,7 +275,7 @@ def build_stage(cfg: CaseConfig, spec, cache_dir: Path, quality: bool = True, lo
     total_bytes = sum(p.stat().st_size for p in stage_dir.rglob("*") if p.is_file())
     report = {"stage": spec.name, "seconds": t.times, "output_bytes": total_bytes,
               "primary_bytes": next((l["bytes"] for l in layers if l["role"] == "primary"), None),
-              "section_count": n_sections, "void_diagnostics": void.diagnostics, "stress_unit_check": unit_check,
+              "contact_gap_tolerance": gap, "section_count": n_sections, "void_diagnostics": void.diagnostics, "stress_unit_check": unit_check,
               "excavation_boundary": boundary_info, "triangle_quality": publish.quality_reports}
     return StageResult(index=index, report={**report, "_meta": meta})
 

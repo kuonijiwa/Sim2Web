@@ -89,6 +89,7 @@ def test_renamed_arrays_keep_their_values_and_names(tmp_path):
 def test_converted_exodus_result_builds_and_validates(tmp_path):
     vtu = tmp_path / "patch.vtu"
     convert(EXODUS, vtu, rename={"disp": "Displacement", "stress": "Stress"})
+    assert np.allclose(pv.read(vtu).compute_cell_sizes().cell_data["Volume"], 1.0)
     data = base_config(vtu.name, **{
         "fields.stress.order": "from_file", "fields.stress.unit": "Pa",
         "fields.stress.unit_check": False,

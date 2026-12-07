@@ -12,7 +12,10 @@ TIMES = [0.0, 0.5, 1.0]
 STRESS = ["xx", "yy", "zz", "xy", "yz", "xz"]
 g = pv.ImageData(dimensions=(3, 3, 3)).cast_to_unstructured_grid()
 pts = np.asarray(g.points)
-conn = g.cell_connectivity.reshape(-1, 8) + 1          # VTK hex order equals Exodus HEX8 order
+conn = g.cell_connectivity.reshape(-1, 8) + 1
+if np.all(g.celltypes == pv.CellType.VOXEL):
+    conn = conn[:, [0, 1, 3, 2, 4, 5, 7, 6]]  # voxel -> Exodus HEX8
+
 cen = np.asarray(g.cell_centers().points)
 
 def chars(names, n=33):

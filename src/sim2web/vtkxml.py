@@ -32,6 +32,11 @@ def data_array_attributes(path: str | Path) -> list[dict[str, str]]:
     return out
 
 
+def tensor_names(names: list[str]) -> list[str]:
+    aliases = dict(zip(("S11", "S22", "S33", "S12", "S13", "S23"), ("XX", "YY", "ZZ", "XY", "XZ", "YZ")))
+    return [aliases[k] for k in names] if set(names) == set(aliases) and len(names) == 6 else names
+
+
 def component_names(path: str | Path) -> dict[str, list[str]]:
     """``{array name: [component names]}`` for arrays that declare them."""
     names: dict[str, list[str]] = {}

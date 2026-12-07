@@ -31,9 +31,9 @@ interpolation). Reported per stage:
 | Key | Meaning |
 |---|---|
 | `interpolated_arrays`, `interpolated_tuples` | number of compared section arrays and values |
-| `max_interp_abs_error`, `max_interp_nrmse` | agreement at vertices located normally |
+| `max_interp_abs_error`, `max_interp_nrmse` | agreement in the primary volume-probe comparison at normally located vertices |
 | `closest_cell_fallback_points`, `fallback_max_abs_error` | vertices on warped exterior faces that lie a few Float32 rounding steps outside every cell; evaluated in the closest cell and reported separately |
-| `probe_disagreements` | vertices where the probe value differs by more than 1e-5 of the field range; these are re-evaluated inside each source cell incident to the vertex |
+| `probe_disagreements` | vertices where the volume probe difference exceeds 1e-5 of the field range; these are re-evaluated inside each source cell incident to the vertex |
 | `cell_restricted_max_abs_error` | error of the stored value against the best-matching incident source cell; more than 10× the threshold fails the check |
 | `vertices_on_discontinuities`, `max_jump_across_discontinuity` | vertices whose incident source cells disagree (e.g. a vertex shared by two blocks at a joint), and the size of that jump |
 | `magnitude_vs_vector_norm` | difference between the stored magnitude and the norm of the stored components |
@@ -81,3 +81,32 @@ separated by a clear gap in stress magnitude.
 * `_DisplayOnly` averages are not claimed to be accurate values.
 * Results from solvers are taken as given; Sim2Web does not check the
   simulation itself.
+
+
+## Relative error budget
+
+Each stage reports the largest absolute difference for each quantitative
+field, divided by the maximum absolute reference value across the entire
+source field. The denominator includes unselected source cells or nodes.
+When the source maximum is zero, an exactly zero difference passes and any
+nonzero difference fails (`relative_error: null`, unbounded). The default
+limit is 5e-5. Direct source values and independently derived double-precision
+magnitudes and eigenvalues are compared before rounding the reference.
+The stricter Float32 equality check for source-aligned arrays also remains
+mandatory. Section vertices are evaluated with a double-precision volume probe. For
+the budget, each vertex close to a provenance-cell edge is projected to that
+edge geometrically. A second vtkProbeFilter evaluates the two endpoint values
+using linear shape functions on an isolated parametric line. This prevents a
+spatial search from silently choosing the opposite block at a joint. The
+reference edge is selected without consulting the published field value.
+Other located points use the volume probe. The report counts both sets.
+Missing references fail validation. For sampled validation the section budget
+covers only selected sections. Node-averaged display copies, categories and
+identifiers are excluded from the quantitative budget.
+
+Abaqus quadratic elements are linearized at their corner nodes by the ODB
+exporter. The budget starts at the exported VTU. In the r13 crankshaft
+comparison, the largest intermediate-principal-stress difference between
+the quadratic and corner-only models was 36.02% of the field's colour span
+(RMS 1.00%); the largest midside deviation was 5.22% of element diameter.
+These percentages describe that example and the common sampled locations.
