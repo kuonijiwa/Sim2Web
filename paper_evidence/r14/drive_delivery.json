@@ -1,0 +1,90 @@
+{
+  "folder": "1vIvqsjQgh6mJ-KvpXYL0sk-CMPzJ-Bqw",
+  "method": "Google Drive files.get size, SHA-256 and parent compared with local delivery",
+  "files": [
+    {
+      "name": "r14_REPORT.md",
+      "id": "1dF_QQ_BoonyJUJwIh4h8Q3qGn4s10ot5",
+      "bytes": 26842,
+      "sha256": "f92fac1b9625722909679f52212f5af9f30caaa568a29d3d069795abfe28eb27",
+      "match": true
+    },
+    {
+      "name": "r14_TABLE_1.md",
+      "id": "1KTUx04QiSUXa7o3-Y-7rSVfOfUTdJueG",
+      "bytes": 877,
+      "sha256": "97c11f50ff635f531f1bec1f6dece9ce16271cf87887d49f50adbee59f763bdb",
+      "match": true
+    },
+    {
+      "name": "r14_TABLE_2.md",
+      "id": "1GtrRASW7ufuZYxKu3M77mXyl2ijs3yQ_",
+      "bytes": 3372,
+      "sha256": "8674ce9bb66102277f492b5eb0fae99eeb9c8590ca0404d4d09a54525262fcbd",
+      "match": true
+    },
+    {
+      "name": "r14_TABLE_3.md",
+      "id": "1J8mbJy2nbbGS0Zhl0h4b9yWR_y0ccXuB",
+      "bytes": 1115,
+      "sha256": "3bb737308bc1bfdf9ded81020122b41165a96e41bf684f503a6de63775ba1b73",
+      "match": true
+    },
+    {
+      "name": "r14_TABLE_4.md",
+      "id": "1SShyksaQret6A7HgFmUz0vASHQGmD2uc",
+      "bytes": 3697,
+      "sha256": "652e16ca0724e916b4806918c864c6f23dd07ab323ec27c8fb4b8239bb636340",
+      "match": true
+    },
+    {
+      "name": "r14_print_check.json",
+      "id": "1ux2pY-R_PXJS_P_7QwFTJluBUaeG8F2E",
+      "bytes": 73559,
+      "sha256": "391895c571673dccc2612e35866d9e2a2842b10a90fa3eaf2c29258ff07ea68d",
+      "match": true
+    },
+    {
+      "name": "r14_Fig3_workbench.tif",
+      "id": "1Dr7Qkm4lbRgOy_Vw-KXkPtNP0DTIkzck",
+      "bytes": 2072596,
+      "sha256": "c64c5ae0af10730030cbdc5f4ccbe5fc87e1f8bef72c2c152cd8ee05285a73b5",
+      "match": true
+    },
+    {
+      "name": "r14_Fig6_internal_faces.tif",
+      "id": "17Rh_Qqg8WUuHiE2LpigtwhuwfO4V-5bO",
+      "bytes": 5142900,
+      "sha256": "55d154ebc1bc2e362ae5b695ca4849f06e2c747998a2cdf3b45c0c81cd9d09e4",
+      "match": true
+    },
+    {
+      "name": "r14_Fig3_workbench.png",
+      "id": "18pFCil4vKQkixzetjwuZ1nuYkYpurmda",
+      "bytes": 1145614,
+      "sha256": "d5db19c48f4e1b36aa1756b2cce48a8cd33b32bf5787e26562f54db2cde0e931",
+      "match": true
+    },
+    {
+      "name": "r14_Fig4_published_cases.png",
+      "id": "11i4e6gdAdWmosPqT1TwJyZaE_ObAYRRq",
+      "bytes": 1665651,
+      "sha256": "695ed2ecbdae67a0aef367b3c9b31a06dabdcf1182fce347a783c1cd6625edfb",
+      "match": true
+    },
+    {
+      "name": "r14_Fig4_published_cases.tif",
+      "id": "10rn2_rMVcmuCYoU1hpZL4o6votD4tBAj",
+      "bytes": 3022916,
+      "sha256": "e5bc313194e228e9e156b4a4e611c73008092d55e705074ca7066807018e4675",
+      "match": true
+    },
+    {
+      "name": "r14_Fig6_internal_faces.png",
+      "id": "12Jpw4Id3y4CScpZ58noKEIvmQuNf4DpA",
+      "bytes": 6481842,
+      "sha256": "8e1c920541867c8622aa9a2cbdc3b1cfa257ed098e750f4a6f1d0c29ec0b3ac8",
+      "match": true
+    }
+  ]
+}
