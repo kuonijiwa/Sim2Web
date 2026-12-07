@@ -34,9 +34,16 @@ def browser():
         if not site.exists():
             shutil.copytree(TEMP/k/"site",site)
         for net in ["LAN","4G"]:
-            rc=run(["node","benchmark/web_slicing/measure.mjs",str(work),k,"W",net,sys.executable,"5","5"],k+"_"+net)
-            record=work/f"trial_{k}_W_{net}/trial.json"
-            if record.exists():shutil.copy2(record,out/(k+"_W_"+net+".json"))
+            combined={"case":k,"method":"W","network":net,"cold":[],"switches":[],"warmup":[]}
+            for rep in range(1,4):
+                rc=run(["node","benchmark/web_slicing/measure.mjs",str(work),k,"W",net,sys.executable,"3","5"],f"{k}_{net}_{rep}")
+                record=work/f"trial_{k}_W_{net}/trial.json"
+                if rc or not record.exists():raise RuntimeError(f"web benchmark failed: {k} {net} {rep}")
+                shutil.copy2(record,out/f"{k}_W_{net}_{rep}.json")
+                values=json.loads(record.read_text(encoding="utf8"))
+                for key in ["cold","switches","warmup"]:
+                    combined[key].extend(dict(row,batch=rep) for row in values[key])
+            (out/(k+"_W_"+net+".json")).write_text(json.dumps(combined,indent=2),encoding="utf8")
     for net in ["LAN","4G"]:
         run(["node","benchmark/r8/stage_benchmark.mjs",str(TEMP/"stages/site"),net,str(out/("stages_"+net+".json")),"3"],"stages_"+net)
 if __name__=="__main__":

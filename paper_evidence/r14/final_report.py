@@ -1,0 +1,75 @@
+"""Compose the author report from versioned raw records, with line references."""
+import csv,json,re
+from pathlib import Path
+from statistics import median
+from common import HERE, save
+from tables import table,read,med
+def rows(p):
+    with (HERE/p).open(encoding="utf-8-sig",newline="") as f:return list(csv.DictReader(f))
+def ref(file, line=1):
+    return f"[{file}:{line}](https://github.com/kuonijiwa/Sim2Web/blob/evidence/r14/paper_evidence/r14/{file}#L{line})"
+def build():
+    num=[json.loads(x) for x in (HERE/"case_numbers.jsonl").read_text(encoding="utf8").splitlines()]
+    p=read(HERE/"precision_summary.json"); scale=read(HERE/"candidate/5M/1/validate/validation_summary.json")
+    s=next(iter(scale["stages"].values())); unit=rows("T3_units/matrix.csv")
+    syn=rows("T1_contacts/synthetic.csv");br=read(HERE/"web/render_checks.json");power=read(HERE/"web/sensitivity_counts.json")
+    fix=[
+        ["无名张量的草稿","order 留空并提示必填；工作台要求选择，inspect 不推测 ZZ","CLI 草稿拒绝 + 工作台回归","通过"],
+        ["单单元标量","独立一维数组写入，直接分量保持标量","一至三个单元、两种排列、构建和 validate","通过"],
+        ["派生量精度","用 Float64 计算模长和主应力，再写 Float32","两种源类型；512 和 4,999,700 单元全验和抽验",f"大模型 {s['exact_mismatches']} 个逐位不匹配"],
+        ["单位自检","打印 consistent / inconsistent / indeterminate、原因和等效重度","81 种真实/声明单位及应力场组合",f"{sum(i['result']=='pass' for i in unit)} 一致，{sum(i['result']=='warning' for i in unit)} 警告，{sum(i['result']=='indeterminate' for i in unit)} 无法判定"],
+        ["窄缝与部分覆盖","绝对间距上限、相向绕序、法向采样、容差带内整面覆盖","原 T1 全部、阈值等号、同向重面、外露边带",f"{sum(int(x['missing'])==int(x['extra'])==0 for x in syn)}/{len(syn)} 合成面集合匹配"],
+        ["相对误差预算","以全源场最大绝对值归一化；直接、派生和剖面按字段记录；全零场仅允许零误差","独立体探针及来源边探针、跨界跳跃、严格预算失败路径","默认 5e-5；"+str(sum(x['mismatches'] if isinstance(x['mismatches'],int) else int(x['mismatches']) for x in rows('validation_counts.csv')))+" 个逐位不匹配"],
+        ["Abaqus 分量别名","完整 S11 至 S23 集按文件实际顺序映射","原序、交换、显式及别名输入","通过"]]
+    old={"A":"49,677 / 5.099 / 132 / 84.503 / 99.6","B":"38,789 / 3.841 / 154 / 87.879 / 134.1","C":"21,293 / 2.620 / 151 / 133.852 / 101.6","D":"20,293 / 2.248 / 112 / 62.766 / 144.5","E":"7,920 / 0.338 / 30 / 2.856 / 21.5","F":"19,394 / 2.353 / 150 / 111.938 / 132.9"}
+    numbers=[]
+    for i,r in enumerate(num):
+        k=r['case']
+        numbers.append(["表 1 / "+k,"初稿相应输入",f"{r['cells']:,} 单元；{r['source_bytes']:,} B",ref("case_numbers.jsonl",i+1)])
+        if k in old:
+            numbers.append(["表 3 / "+k,old[k],f"{r['main_faces']:,} / {r['main_bytes']/1e6:.3f} / {r['sections']} / {median(r['package_MB']):.3f} / {median(r['build_s']):.2f}",ref("case_numbers.jsonl",i+1)])
+    base=[x for x in num if x["case"] in list("ABCDEF")]
+    reduction=[x['primary_reduction_percent'] for x in base]
+    numbers.append(["表 3 / 主表面缩减","87.6–97.8%",f"{min(reduction):.2f}–{max(reduction):.2f}%",ref("case_numbers.jsonl")])
+    for i,x in enumerate(rows("block_products.csv")):
+        numbers.append(["§3.2 / "+x["case"],"通用 56.7 / 42.9 MB，57–58%；处理后 2.7–3.1%",f"通用 {int(x['generic_faces']):,} 面，{int(x['generic_bytes'])/1e6:.3f} MB（{float(x['generic_percent']):.3f}%）；处理后 {int(x['published_faces']):,} 面，{float(x['published_percent']):.3f}%",ref("block_products.csv",i+2)])
+    for k in "ABCDF":
+        path="r14_TABLE_2.md";ls=(HERE/path).read_text(encoding="utf8").splitlines();i=next(i for i,v in enumerate(ls) if v.startswith("| "+k+" |"))
+        numbers.append(["表 2 / "+k,"ParaView 两列沿用 r13；Sim2Web 原为单次计时",ls[i].strip("|").replace("|","；"),ref(path,i+1)])
+    numbers += [["表 4 / LAN 和模拟 4G","r6 的 W 列","重新测量 W；新访问、再访问和内存详见英文表",ref("r14_TABLE_4.md")],
+        ["§3.3 / 逐位核对","直接对应项通过",f"{p['source_aligned_tuples']:,} 个源 ID 对应标量（含类别），{p['exact_mismatches']} 个数组不符",ref("validation_counts.csv")],
+        ["§3.3 / 位移剖面最大绝对偏差","1.3×10⁻⁶ m",f"{p['max_section_displacement_error']:.6g} m（A–F）",ref("precision_summary.json")],
+        ["§3.3 / 浏览器核对","A/C/D 180/180/270",", ".join(f"{a['case']} {a['checks']} 次，失败 {a['failed']}" for a in br),ref("web/render_checks.json")],
+        ["§3.3 / 参数扫描","28 次","；".join(f"{a['case']} {a['same']}/{a['combinations']} 一致" for a in power),ref("web/sensitivity_counts.json")],
+        ["§3.3 / 预算","新增，作者最终设为 5e-5","；".join(f"{c} {x:.7g}" for c,x in p['max_ratio'].items()),ref("field_maxima.csv")]]
+    test_counts=[]
+    for kind in ["python","viewer","workbench","realdata"]:
+        t=(HERE/f"release_tests/{kind}.log").read_text(encoding="utf8",errors="replace")
+        mt=re.search(r"(\d+) passed",t) or re.search(r"pass (\d+)",t)
+        test_counts.append(mt.group(1) if mt else "见日志")
+    numbers.append(["§3.3 / 测试","53 + 8 + 7 + 8"," + ".join(test_counts),ref("release_tests/python.log")])
+    for i,x in enumerate(rows("five_stages.csv")):
+        txt=f"{int(x['faces']):,} 面，{float(x['area']):,.2f} m²，{x['sections']} 剖面"
+        for net in ("LAN","4G"):
+            for way in ("forward","backward"):
+                val=x.get(f"{net}_{way}_latencyMs")
+                if val:txt+=f"；{net} {way} {float(val):.0f} ms / {float(x[f'{net}_{way}_encodedHttpBytes'])/1e6:.3f} MB"
+        numbers.append(["§3.4 / "+x["stage"],"五步，133 剖面；原 LAN 267–391 ms、4G 1.3–2.2 s、返回 41–51 ms",txt,ref("five_stages.csv",i+2)])
+    d=read(HERE/"timings/D/1/build_report.json")["stages"][0]["excavation_boundary"]
+    numbers.append(["图 3 图题 / D","17,004 面、6,418 m²、89,901 内部面",f"{d['faces']:,} 面、{d['area']:,.3f} m²；开挖层剔除 {d['internal_faces_removed']:,}，外表面剔除 {d['internal_contact_faces']:,}",ref("timings/D/1/build_report.json")])
+    lines=["# SOFTX-D-26-01689 · r14 返修与发布核验","","## 修复清单","",*table(["问题","修复","回归","结果"],fix),"","## 论文数字对照","","表 3 一行中的数字依次为主表面面数、主表面 MB、剖面数、完整包 MB、Windows 构建秒数。所有 MB 为十进制。","",*table(["位置","原稿或来源","v0.2.1 实测","记录"],numbers)]
+    lines+=["","## 几何与数值核验","","默认缝宽容差为原始阶段包围盒对角线的 10⁻⁶，随单位缩放，独立于两侧网格尺寸。接触要求严格小于容差；等号按真实缝处理。整面覆盖试验补足五点采样可能遗漏的边角。不协调界面仍可出现 T 形网格边。"]
+    for k in "CDF":
+        x=read(HERE/f"T1_contacts/{k}.json");old=read(HERE/f"r13_baseline/T1_contacts/{k}.json")
+        lines.append(f"- {k} 外表面 {old['published_faces']:,} → {x['published_faces']:,} 面；焊合参考 {x['reference_faces']:,} 面，参考独有 {x['missing']:,} 面、{x['missing_area']:,.6g} m²，发布独有 {x['extra']:,} 面、{x['extra_area']:,.6g} m²。"+ref(f"T1_contacts/{k}.json"))
+        if k in "CF":
+            cl=read(HERE/f"T1_contacts/{k}_classification.json")
+            lines.append("  分类（面积指整面面积）"+ "；".join(f"({g}) {cl[g]['faces']:,} 面 / {cl[g]['area']:,.6g} m²" for g in "abc")+f"。其中 (b) 未覆盖面积 {cl['b']['uncovered_area']:.6g} m²。"+ref(f"T1_contacts/{k}_classification.csv"))
+    lines+=["","Abaqus 预算以角点线性化后的 VTU 为起点。r13 T5 的曲轴中主应力相对完整二次 ODB 的最大误差 36.02% 色标跨度、RMS 1.00%；该简化单独报告。节点平均显示副本、类别与来源 ID 不参与定量预算。全零参考字段仅允许零误差。","",
+        "单位检查结果表达重力梯度相容性；构造应力可形成物理假阳性。独立实验为单位自检的局限提供了反例。T4 的无名无声明、显式矛盾和未支持顺序按预期拒绝，受支持的 Abaqus 别名可构建并验证。","",
+        "## 实验条件与交付","","Windows 同机、同一 GPT 会话；正式构建与验证串行独立启动进程。三轮分别保留命令、退出码、时间、空闲内存和运行前 CPU 负载；未清除操作系统文件缓存。无 Linux 环境。ParaView 5.13.3 和 trame/browser 两列使用 r13、r6 已归档数据。控制量和随输出改变的体积均有来源记录。",
+        "", "改动文件见修复分支的 Git 差异。详细步骤和拍图差异见证据目录。"]
+    rel=read(HERE/"release.json")
+    lines+=["","## Release 与归档","",f"GitHub Release：{rel['url']}。Zenodo：{rel.get('doi') or rel.get('zenodo_status','待查')}。","","## 需要作者决定的事项","","使用 5e-5 默认上限，并在论文中报告各字段的实际最大值。请依据表中的新测量替换正文、英文表格和图题，区分完整输出和抽样输出。"]
+    (HERE/"r14_REPORT.md").write_text("\n".join(lines)+"\n",encoding="utf8")
+if __name__=="__main__":build()

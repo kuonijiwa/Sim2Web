@@ -41,6 +41,8 @@ def clip(vertices, bound, above):
 
 def run(k):
     cfg, source = case(k)
+    if "--release" in sys.argv:
+        cfg.output.dir = str(Path(cfg.output_dir).parent/"geometry_release")
     mesh = pv.read(source)
     mesh.cell_data["owner"] = np.arange(mesh.n_cells)
     solid = mesh.extract_cells(~identify_void(mesh,cfg).mask)
@@ -118,5 +120,5 @@ def run(k):
         plot.camera_position="iso"
         plot.show(screenshot=str(out/(k+"_exposed.png")))
 if __name__=="__main__":
-    for k in sys.argv[1:] or ["C","F"]:
+    for k in [v for v in sys.argv[1:] if not v.startswith("--")] or ["C","F"]:
         run(k)

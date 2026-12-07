@@ -60,3 +60,7 @@ for i,name,final in [(2,"fig2_workbench.png","Fig3_workbench.png"),(6,"fig6_inte
     shutil.copy2(work/"delivery"/name,out/final)
 if any(stats["case_"+k].get("fraction_gt16",1)>.0001 for k in "ABCDEF"):
     shutil.copy2(work/"delivery/fig4_published_cases.png",out/"Fig4_published_cases.png")
+
+for png in out.glob("Fig*.png"):
+    with Image.open(png) as image:
+        image.convert("RGB").save(png.with_suffix(".tif"),compression="tiff_lzw",dpi=(600,600))

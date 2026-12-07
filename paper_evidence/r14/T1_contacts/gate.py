@@ -7,7 +7,7 @@ from common import ROOT,NAMES
 original=case
 def gate_case(k):
     cfg,src=original(k)
-    cfg.output.dir=str(TEMP/k/"geometry_gate")
+    cfg.output.dir=str(TEMP/k/"geometry_release")
     return cfg,src
 if __name__=="__main__":
     synthetic()
