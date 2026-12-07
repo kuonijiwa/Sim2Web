@@ -7,7 +7,7 @@ actions={
     "python":[sys.executable,"-m","pytest","-q","--disable-warnings"],
     "viewer":["node","--test","viewer/tests/lib.test.js"],
     "workbench":["node","--test","workbench/tests/model.test.js"],
-    "realdata":[sys.executable,"-m","pytest","-q","-m","realdata","--disable-warnings","--basetemp="+str(TEMP/"final_realdata_tests")]}
+    "realdata":[sys.executable,"-m","pytest","-q","-m","realdata","--disable-warnings","--basetemp="+str(TEMP/"release_contract_realdata")]}
 for action in sys.argv[1:] or actions.keys():
     argv=actions[action];env=os.environ.copy()
     for key in ["SIM2WEB_REALDATA","SIMWEBVIEW_REALDATA"]:env.pop(key,None)

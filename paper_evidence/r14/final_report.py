@@ -80,7 +80,7 @@ def build():
         "## 实验条件与交付","","Windows 同机、同一 GPT 会话；正式构建与验证串行独立启动进程。三轮分别保留命令、退出码、时间、空闲内存和运行前 CPU 负载；未清除操作系统文件缓存。无 Linux 环境。ParaView 5.13.3 和 trame/browser 两列使用 r13、r6 已归档数据。控制量和随输出改变的体积均有来源记录。",
         "", "修复文件按功能列示：草稿和工作台使用 inspect.py、workbench/src/lib/model.js；字段归属、别名和计算精度使用 fields.py、vtkxml.py、pipeline.py；单位状态使用 checks.py、pipeline.py；整面接触判据使用 geometry.py、config.py；预算使用 validate.py、config.py。算例 D 配置启用按连通区域保留剖面间断。Python 回归在 tests/test_release_contract.py、test_workbench.py 和 test_convert.py；Exodus 测试网格生成器修复了 HEX8 节点顺序。", "",
         "C、F 的独立分类使用焊合参考三角形与容差带内相向面的投影交集面积；(a) 为整面覆盖，(b) 有真实露出，(c) 为零面积或无法归类。面积单位 m²。诊断用的仅抽样算法曾把部分外露边带当作接触面，原始坐标与位置图保存在 T1_contacts/centre_samples_only。", "",
-        "正式输入清单见 "+ref("r13_baseline/source_inventory.json")+"；生成表 1 时逐案断言输入 SHA-256、字节数和单元数与 r13 相同。"]
+        "正式输入清单见 "+ref("source_check.csv")+"；生成表 1 时逐案断言输入 SHA-256、字节数和单元数与 r13 相同。"]
     prior_syn=rows("r13_baseline/T1_contacts/synthetic.csv")
     previous={x["test"]:x for x in prior_syn}
     changes=[x["test"] for x in syn if x["test"] in previous and (x["missing"],x["extra"])!=(previous[x["test"]]["missing"],previous[x["test"]]["extra"])]
@@ -88,6 +88,8 @@ def build():
     n_unit=sum(x["result"]!=prior_unit[tuple(x[n] for n in ("scenario","true","declared"))]["result"] for x in unit)
     lines+=["","## r13 回归对照","",f"T1 共 {len(syn)} 个解析或焊合参考的合成网格。逐面多删、少删数发生变化的模型为 {', '.join(changes)}。薄层和非协调网格边数见原始 CSV。"+ref("T1_contacts/synthetic.csv"),"",
         f"T3 相同 81 个场与单位组合中，{n_unit} 个改变了判定。r13 为 17 一致、46 警告、18 无法判定。算例 A 的开挖重分布场垂直梯度拟合度不足，标为无法判定。"+ref("T3_units/matrix.csv"),""]
+    cause=read(HERE/"T1_contacts/same_owner_allowed/C_coverage_trace.json")[0]
+    lines+=["",f"独立覆盖核对还定位到 C 单元 {cause['source_cell']}（参考面 {cause['face']}）。允许同一单元的反向面参与时，几何上会掩盖 {cause['missing_excluding_self']:.7g} m² 的实际外露边缘。v0.2.1 的法向检测、整三角形检测和多邻面覆盖均排除同一源单元；原始位置和放大图保存在 same_owner_allowed。"+ref("T1_contacts/same_owner_allowed/C_coverage_trace.json")]
     old_order={r["test"]:r for r in read(HERE/"r13_baseline/T4_order/builds.json")}
     current_order=read(HERE/"T4_order/builds.json")
     lines+=table(["T4 输入","r13 构建退出码","v0.2.1 构建退出码","v0.2.1 验证退出码"],[[x["test"],old_order.get(x["test"],{}).get("exit","—"),x["exit"],x.get("validation",{}).get("exit","—")] for x in current_order])

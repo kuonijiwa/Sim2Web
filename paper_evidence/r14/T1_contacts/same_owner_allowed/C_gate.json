@@ -1,0 +1,53 @@
+{
+  "argv": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "G:\\成果\\papers\\02\\SimWebView\\examples\\3dec_slope\\sim2web.yaml",
+    "--no-viewer",
+    "--set",
+    "sections.enabled=false",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\C\\geometry_release"
+  ],
+  "exit_code": 0,
+  "seconds": 1149.6909821999725,
+  "layers": [
+    {
+      "id": "exterior",
+      "label": "Exterior surface",
+      "kind": "exterior",
+      "role": "primary",
+      "file": "model_cache/slopemodel/exterior_surface.vtp",
+      "bytes": 2776145,
+      "sha256": "fc1fb009d17d0e0f2cf361116b47526ab02f5ce7003a0a4f708e7b2e0942c831",
+      "points": 37423,
+      "cells": 22398,
+      "point_arrays": [
+        "Source_Point_ID",
+        "Stress_Max_Principal_DisplayOnly",
+        "Stress_Mid_Principal_DisplayOnly",
+        "Stress_Min_Principal_DisplayOnly",
+        "Stress_XX_DisplayOnly",
+        "Stress_YY_DisplayOnly",
+        "Stress_ZZ_DisplayOnly",
+        "TotalDisplacement",
+        "X_Disp",
+        "Y_Disp",
+        "Z_Disp"
+      ],
+      "cell_arrays": [
+        "Material_ID",
+        "Source_Cell_ID",
+        "Stress_Max_Principal",
+        "Stress_Mid_Principal",
+        "Stress_Min_Principal",
+        "Stress_XX",
+        "Stress_YY",
+        "Stress_ZZ"
+      ]
+    }
+  ],
+  "match_classification_input": false
+}

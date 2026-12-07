@@ -1,0 +1,389 @@
+[
+  {
+    "source_cells": 1,
+    "order": [
+      "XX",
+      "YY",
+      "ZZ",
+      "XY",
+      "XZ",
+      "YZ"
+    ],
+    "build": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "build",
+        "F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYXZYZ\\cfg.yaml",
+        "--no-viewer"
+      ],
+      "exit_code": 0,
+      "seconds": 4.575114900013432,
+      "text": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYXZYZ\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYXZYZ\\site\n"
+    },
+    "validate": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYXZYZ\\cfg.yaml"
+      ],
+      "exit_code": 0,
+      "seconds": 2.7530473999213427,
+      "text": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYXZYZ\\site\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYXZYZ\\site\\validation\\validation_pairs.csv\nAll checks passed.\n"
+    },
+    "product_shapes": {
+      "Stress_XX": [
+        6
+      ],
+      "Stress_YY": [
+        6
+      ],
+      "Stress_ZZ": [
+        6
+      ],
+      "Stress_Min_Principal": [
+        6
+      ],
+      "Stress_Mid_Principal": [
+        6
+      ],
+      "Stress_Max_Principal": [
+        6
+      ]
+    },
+    "matches_original_order": null,
+    "vtk_components_view_vs_owned_copy": [
+      6,
+      1
+    ]
+  },
+  {
+    "source_cells": 1,
+    "order": [
+      "XX",
+      "YY",
+      "ZZ",
+      "XY",
+      "YZ",
+      "XZ"
+    ],
+    "build": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "build",
+        "F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYYZXZ\\cfg.yaml",
+        "--no-viewer"
+      ],
+      "exit_code": 0,
+      "seconds": 3.353484299965203,
+      "text": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,YZ,XZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYYZXZ\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYYZXZ\\site\n"
+    },
+    "validate": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYYZXZ\\cfg.yaml"
+      ],
+      "exit_code": 0,
+      "seconds": 1.7805158998817205,
+      "text": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYYZXZ\\site\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\singleton\\1_XXYYZZXYYZXZ\\site\\validation\\validation_pairs.csv\nAll checks passed.\n"
+    },
+    "product_shapes": {
+      "Stress_XX": [
+        6
+      ],
+      "Stress_YY": [
+        6
+      ],
+      "Stress_ZZ": [
+        6
+      ],
+      "Stress_Min_Principal": [
+        6
+      ],
+      "Stress_Mid_Principal": [
+        6
+      ],
+      "Stress_Max_Principal": [
+        6
+      ]
+    },
+    "matches_original_order": {
+      "Stress_XX": true,
+      "Stress_YY": true,
+      "Stress_ZZ": true,
+      "Stress_Min_Principal": true,
+      "Stress_Mid_Principal": true,
+      "Stress_Max_Principal": true
+    },
+    "vtk_components_view_vs_owned_copy": [
+      6,
+      1
+    ]
+  },
+  {
+    "source_cells": 2,
+    "order": [
+      "XX",
+      "YY",
+      "ZZ",
+      "XY",
+      "XZ",
+      "YZ"
+    ],
+    "build": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "build",
+        "F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYXZYZ\\cfg.yaml",
+        "--no-viewer"
+      ],
+      "exit_code": 0,
+      "seconds": 2.6940148000139743,
+      "text": "[test] 12 points, 2 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYXZYZ\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYXZYZ\\site\n"
+    },
+    "validate": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYXZYZ\\cfg.yaml"
+      ],
+      "exit_code": 0,
+      "seconds": 2.4669047000352293,
+      "text": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYXZYZ\\site\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYXZYZ\\site\\validation\\validation_pairs.csv\nAll checks passed.\n"
+    },
+    "product_shapes": {
+      "Stress_XX": [
+        10
+      ],
+      "Stress_YY": [
+        10
+      ],
+      "Stress_ZZ": [
+        10
+      ],
+      "Stress_Min_Principal": [
+        10
+      ],
+      "Stress_Mid_Principal": [
+        10
+      ],
+      "Stress_Max_Principal": [
+        10
+      ]
+    },
+    "matches_original_order": null,
+    "vtk_components_view_vs_owned_copy": [
+      1,
+      1
+    ]
+  },
+  {
+    "source_cells": 2,
+    "order": [
+      "XX",
+      "YY",
+      "ZZ",
+      "XY",
+      "YZ",
+      "XZ"
+    ],
+    "build": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "build",
+        "F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYYZXZ\\cfg.yaml",
+        "--no-viewer"
+      ],
+      "exit_code": 0,
+      "seconds": 1.6742966999299824,
+      "text": "[test] 12 points, 2 cells\n[test] stress order XX,YY,ZZ,XY,YZ,XZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYYZXZ\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYYZXZ\\site\n"
+    },
+    "validate": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYYZXZ\\cfg.yaml"
+      ],
+      "exit_code": 0,
+      "seconds": 1.439162600087002,
+      "text": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYYZXZ\\site\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\singleton\\2_XXYYZZXYYZXZ\\site\\validation\\validation_pairs.csv\nAll checks passed.\n"
+    },
+    "product_shapes": {
+      "Stress_XX": [
+        10
+      ],
+      "Stress_YY": [
+        10
+      ],
+      "Stress_ZZ": [
+        10
+      ],
+      "Stress_Min_Principal": [
+        10
+      ],
+      "Stress_Mid_Principal": [
+        10
+      ],
+      "Stress_Max_Principal": [
+        10
+      ]
+    },
+    "matches_original_order": {
+      "Stress_XX": true,
+      "Stress_YY": true,
+      "Stress_ZZ": true,
+      "Stress_Min_Principal": true,
+      "Stress_Mid_Principal": true,
+      "Stress_Max_Principal": true
+    },
+    "vtk_components_view_vs_owned_copy": [
+      1,
+      1
+    ]
+  },
+  {
+    "source_cells": 3,
+    "order": [
+      "XX",
+      "YY",
+      "ZZ",
+      "XY",
+      "XZ",
+      "YZ"
+    ],
+    "build": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "build",
+        "F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYXZYZ\\cfg.yaml",
+        "--no-viewer"
+      ],
+      "exit_code": 0,
+      "seconds": 1.7919271001592278,
+      "text": "[test] 16 points, 3 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYXZYZ\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYXZYZ\\site\n"
+    },
+    "validate": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYXZYZ\\cfg.yaml"
+      ],
+      "exit_code": 0,
+      "seconds": 1.513829599833116,
+      "text": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYXZYZ\\site\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYXZYZ\\site\\validation\\validation_pairs.csv\nAll checks passed.\n"
+    },
+    "product_shapes": {
+      "Stress_XX": [
+        14
+      ],
+      "Stress_YY": [
+        14
+      ],
+      "Stress_ZZ": [
+        14
+      ],
+      "Stress_Min_Principal": [
+        14
+      ],
+      "Stress_Mid_Principal": [
+        14
+      ],
+      "Stress_Max_Principal": [
+        14
+      ]
+    },
+    "matches_original_order": null,
+    "vtk_components_view_vs_owned_copy": [
+      1,
+      1
+    ]
+  },
+  {
+    "source_cells": 3,
+    "order": [
+      "XX",
+      "YY",
+      "ZZ",
+      "XY",
+      "YZ",
+      "XZ"
+    ],
+    "build": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "build",
+        "F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYYZXZ\\cfg.yaml",
+        "--no-viewer"
+      ],
+      "exit_code": 0,
+      "seconds": 1.7313854999374598,
+      "text": "[test] 16 points, 3 cells\n[test] stress order XX,YY,ZZ,XY,YZ,XZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYYZXZ\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYYZXZ\\site\n"
+    },
+    "validate": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYYZXZ\\cfg.yaml"
+      ],
+      "exit_code": 0,
+      "seconds": 1.4411384998820722,
+      "text": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYYZXZ\\site\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\singleton\\3_XXYYZZXYYZXZ\\site\\validation\\validation_pairs.csv\nAll checks passed.\n"
+    },
+    "product_shapes": {
+      "Stress_XX": [
+        14
+      ],
+      "Stress_YY": [
+        14
+      ],
+      "Stress_ZZ": [
+        14
+      ],
+      "Stress_Min_Principal": [
+        14
+      ],
+      "Stress_Mid_Principal": [
+        14
+      ],
+      "Stress_Max_Principal": [
+        14
+      ]
+    },
+    "matches_original_order": {
+      "Stress_XX": true,
+      "Stress_YY": true,
+      "Stress_ZZ": true,
+      "Stress_Min_Principal": true,
+      "Stress_Mid_Principal": true,
+      "Stress_Max_Principal": true
+    },
+    "vtk_components_view_vs_owned_copy": [
+      1,
+      1
+    ]
+  }
+]

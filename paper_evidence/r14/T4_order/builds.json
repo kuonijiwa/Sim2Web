@@ -1,0 +1,303 @@
+[
+  {
+    "test": "original",
+    "command": [
+      "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-m",
+      "sim2web",
+      "build",
+      "F:\\sim2web_r14_measurements\\order\\original.yaml",
+      "--no-viewer"
+    ],
+    "exit": 0,
+    "seconds": 3.8780676000751555,
+    "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\original\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\original\n",
+    "principal": [
+      -22.131710052490234,
+      -11.684245109558105,
+      0.8159561157226562
+    ],
+    "same_as_original": true,
+    "validation": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\order\\original.yaml"
+      ],
+      "exit": 0,
+      "seconds": 1.928827099967748,
+      "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\original\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\original\\validation\\validation_pairs.csv\nAll checks passed.\n"
+    }
+  },
+  {
+    "test": "swap",
+    "command": [
+      "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-m",
+      "sim2web",
+      "build",
+      "F:\\sim2web_r14_measurements\\order\\swap.yaml",
+      "--no-viewer"
+    ],
+    "exit": 0,
+    "seconds": 2.1604409001301974,
+    "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,YZ,XZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\swap\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\swap\n",
+    "principal": [
+      -22.131710052490234,
+      -11.684245109558105,
+      0.8159561157226562
+    ],
+    "same_as_original": true,
+    "validation": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\order\\swap.yaml"
+      ],
+      "exit": 0,
+      "seconds": 1.9505462001543492,
+      "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\swap\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\swap\\validation\\validation_pairs.csv\nAll checks passed.\n"
+    }
+  },
+  {
+    "test": "arbitrary",
+    "command": [
+      "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-m",
+      "sim2web",
+      "build",
+      "F:\\sim2web_r14_measurements\\order\\arbitrary.yaml",
+      "--no-viewer"
+    ],
+    "exit": 2,
+    "seconds": 2.4155186000280082,
+    "log": "[test] 8 points, 1 cells\nConfiguration error: arbitrary.vtu declares unsupported stress order YZ,XZ,XY,ZZ,YY,XX\n"
+  },
+  {
+    "test": "missing",
+    "command": [
+      "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-m",
+      "sim2web",
+      "build",
+      "F:\\sim2web_r14_measurements\\order\\missing.yaml",
+      "--no-viewer"
+    ],
+    "exit": 2,
+    "seconds": 2.082658400060609,
+    "log": "[test] 8 points, 1 cells\nConfiguration error: fields.stress.order is 'from_file', but missing.vtu does not name the components of 'Stress'; declare the order explicitly\n",
+    "draft_order_line": [
+      "order:                         # REQUIRED: declare component order, e.g. XX,YY,ZZ,XY,YZ,XZ"
+    ]
+  },
+  {
+    "test": "contradiction",
+    "command": [
+      "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-m",
+      "sim2web",
+      "build",
+      "F:\\sim2web_r14_measurements\\order\\contradiction.yaml",
+      "--no-viewer"
+    ],
+    "exit": 2,
+    "seconds": 2.6711643000598997,
+    "log": "[test] 8 points, 1 cells\nConfiguration error: fields.stress.order is XX,YY,ZZ,XY,YZ,XZ, but contradiction.vtu declares XX,YY,ZZ,XY,XZ,YZ for 'Stress'. Use 'order: from_file' or the file's order; set check_file_order: false only to reproduce results made with the other order.\n"
+  },
+  {
+    "test": "explicit_override",
+    "command": [
+      "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-m",
+      "sim2web",
+      "build",
+      "F:\\sim2web_r14_measurements\\order\\explicit_override.yaml",
+      "--no-viewer"
+    ],
+    "exit": 0,
+    "seconds": 1.9769754000008106,
+    "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,YZ,XZ (configuration (differs from file; check disabled))\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\explicit_override\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\explicit_override\n",
+    "principal": [
+      -20.278268814086914,
+      -14.572766304016113,
+      1.8510342836380005
+    ],
+    "same_as_original": false,
+    "validation": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\order\\explicit_override.yaml"
+      ],
+      "exit": 1,
+      "seconds": 1.700618099886924,
+      "log": "[test] files=1 exact arrays=6 (mismatches 3), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=7\nSummary: F:\\sim2web_r14_measurements\\order\\explicit_override\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\explicit_override\\validation\\validation_pairs.csv\nFAILED:\n  test: configured stress order XX,YY,ZZ,XY,YZ,XZ differs from the file's ComponentName attributes XX,YY,ZZ,XY,XZ,YZ\n  test: model_cache/test/exterior_surface.vtp: CellData Stress_Min_Principal differs from source\n  test: model_cache/test/exterior_surface.vtp: CellData Stress_Mid_Principal differs from source\n  test: model_cache/test/exterior_surface.vtp: CellData Stress_Max_Principal differs from source\n  test: derived: Stress_Min_Principal relative error 0.08374599572966931 exceeds budget 1e-05\n  test: derived: Stress_Mid_Principal relative error 0.24721504358000113 exceeds budget 1e-05\n  test: derived: Stress_Max_Principal relative error 1.2685463516441635 exceeds budget 1e-05\n"
+    }
+  },
+  {
+    "test": "abaqus_alias",
+    "command": [
+      "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-m",
+      "sim2web",
+      "build",
+      "F:\\sim2web_r14_measurements\\order\\abaqus_alias.yaml",
+      "--no-viewer"
+    ],
+    "exit": 0,
+    "seconds": 2.781714799813926,
+    "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\abaqus_alias\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\abaqus_alias\n",
+    "principal": [
+      -22.131710052490234,
+      -11.684245109558105,
+      0.8159561157226562
+    ],
+    "same_as_original": true,
+    "validation": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\order\\abaqus_alias.yaml"
+      ],
+      "exit": 0,
+      "seconds": 1.6579269000794739,
+      "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\abaqus_alias\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\abaqus_alias\\validation\\validation_pairs.csv\nAll checks passed.\n"
+    }
+  },
+  {
+    "test": "alias_declared",
+    "command": [
+      "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-m",
+      "sim2web",
+      "build",
+      "F:\\sim2web_r14_measurements\\order\\alias_declared.yaml",
+      "--no-viewer"
+    ],
+    "exit": 0,
+    "seconds": 2.2563220001757145,
+    "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\alias_declared\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\alias_declared\n",
+    "principal": [
+      -22.131710052490234,
+      -11.684245109558105,
+      0.8159561157226562
+    ],
+    "same_as_original": true,
+    "validation": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\order\\alias_declared.yaml"
+      ],
+      "exit": 0,
+      "seconds": 1.7863056999631226,
+      "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\alias_declared\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\alias_declared\\validation\\validation_pairs.csv\nAll checks passed.\n"
+    }
+  },
+  {
+    "test": "alias_override",
+    "command": [
+      "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-m",
+      "sim2web",
+      "build",
+      "F:\\sim2web_r14_measurements\\order\\alias_override.yaml",
+      "--no-viewer"
+    ],
+    "exit": 0,
+    "seconds": 2.7794043999165297,
+    "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\alias_override\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\alias_override\n",
+    "principal": [
+      -22.131710052490234,
+      -11.684245109558105,
+      0.8159561157226562
+    ],
+    "same_as_original": true,
+    "validation": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\order\\alias_override.yaml"
+      ],
+      "exit": 0,
+      "seconds": 2.179489800008014,
+      "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\alias_override\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\alias_override\\validation\\validation_pairs.csv\nAll checks passed.\n"
+    }
+  },
+  {
+    "test": "lowercase",
+    "command": [
+      "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-m",
+      "sim2web",
+      "build",
+      "F:\\sim2web_r14_measurements\\order\\lowercase.yaml",
+      "--no-viewer"
+    ],
+    "exit": 0,
+    "seconds": 1.8975541999097914,
+    "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,YZ,XZ (file ComponentName attributes)\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\lowercase\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\lowercase\n",
+    "principal": [
+      -22.131710052490234,
+      -11.684245109558105,
+      0.8159561157226562
+    ],
+    "same_as_original": true,
+    "validation": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\order\\lowercase.yaml"
+      ],
+      "exit": 0,
+      "seconds": 1.6078872999642044,
+      "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\lowercase\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\lowercase\\validation\\validation_pairs.csv\nAll checks passed.\n"
+    }
+  },
+  {
+    "test": "unnamed_declared",
+    "command": [
+      "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "-m",
+      "sim2web",
+      "build",
+      "F:\\sim2web_r14_measurements\\order\\unnamed_declared.yaml",
+      "--no-viewer"
+    ],
+    "exit": 0,
+    "seconds": 2.794999900041148,
+    "log": "[test] 8 points, 1 cells\n[test] stress order XX,YY,ZZ,XY,XZ,YZ (configuration (file names no components))\n[test] void cells: 0 (disabled)\n[test] connected mesh regions (blocks): 1\n[test] internal faces: auto -> keep\n[test] layers: ['exterior'], sections: 0\nIndex written to F:\\sim2web_r14_measurements\\order\\unnamed_declared\\model_cache\\index.json\nPackage: F:\\sim2web_r14_measurements\\order\\unnamed_declared\n",
+    "principal": [
+      -22.131710052490234,
+      -11.684245109558105,
+      0.8159561157226562
+    ],
+    "same_as_original": true,
+    "validation": {
+      "command": [
+        "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "sim2web",
+        "validate",
+        "F:\\sim2web_r14_measurements\\order\\unnamed_declared.yaml"
+      ],
+      "exit": 0,
+      "seconds": 3.730610500089824,
+      "log": "[test] files=1 exact arrays=6 (mismatches 0), interpolated arrays=0, max interpolation nRMSE=0.000e+00, failures=0\nSummary: F:\\sim2web_r14_measurements\\order\\unnamed_declared\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r14_measurements\\order\\unnamed_declared\\validation\\validation_pairs.csv\nAll checks passed.\n"
+    }
+  }
+]
