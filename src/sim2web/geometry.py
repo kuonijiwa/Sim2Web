@@ -191,7 +191,7 @@ def _twice_area(poly):
                  np.dot(poly[:, 1], np.roll(poly[:, 0], -1)))
 
 
-def _covered_by_one_triangle(source, target, target_normals, gap):
+def _covered_by_one_triangle(source, target, target_normals, source_owners, target_owners, gap):
     """Batch-certify complete coverage by a single opposing triangle.
 
     Both barycentric coordinates and plane distance are affine over the
@@ -213,7 +213,8 @@ def _covered_by_one_triangle(source, target, target_normals, gap):
             denominator = np.einsum("ij,ij->i", normal, n)
             offset = np.einsum("ijk,ik->ij", face[:, :1] - corners, n)
             offset /= np.where(denominator != 0, denominator, 1.)[:, None]
-            good = (denominator < 0) & (np.max(np.abs(offset), axis=1) < gap)
+            other_cell = source_owners[start:start + len(corners)] != target_owners[col]
+            good = other_cell & (denominator < 0) & (np.max(np.abs(offset), axis=1) < gap)
             hit = corners + offset[:, :, None] * normal[:, None]
             floor = -1e-13 * np.einsum("ij,ij->i", n, n)
             for i in range(3):
@@ -224,7 +225,7 @@ def _covered_by_one_triangle(source, target, target_normals, gap):
     return certified
 
 
-def _covered_samples(surface, shell, candidates, gap):
+def _covered_samples(surface, shell, candidates, gap, surface_owners):
     """Confirm full projected coverage of every candidate triangle within the gap.
 
     A contact can span multiple nonconforming neighbours. Subtract their
@@ -245,7 +246,8 @@ def _covered_samples(surface, shell, candidates, gap):
     locator.BuildLocator()
     ids = vtk.vtkIdList()
     src_tri = np.asarray(src.points, dtype=float)[src.faces.reshape(-1, 4)[:, 1:]]
-    certified = _covered_by_one_triangle(src_tri, tri, normals, gap)
+    target_owners = np.asarray(target.cell_data["_contact_owner"])
+    certified = _covered_by_one_triangle(src_tri, tri, normals, surface_owners[src_face], target_owners, gap)
     for face, corners in zip(src_face[~certified], src_tri[~certified]):
         if not result[face]:
             continue
@@ -263,6 +265,7 @@ def _covered_samples(surface, shell, candidates, gap):
         locator.FindCellsWithinBounds(np.column_stack((small, large)).ravel(), ids)
         group = np.fromiter((ids.GetId(j) for j in range(ids.GetNumberOfIds())), dtype=int)
         select = ((lo[group] <= large).all(axis=1) & (hi[group] >= small).all(axis=1)
+                  & (target_owners[group] != surface_owners[face])
                   & ((normals[group] @ normal) < 0))
         remaining = [((corners - corners[0]) @ basis)[:, :2]]
         for xyz in tri[group[select]]:
@@ -300,7 +303,17 @@ def enclosed_faces(surface, solid, gap_tolerance=None, candidates=None):
     faces = np.arange(surface.n_cells) if candidates is None else np.flatnonzero(candidates)
     if not faces.size or gap <= 0:
         return mask
-    shell = solid.extract_surface(pass_pointid=False, pass_cellid=False)
+    shell = solid.extract_surface(pass_pointid=False, pass_cellid=True)
+    if "Source_Cell_ID" in surface.cell_data and "Source_Cell_ID" in shell.cell_data:
+        owner_key = "Source_Cell_ID"
+    elif "vtkOriginalCellIds" in surface.cell_data:
+        owner_key = "vtkOriginalCellIds"
+    else:
+        # Without parent-cell provenance a thin cell could cover its own face.
+        return mask
+    surface_owners = np.asarray(surface.cell_data[owner_key])
+    target_owners = np.asarray(shell.cell_data[owner_key])
+    shell.cell_data["_contact_owner"] = target_owners
     def normals(poly):
         return np.asarray(poly.compute_normals(cell_normals=True, point_normals=False,
                           consistent_normals=False, auto_orient_normals=False).cell_data["Normals"], dtype=float)
@@ -326,7 +339,8 @@ def enclosed_faces(surface, solid, gap_tolerance=None, candidates=None):
             locator.IntersectWithLine(sample - eps * normal, sample + gap * normal,
                                       0., hits, ids)
             for k in range(ids.GetNumberOfIds()):
-                if np.dot(normal, target_normals[ids.GetId(k)]) >= 0:
+                hit = ids.GetId(k)
+                if target_owners[hit] == surface_owners[face] or np.dot(normal, target_normals[hit]) >= 0:
                     continue
                 distance = np.dot(np.asarray(hits.GetPoint(k)) - sample, normal)
                 if -eps <= distance < gap - eps:
@@ -335,7 +349,7 @@ def enclosed_faces(surface, solid, gap_tolerance=None, candidates=None):
                 break
         else:
             mask[face] = True
-    return _covered_samples(surface, shell, mask, gap) if mask.any() else mask
+    return _covered_samples(surface, shell, mask, gap, surface_owners) if mask.any() else mask
 
 
 def split_internal_faces(surface, solid=None, method: str = "geometric", gap_tolerance=None):
