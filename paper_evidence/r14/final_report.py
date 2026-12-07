@@ -81,6 +81,12 @@ def build():
         "", "修复文件按功能列示：草稿和工作台使用 inspect.py、workbench/src/lib/model.js；字段归属、别名和计算精度使用 fields.py、vtkxml.py、pipeline.py；单位状态使用 checks.py、pipeline.py；整面接触判据使用 geometry.py、config.py；预算使用 validate.py、config.py。算例 D 配置启用按连通区域保留剖面间断。Python 回归在 tests/test_release_contract.py、test_workbench.py 和 test_convert.py；Exodus 测试网格生成器修复了 HEX8 节点顺序。", "",
         "C、F 的独立分类使用焊合参考三角形与容差带内相向面的投影交集面积；(a) 为整面覆盖，(b) 有真实露出，(c) 为零面积或无法归类。面积单位 m²。诊断用的仅抽样算法曾把部分外露边带当作接触面，原始坐标与位置图保存在 T1_contacts/centre_samples_only。", "",
         "正式输入清单见 "+ref("source_check.csv")+"；生成表 1 时逐案断言输入 SHA-256、字节数和单元数与 r13 相同。"]
+    volume=p["max_volume_probe_displacement_error"]
+    lines+=["",f"作为与旧版探针列的直接对照，保留的全体积 vtkProbeFilter 位移统计最大差为 {volume['volume_max_abs_m']:.7g} m（{volume['case']} / {volume['field']}）。不连续边界处体积定位器可能选择另一侧。来源边预算另外采用已知母单元和独立插值。"+ref("volume_probe.csv")]
+    crossed=p["above_original_1e_minus_5"]
+    lines+=["",f"各阶段共有 {len(crossed)} 个字段记录超过最初提出的 1e-5。最终上限为 5e-5；三类逐字段最大值均在上限内。"+ref("precision_summary.json")]
+    if crossed:
+        lines+=table(["算例","阶段","字段","归一化最大误差"],[[v["case"],v["stage"],v["field"],f"{v['ratio']:.7g}"] for v in crossed])
     prior_syn=rows("r13_baseline/T1_contacts/synthetic.csv")
     previous={x["test"]:x for x in prior_syn}
     changes=[x["test"] for x in syn if x["test"] in previous and (x["missing"],x["extra"])!=(previous[x["test"]]["missing"],previous[x["test"]]["extra"])]

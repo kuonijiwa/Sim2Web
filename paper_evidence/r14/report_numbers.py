@@ -5,13 +5,16 @@ from common import HERE,TEMP,ROOT,save,table
 from tables import read,trials
 
 def collect():
-    rows=[];validations=[]
+    rows=[];validations=[]; volume_results=[]
     keys=[*list("ABCDEFGH"),"G_plate","stages"]
     for k in keys:
         d=HERE/"timings"/k/"1/validate/validation_summary.json"
         v=read(d); assert not v["failures"], (k,v["failures"])
         for stage,s in v["stages"].items():
             assert s["relative_error_budget"]["limit"]==5e-5
+            for field,error in s.get("max_interp_abs_error",{}).items():
+                if k in list("ABCDEF") and field in ("X_Disp","Y_Disp","Z_Disp","TotalDisplacement"):
+                    volume_results.append(dict(case=k,stage=stage,field=field,volume_max_abs_m=error,probe_disagreements=s["probe_disagreements"],vertices_on_discontinuities=s["vertices_on_discontinuities"]))
             validations.append(dict(case=k,stage=stage,exact_arrays=s["exact_arrays"],tuple_count=s["exact_tuples"],mismatches=s["exact_mismatches"],files=s["files"],field_edge_probes=s.get("edge_probe_points",0),volume_probes=s.get("volume_only_probe_points",0),unlocated_volume=s["unlocated_section_points"]))
             for cat,fields in s["relative_error_budget"]["fields"].items():
                 for field,x in fields.items():
@@ -25,7 +28,9 @@ def collect():
     old=Path("F:/sim2web_r14_reference/paper_evidence/r13")
     before=read(old/"T9_scale/5M_3_validate.json")
     after=read(HERE/"scale_final/5M/1/validate/validation_summary.json")
-    totals=dict(applies_to="A–H, additional G plate and five-stage package",source_aligned_tuples=sum(x["tuple_count"] for x in validations),exact_mismatches=sum(x["mismatches"] for x in validations),max_ratio={c:max(x["relative_error"] for x in rows if x["category"]==c) for c in set(x["category"] for x in rows)},above_1e5=[dict(case=x["case"],stage=x["stage"],field=x["field"],ratio=x["relative_error"]) for x in rows if x["relative_error"]>1e-5],max_section_displacement_error=max(x["max_abs_error"] for x in rows if x["category"]=="section_interpolation" and x["field"] in ("X_Disp","Y_Disp","Z_Disp","TotalDisplacement") and x["case"] in "ABCDEF"),five_million=dict(before_exit=before["exit_code"],after_failures=after["failures"]))
+    totals=dict(applies_to="A–H, additional G plate and five-stage package",source_aligned_tuples=sum(x["tuple_count"] for x in validations),exact_mismatches=sum(x["mismatches"] for x in validations),max_ratio={c:max(x["relative_error"] for x in rows if x["category"]==c) for c in set(x["category"] for x in rows)},budget_limit=5e-5,above_original_1e_minus_5=[dict(case=x["case"],stage=x["stage"],field=x["field"],ratio=x["relative_error"]) for x in rows if x["relative_error"]>1e-5],max_section_displacement_error=max(x["max_abs_error"] for x in rows if x["category"]=="section_interpolation" and x["field"] in ("X_Disp","Y_Disp","Z_Disp","TotalDisplacement") and x["case"] in "ABCDEF"),five_million=dict(before_exit=before["exit_code"],after_failures=after["failures"]))
+    table(HERE/"volume_probe.csv",volume_results)
+    totals["max_volume_probe_displacement_error"]=max(volume_results,key=lambda r:r["volume_max_abs_m"])
     save(HERE/"precision_summary.json",totals)
     web=HERE/"web"
     br=[]
