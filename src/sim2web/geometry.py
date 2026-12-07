@@ -191,6 +191,39 @@ def _twice_area(poly):
                  np.dot(poly[:, 1], np.roll(poly[:, 0], -1)))
 
 
+def _covered_by_one_triangle(source, target, target_normals, gap):
+    """Batch-certify complete coverage by a single opposing triangle.
+
+    Both barycentric coordinates and plane distance are affine over the
+    source triangle. Testing its three corners suffices. The centroid tree
+    only selects candidates; a failed fast test goes through polygon clipping.
+    """
+    tree = KDTree(target.mean(axis=1))
+    certified = np.zeros(len(source), dtype=bool)
+    for start in range(0, len(source), 8192):
+        corners = source[start:start + 8192]
+        normal = np.cross(corners[:, 1] - corners[:, 0], corners[:, 2] - corners[:, 0])
+        length = np.linalg.norm(normal, axis=1)
+        normal /= np.where(length > 0, length, 1.)[:, None]
+        _, near = tree.query(corners.mean(axis=1), k=list(range(1, min(6, len(target)) + 1)))
+        passed = certified[start:start + len(corners)]
+        for col in near.T:
+            face = target[col]
+            n = target_normals[col]
+            denominator = np.einsum("ij,ij->i", normal, n)
+            offset = np.einsum("ijk,ik->ij", face[:, :1] - corners, n)
+            offset /= np.where(denominator != 0, denominator, 1.)[:, None]
+            good = (denominator < 0) & (np.max(np.abs(offset), axis=1) < gap)
+            hit = corners + offset[:, :, None] * normal[:, None]
+            floor = -1e-13 * np.einsum("ij,ij->i", n, n)
+            for i in range(3):
+                side = face[:, (i + 1) % 3] - face[:, i]
+                cross = np.cross(side[:, None], hit - face[:, i:i + 1])
+                good &= (np.einsum("ijk,ik->ij", cross, n) >= floor[:, None]).all(axis=1)
+            passed |= good
+    return certified
+
+
 def _covered_samples(surface, shell, candidates, gap):
     """Confirm full projected coverage of every candidate triangle within the gap.
 
@@ -212,7 +245,8 @@ def _covered_samples(surface, shell, candidates, gap):
     locator.BuildLocator()
     ids = vtk.vtkIdList()
     src_tri = np.asarray(src.points, dtype=float)[src.faces.reshape(-1, 4)[:, 1:]]
-    for face, corners in zip(src_face, src_tri):
+    certified = _covered_by_one_triangle(src_tri, tri, normals, gap)
+    for face, corners in zip(src_face[~certified], src_tri[~certified]):
         if not result[face]:
             continue
         ab, ac = corners[1:] - corners[0]
