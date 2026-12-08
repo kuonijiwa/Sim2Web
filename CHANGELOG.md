@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.2
+
+- Add sampled contact coverage for faster publication of fractured block models.
+  Full projected coverage remains the default. Both modes enforce the same
+  exclusive contact gap. Sampled coverage can omit partially exposed faces.
+- Enable sampled coverage for the two 3DEC slope examples and record the chosen
+  mode in each stage of the build report.
+
 ## 0.2.1
 
 - Unnamed six-component stress arrays require an explicit declaration in an
