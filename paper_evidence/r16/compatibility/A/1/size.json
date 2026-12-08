@@ -1,0 +1,52 @@
+{
+  "generator": {
+    "name": "sim2web",
+    "version": "0.2.2"
+  },
+  "source": {
+    "file": "IV-2.vtu",
+    "sha256": "199507997ddcc2e6d1a43c581d42d12abe87915a10e6261fe236ce4b2f87c9b6",
+    "bytes": 225499841,
+    "points": 764381,
+    "cells": 1211385
+  },
+  "layers": [
+    {
+      "id": "excavation",
+      "label": "Excavation surface",
+      "kind": "excavation",
+      "role": "primary",
+      "file": "model_cache/IV-2/excavation_surface.vtp",
+      "bytes": 5099246,
+      "sha256": "ebf0f343efe1ef58bc95b8e2b178d6ae2d18ae0171d686bce7c9599817aaacf3",
+      "points": 49065,
+      "cells": 49677,
+      "point_arrays": [
+        "Source_Point_ID",
+        "Stress_Max_Principal_DisplayOnly",
+        "Stress_Mid_Principal_DisplayOnly",
+        "Stress_Min_Principal_DisplayOnly",
+        "Stress_XX_DisplayOnly",
+        "Stress_YY_DisplayOnly",
+        "Stress_ZZ_DisplayOnly",
+        "TotalDisplacement",
+        "X_Disp",
+        "Y_Disp",
+        "Z_Disp"
+      ],
+      "cell_arrays": [
+        "Group Slot : Default",
+        "Group Slot : Default_ID",
+        "Source_Cell_ID",
+        "Stress_Max_Principal",
+        "Stress_Mid_Principal",
+        "Stress_Min_Principal",
+        "Stress_XX",
+        "Stress_YY",
+        "Stress_ZZ"
+      ]
+    }
+  ],
+  "sections": 132,
+  "bytes": 84502778
+}

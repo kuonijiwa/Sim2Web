@@ -1,0 +1,21 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "F:\\sim2web_r16\\examples\\3dec_slope_case_f\\sim2web.yaml",
+    "--no-viewer",
+    "--set",
+    "sections.enabled=false",
+    "--set",
+    "geometry.contact_coverage=full",
+    "--set",
+    "output.dir=F:\\sim2web_r16_measurements\\F\\full"
+  ],
+  "exit_code": 0,
+  "seconds": 849.5682580999564,
+  "start_utc": "2026-12-08T02:55:15.076840+00:00",
+  "cpu_percent_before": 14.8,
+  "available_bytes_before": 5416603648
+}

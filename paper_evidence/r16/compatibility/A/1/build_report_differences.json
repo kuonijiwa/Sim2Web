@@ -1,0 +1,57 @@
+[
+  {
+    "key": "/config_sha256",
+    "old": "f233293983f366e325f73745cb91addd3bf3c1bf398bc8191a081519460a178f",
+    "new": "81e9791552e515b4dc386de8aa5b282101829411cbd55db76b353a29dd2b7af6"
+  },
+  {
+    "key": "/seconds_total",
+    "old": 71.65028129983693,
+    "new": 78.88381460006349
+  },
+  {
+    "key": "/sim2web",
+    "old": "0.2.1",
+    "new": "0.2.2"
+  },
+  {
+    "key": "/stages/0/contact_coverage",
+    "old": null,
+    "new": "full"
+  },
+  {
+    "key": "/stages/0/seconds/classify",
+    "old": 2.197358899982646,
+    "new": 2.527270199963823
+  },
+  {
+    "key": "/stages/0/seconds/excavation",
+    "old": 1.3077082999516279,
+    "new": 1.3965345998294652
+  },
+  {
+    "key": "/stages/0/seconds/fields",
+    "old": 1.3138545001856983,
+    "new": 1.547396499896422
+  },
+  {
+    "key": "/stages/0/seconds/partition",
+    "old": 2.8069073997903615,
+    "new": 2.98119549988769
+  },
+  {
+    "key": "/stages/0/seconds/read",
+    "old": 3.0752333998680115,
+    "new": 3.373534900136292
+  },
+  {
+    "key": "/stages/0/seconds/sections",
+    "old": 56.95529709989205,
+    "new": 62.94838989991695
+  },
+  {
+    "key": "/stages/0/seconds/write",
+    "old": 2.009639299940318,
+    "new": 2.182024999987334
+  }
+]

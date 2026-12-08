@@ -1,0 +1,50 @@
+{
+  "generator": {
+    "name": "sim2web",
+    "version": "0.2.2"
+  },
+  "source": {
+    "file": "kala_final.vtu",
+    "sha256": "2e02f30a8040c38a522bfd5b57370eb26dd904293c505de4e324ea6977e4bd3f",
+    "bytes": 74976421,
+    "points": 442373,
+    "cells": 393228
+  },
+  "layers": [
+    {
+      "id": "exterior",
+      "label": "Exterior surface",
+      "kind": "exterior",
+      "role": "primary",
+      "file": "model_cache/kala_final/exterior_surface.vtp",
+      "bytes": 2443576,
+      "sha256": "c049e3c0fe944cb83c2729ef15167317e8f3f7d57eea01c4c520f86bf196a599",
+      "points": 31895,
+      "cells": 20084,
+      "point_arrays": [
+        "Source_Point_ID",
+        "Stress_Max_Principal_DisplayOnly",
+        "Stress_Mid_Principal_DisplayOnly",
+        "Stress_Min_Principal_DisplayOnly",
+        "Stress_XX_DisplayOnly",
+        "Stress_YY_DisplayOnly",
+        "Stress_ZZ_DisplayOnly",
+        "TotalDisplacement",
+        "X_Disp",
+        "Y_Disp",
+        "Z_Disp"
+      ],
+      "cell_arrays": [
+        "Source_Cell_ID",
+        "Stress_Max_Principal",
+        "Stress_Mid_Principal",
+        "Stress_Min_Principal",
+        "Stress_XX",
+        "Stress_YY",
+        "Stress_ZZ"
+      ]
+    }
+  ],
+  "sections": 150,
+  "bytes": 112029237
+}

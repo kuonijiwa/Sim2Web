@@ -1,0 +1,839 @@
+[
+  {
+    "product": 4726,
+    "owner": 114327,
+    "area": 0.6949551962768206,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 232433,
+    "distance_to_native": 0.00011118127889782702
+  },
+  {
+    "product": 4727,
+    "owner": 114364,
+    "area": 0.2343474772061872,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 232435,
+    "distance_to_native": 0.00011118127889782702
+  },
+  {
+    "product": 18473,
+    "owner": 294918,
+    "area": 0.5947931270727594,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 557480,
+    "distance_to_native": 0.00010751811526981615
+  },
+  {
+    "product": 18474,
+    "owner": 294924,
+    "area": 0.18183212257723896,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 557519,
+    "distance_to_native": 0.00010751811526981615
+  },
+  {
+    "product": 18510,
+    "owner": 297999,
+    "area": 0.2387234045012371,
+    "nearest_welded_face": 26505,
+    "distance_to_welded": 0.2584140741860492,
+    "nearest_native_face": 562444,
+    "distance_to_native": 0.0001204298427270522
+  },
+  {
+    "product": 18511,
+    "owner": 298008,
+    "area": 0.7900064044119922,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 562446,
+    "distance_to_native": 0.0001204298427270522
+  },
+  {
+    "product": 18552,
+    "owner": 301224,
+    "area": 0.06150472093813581,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 568053,
+    "distance_to_native": 4.7518226110070955e-05
+  },
+  {
+    "product": 18553,
+    "owner": 301318,
+    "area": 0.061415844893177515,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 568055,
+    "distance_to_native": 4.7518226110070955e-05
+  },
+  {
+    "product": 18596,
+    "owner": 302762,
+    "area": 5.645795950440173,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 570721,
+    "distance_to_native": 0.00010035001706651633
+  },
+  {
+    "product": 18597,
+    "owner": 302812,
+    "area": 0.5971903332689228,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 570723,
+    "distance_to_native": 8.377864678915293e-05
+  },
+  {
+    "product": 18623,
+    "owner": 304364,
+    "area": 3.843833170399431,
+    "nearest_welded_face": 27083,
+    "distance_to_welded": 3.022288182857167,
+    "nearest_native_face": 573083,
+    "distance_to_native": 0.00010676537679297299
+  },
+  {
+    "product": 18624,
+    "owner": 304369,
+    "area": 0.1180669327725282,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 573084,
+    "distance_to_native": 3.112245239976893e-05
+  },
+  {
+    "product": 18807,
+    "owner": 312736,
+    "area": 0.35663656110058545,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 586790,
+    "distance_to_native": 8.016386474724885e-05
+  },
+  {
+    "product": 18816,
+    "owner": 312754,
+    "area": 20.617121173935853,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 587236,
+    "distance_to_native": 0.0001207586947155531
+  },
+  {
+    "product": 18817,
+    "owner": 312777,
+    "area": 1.0041648191479686,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 587238,
+    "distance_to_native": 0.0001207586947155531
+  },
+  {
+    "product": 18818,
+    "owner": 312721,
+    "area": 13.110734544461504,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 587243,
+    "distance_to_native": 8.016386474724885e-05
+  },
+  {
+    "product": 18819,
+    "owner": 312779,
+    "area": 22.210263731327327,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 587244,
+    "distance_to_native": 5.043182198936354e-05
+  },
+  {
+    "product": 18923,
+    "owner": 316776,
+    "area": 0.3556589097220229,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 594070,
+    "distance_to_native": 5.624033535516774e-05
+  },
+  {
+    "product": 18925,
+    "owner": 316844,
+    "area": 0.4244108924695124,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 594076,
+    "distance_to_native": 4.2438303315463284e-05
+  },
+  {
+    "product": 18926,
+    "owner": 316860,
+    "area": 0.8619019134848904,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 594078,
+    "distance_to_native": 4.2438303315463284e-05
+  },
+  {
+    "product": 18928,
+    "owner": 316796,
+    "area": 0.4244108924695124,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 594128,
+    "distance_to_native": 3.5751220881810737e-05
+  },
+  {
+    "product": 18929,
+    "owner": 316824,
+    "area": 1.1131426583091995,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 594129,
+    "distance_to_native": 3.752491348348639e-05
+  },
+  {
+    "product": 18930,
+    "owner": 316835,
+    "area": 1.0682386339400303,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 594130,
+    "distance_to_native": 3.752491348348639e-05
+  },
+  {
+    "product": 18931,
+    "owner": 316853,
+    "area": 0.3556589097220229,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 594131,
+    "distance_to_native": 5.624033529610861e-05
+  },
+  {
+    "product": 18932,
+    "owner": 316857,
+    "area": 0.8619019134848904,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 594132,
+    "distance_to_native": 3.61856311826148e-05
+  },
+  {
+    "product": 19355,
+    "owner": 336061,
+    "area": 0.1369592091856899,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 626356,
+    "distance_to_native": 3.246771577196856e-05
+  },
+  {
+    "product": 19359,
+    "owner": 335890,
+    "area": 0.25870871483917907,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 626366,
+    "distance_to_native": 2.8982180879211228e-05
+  },
+  {
+    "product": 19360,
+    "owner": 336011,
+    "area": 0.8662998769591008,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 626368,
+    "distance_to_native": 2.8982180879211228e-05
+  },
+  {
+    "product": 19361,
+    "owner": 336060,
+    "area": 0.6384197357966854,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 626373,
+    "distance_to_native": 3.246771577196856e-05
+  },
+  {
+    "product": 19363,
+    "owner": 336100,
+    "area": 0.026790223797934564,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 626650,
+    "distance_to_native": 6.285671382278156e-05
+  },
+  {
+    "product": 19364,
+    "owner": 336163,
+    "area": 0.7886128764733951,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 626651,
+    "distance_to_native": 5.516495097014476e-05
+  },
+  {
+    "product": 19504,
+    "owner": 341942,
+    "area": 2.7281393321835763,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 636558,
+    "distance_to_native": 5.093414425956859e-05
+  },
+  {
+    "product": 19506,
+    "owner": 341858,
+    "area": 3.509592183314594,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 636686,
+    "distance_to_native": 5.093414425956859e-05
+  },
+  {
+    "product": 19528,
+    "owner": 345844,
+    "area": 0.7862065448844503,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 642354,
+    "distance_to_native": 0.00011907957320377704
+  },
+  {
+    "product": 19529,
+    "owner": 345846,
+    "area": 0.17478278202409733,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 642361,
+    "distance_to_native": 0.00011853027414343505
+  },
+  {
+    "product": 19532,
+    "owner": 347248,
+    "area": 0.2386611584219401,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 643679,
+    "distance_to_native": 8.56501077452748e-05
+  },
+  {
+    "product": 19533,
+    "owner": 347249,
+    "area": 0.7036775079707319,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 643680,
+    "distance_to_native": 0.00010714528294616998
+  },
+  {
+    "product": 19552,
+    "owner": 348765,
+    "area": 0.05772247469805601,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 645801,
+    "distance_to_native": 6.472993531383346e-05
+  },
+  {
+    "product": 19553,
+    "owner": 348778,
+    "area": 0.06443442885235948,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 645807,
+    "distance_to_native": 6.472993531383346e-05
+  },
+  {
+    "product": 19566,
+    "owner": 350121,
+    "area": 0.49394526525391996,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 647887,
+    "distance_to_native": 0.00010339580702356108
+  },
+  {
+    "product": 19567,
+    "owner": 350350,
+    "area": 0.28971772855289274,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 647892,
+    "distance_to_native": 0.00010339580702356108
+  },
+  {
+    "product": 19576,
+    "owner": 350780,
+    "area": 0.6543868224148688,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 648465,
+    "distance_to_native": 0.00011458935084572187
+  },
+  {
+    "product": 19577,
+    "owner": 350848,
+    "area": 0.12277460131867048,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 648466,
+    "distance_to_native": 0.00011735663296142261
+  },
+  {
+    "product": 19581,
+    "owner": 351100,
+    "area": 1.3235644421540316,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 648798,
+    "distance_to_native": 0.0001111247601771566
+  },
+  {
+    "product": 19582,
+    "owner": 351101,
+    "area": 0.08284665351674425,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 648799,
+    "distance_to_native": 0.0001111247601771566
+  },
+  {
+    "product": 19583,
+    "owner": 351104,
+    "area": 0.31096642944189967,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 648800,
+    "distance_to_native": 0.0001111247601771566
+  },
+  {
+    "product": 19584,
+    "owner": 351031,
+    "area": 0.1324557769379695,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 648803,
+    "distance_to_native": 0.00011735663296142261
+  },
+  {
+    "product": 19585,
+    "owner": 351068,
+    "area": 0.36213141994075176,
+    "nearest_welded_face": 27015,
+    "distance_to_welded": 0.46720566766078314,
+    "nearest_native_face": 648885,
+    "distance_to_native": 0.00011918594547741731
+  },
+  {
+    "product": 19586,
+    "owner": 351069,
+    "area": 0.650720118224484,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 648887,
+    "distance_to_native": 0.00010062457918116432
+  },
+  {
+    "product": 19624,
+    "owner": 354886,
+    "area": 1.0682386339400303,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 653069,
+    "distance_to_native": 4.2438303315463284e-05
+  },
+  {
+    "product": 19625,
+    "owner": 354894,
+    "area": 1.1131426583091995,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 653095,
+    "distance_to_native": 4.2438303315463284e-05
+  },
+  {
+    "product": 19650,
+    "owner": 360031,
+    "area": 0.9975708214411145,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 658766,
+    "distance_to_native": 5.058620604661545e-05
+  },
+  {
+    "product": 19652,
+    "owner": 360013,
+    "area": 0.40874101104472454,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 659006,
+    "distance_to_native": 5.058620604661545e-05
+  },
+  {
+    "product": 19653,
+    "owner": 360022,
+    "area": 0.05383021945543017,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 659007,
+    "distance_to_native": 5.058620604661545e-05
+  },
+  {
+    "product": 19678,
+    "owner": 366810,
+    "area": 1.0335331930803977,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 666920,
+    "distance_to_native": 3.9910556074525255e-05
+  },
+  {
+    "product": 19679,
+    "owner": 366843,
+    "area": 0.23932051674795532,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 666922,
+    "distance_to_native": 3.9910556074525255e-05
+  },
+  {
+    "product": 19680,
+    "owner": 368497,
+    "area": 0.7801275027113781,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 668169,
+    "distance_to_native": 2.4916615921085683e-05
+  },
+  {
+    "product": 19681,
+    "owner": 368324,
+    "area": 1.4648206616398438,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 668172,
+    "distance_to_native": 5.3540540684469574e-05
+  },
+  {
+    "product": 19763,
+    "owner": 373501,
+    "area": 0.47504067437584596,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 673115,
+    "distance_to_native": 5.6054601801631195e-05
+  },
+  {
+    "product": 19764,
+    "owner": 373692,
+    "area": 0.26604986894794025,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 673116,
+    "distance_to_native": 5.6054601801631195e-05
+  },
+  {
+    "product": 19832,
+    "owner": 378590,
+    "area": 0.13689950128066886,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 678357,
+    "distance_to_native": 2.1025187947998347e-05
+  },
+  {
+    "product": 19833,
+    "owner": 378591,
+    "area": 0.027925574513100942,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 678358,
+    "distance_to_native": 5.407509889444999e-05
+  },
+  {
+    "product": 19838,
+    "owner": 378589,
+    "area": 0.6971855407803884,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 678553,
+    "distance_to_native": 2.4986913837493776e-05
+  },
+  {
+    "product": 19842,
+    "owner": 378713,
+    "area": 0.6456652754724262,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 678646,
+    "distance_to_native": 5.245128071237182e-05
+  },
+  {
+    "product": 19843,
+    "owner": 378747,
+    "area": 0.04138504089509932,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 678647,
+    "distance_to_native": 5.245128071237182e-05
+  },
+  {
+    "product": 19850,
+    "owner": 378618,
+    "area": 0.4422618564424057,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 678792,
+    "distance_to_native": 3.3037694607707035e-05
+  },
+  {
+    "product": 19851,
+    "owner": 378753,
+    "area": 0.013198178064841798,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 678794,
+    "distance_to_native": 3.3037694607707035e-05
+  },
+  {
+    "product": 19852,
+    "owner": 378762,
+    "area": 0.27581237802756586,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 678795,
+    "distance_to_native": 3.3037694607707035e-05
+  },
+  {
+    "product": 19853,
+    "owner": 378718,
+    "area": 0.08464096199051559,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 678831,
+    "distance_to_native": 5.365863237710413e-05
+  },
+  {
+    "product": 19854,
+    "owner": 378790,
+    "area": 0.8057660121960709,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 678832,
+    "distance_to_native": 5.365863237710413e-05
+  },
+  {
+    "product": 19897,
+    "owner": 383361,
+    "area": 0.2700667008196403,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 682461,
+    "distance_to_native": 5.343983756199432e-05
+  },
+  {
+    "product": 19898,
+    "owner": 383385,
+    "area": 0.5567421410607319,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 682462,
+    "distance_to_native": 5.493755702777994e-05
+  },
+  {
+    "product": 19899,
+    "owner": 383369,
+    "area": 0.42375612039885674,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 682464,
+    "distance_to_native": 2.919841455287167e-05
+  },
+  {
+    "product": 19900,
+    "owner": 383373,
+    "area": 0.13300888969160052,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 682467,
+    "distance_to_native": 5.493755702777994e-05
+  },
+  {
+    "product": 19901,
+    "owner": 383254,
+    "area": 0.286628290930062,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 682538,
+    "distance_to_native": 4.1275460410908516e-05
+  },
+  {
+    "product": 19902,
+    "owner": 383365,
+    "area": 0.4113361824523778,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 682539,
+    "distance_to_native": 3.565537291147781e-05
+  },
+  {
+    "product": 19905,
+    "owner": 383353,
+    "area": 0.5567062372385007,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 682556,
+    "distance_to_native": 4.585195154608792e-05
+  },
+  {
+    "product": 19906,
+    "owner": 383351,
+    "area": 0.14538104200708213,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 682557,
+    "distance_to_native": 4.9564375118222856e-05
+  },
+  {
+    "product": 19909,
+    "owner": 384211,
+    "area": 0.1644097760796052,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 683353,
+    "distance_to_native": 8.052632270771567e-05
+  },
+  {
+    "product": 19911,
+    "owner": 384090,
+    "area": 0.022846705321685982,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 683488,
+    "distance_to_native": 8.052632270771567e-05
+  },
+  {
+    "product": 19912,
+    "owner": 384253,
+    "area": 0.6070347608464175,
+    "nearest_welded_face": 7427,
+    "distance_to_welded": 0.518021391046331,
+    "nearest_native_face": 683491,
+    "distance_to_native": 6.301871386669746e-05
+  },
+  {
+    "product": 19952,
+    "owner": 386527,
+    "area": 0.5931448642257182,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 686026,
+    "distance_to_native": 9.849183088426112e-05
+  },
+  {
+    "product": 19954,
+    "owner": 386526,
+    "area": 0.26844990753608805,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 686033,
+    "distance_to_native": 8.94658797835254e-05
+  },
+  {
+    "product": 19964,
+    "owner": 386650,
+    "area": 0.9807262754387022,
+    "nearest_welded_face": 29804,
+    "distance_to_welded": 2.022636588300529,
+    "nearest_native_face": 686323,
+    "distance_to_native": 4.4162194697401886e-05
+  },
+  {
+    "product": 19965,
+    "owner": 386848,
+    "area": 0.5082124609256466,
+    "nearest_welded_face": 7193,
+    "distance_to_welded": 0.6311009242818082,
+    "nearest_native_face": 686325,
+    "distance_to_native": 0.00011192962641336908
+  },
+  {
+    "product": 19981,
+    "owner": 387156,
+    "area": 0.12198633005970438,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 686744,
+    "distance_to_native": 0.00011293960629999241
+  },
+  {
+    "product": 19982,
+    "owner": 387239,
+    "area": 0.5238231873586419,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 686745,
+    "distance_to_native": 0.00012373668931108734
+  },
+  {
+    "product": 19984,
+    "owner": 387109,
+    "area": 0.05440613232748213,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 686819,
+    "distance_to_native": 0.00012373668931108734
+  },
+  {
+    "product": 19985,
+    "owner": 387095,
+    "area": 0.13800776486208666,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 686821,
+    "distance_to_native": 0.00010533640653853973
+  },
+  {
+    "product": 19988,
+    "owner": 387873,
+    "area": 1.9022928139426958,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 687330,
+    "distance_to_native": 0.0001241597747721516
+  },
+  {
+    "product": 19989,
+    "owner": 387872,
+    "area": 0.1481360749893857,
+    "nearest_welded_face": null,
+    "distance_to_welded": null,
+    "nearest_native_face": 687332,
+    "distance_to_native": 0.0001241597747721516
+  },
+  {
+    "product": 19997,
+    "owner": 388614,
+    "area": 0.4049572356079448,
+    "nearest_welded_face": 28238,
+    "distance_to_welded": 6.823937919616058e-05,
+    "nearest_native_face": 688066,
+    "distance_to_native": 4.541530143605257e-05
+  },
+  {
+    "product": 20005,
+    "owner": 388476,
+    "area": 0.012337801547538637,
+    "nearest_welded_face": 28060,
+    "distance_to_welded": 6.823937919616058e-05,
+    "nearest_native_face": 688275,
+    "distance_to_native": 0.00011696482366008642
+  }
+]

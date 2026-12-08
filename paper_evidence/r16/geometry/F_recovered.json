@@ -1,0 +1,16 @@
+[
+  {
+    "reference": 28060,
+    "owner": 388476,
+    "native": 688275,
+    "product": 20005,
+    "max_weld_shift": 4.239524105414438e-05
+  },
+  {
+    "reference": 28238,
+    "owner": 388614,
+    "native": 688066,
+    "product": 19997,
+    "max_weld_shift": 4.239524105414438e-05
+  }
+]

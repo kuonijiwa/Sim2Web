@@ -1,0 +1,87 @@
+{
+  "generator": {
+    "name": "sim2web",
+    "version": "0.2.2"
+  },
+  "source": {
+    "file": "exac_23.vtu",
+    "sha256": "12123fb04aeca69d047e97657b2c6b20d4b42cee2752ceaac3262b1840b99032",
+    "bytes": 107876873,
+    "points": 316929,
+    "cells": 613688
+  },
+  "layers": [
+    {
+      "id": "exterior",
+      "label": "Exterior surface",
+      "kind": "exterior",
+      "role": "primary",
+      "file": "model_cache/exac_23/exterior_surface.vtp",
+      "bytes": 3841426,
+      "sha256": "eed1a286a01843166d011caa21f1f9c251561e33ef0c0b22fee57ed59788fc73",
+      "points": 37898,
+      "cells": 38789,
+      "point_arrays": [
+        "Source_Point_ID",
+        "Stress_Max_Principal_DisplayOnly",
+        "Stress_Mid_Principal_DisplayOnly",
+        "Stress_Min_Principal_DisplayOnly",
+        "Stress_XX_DisplayOnly",
+        "Stress_YY_DisplayOnly",
+        "Stress_ZZ_DisplayOnly",
+        "TotalDisplacement",
+        "X_Disp",
+        "Y_Disp",
+        "Z_Disp"
+      ],
+      "cell_arrays": [
+        "Group Slot : Default",
+        "Group Slot : Default_ID",
+        "Source_Cell_ID",
+        "Stress_Max_Principal",
+        "Stress_Mid_Principal",
+        "Stress_Min_Principal",
+        "Stress_XX",
+        "Stress_YY",
+        "Stress_ZZ"
+      ]
+    },
+    {
+      "id": "excavation",
+      "label": "Excavation surface",
+      "kind": "excavation",
+      "role": "supplementary",
+      "file": "model_cache/exac_23/excavation_surface.vtp",
+      "bytes": 1168346,
+      "sha256": "df442600867e7590c3ac87f1ca25a02e14d5c83f403213e1560d9427fba8f0c5",
+      "points": 11036,
+      "cells": 11131,
+      "point_arrays": [
+        "Source_Point_ID",
+        "Stress_Max_Principal_DisplayOnly",
+        "Stress_Mid_Principal_DisplayOnly",
+        "Stress_Min_Principal_DisplayOnly",
+        "Stress_XX_DisplayOnly",
+        "Stress_YY_DisplayOnly",
+        "Stress_ZZ_DisplayOnly",
+        "TotalDisplacement",
+        "X_Disp",
+        "Y_Disp",
+        "Z_Disp"
+      ],
+      "cell_arrays": [
+        "Group Slot : Default",
+        "Group Slot : Default_ID",
+        "Source_Cell_ID",
+        "Stress_Max_Principal",
+        "Stress_Mid_Principal",
+        "Stress_Min_Principal",
+        "Stress_XX",
+        "Stress_YY",
+        "Stress_ZZ"
+      ]
+    }
+  ],
+  "sections": 154,
+  "bytes": 87879075
+}

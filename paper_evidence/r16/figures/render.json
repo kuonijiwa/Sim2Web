@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "G:\\成果\\papers\\02\\SimWebView\\paper_evidence\\r14\\figure_check\\render_case_c.py",
+    "C:\\swv_r4_20261121\\pv_baselines_corrected\\C\\surface.vtp",
+    "F:\\sim2web_r16_measurements\\C\\site\\model_cache\\slopemodel\\exterior_surface.vtp",
+    "F:\\sim2web_r16_measurements\\figures\\plots"
+  ],
+  "exit_code": 0,
+  "seconds": 6.197931200033054,
+  "start_utc": "2026-12-08T03:11:25.596987+00:00",
+  "cpu_percent_before": 10.1,
+  "available_bytes_before": 5708840960
+}

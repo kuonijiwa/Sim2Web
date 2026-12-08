@@ -1,0 +1,36 @@
+{
+  "published_only_vs_welded": {
+    "contact": {
+      "count": 10,
+      "area": 7.646783568985255,
+      "exposed": 1.2919036559997334e-11
+    },
+    "exposed": {
+      "count": 83,
+      "area": 103.88786243819841,
+      "exposed": 91.58743762288768
+    },
+    "degenerate": {
+      "count": 0,
+      "area": 0,
+      "exposed": 0
+    }
+  },
+  "removed_vs_full": {
+    "contact": {
+      "count": 0,
+      "area": 0,
+      "exposed": 0
+    },
+    "exposed": {
+      "count": 149,
+      "area": 701.4505612406213,
+      "exposed": 8.160425844130199
+    },
+    "degenerate": {
+      "count": 0,
+      "area": 0,
+      "exposed": 0
+    }
+  }
+}

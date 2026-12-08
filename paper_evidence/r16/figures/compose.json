@@ -1,0 +1,12 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "F:\\sim2web_r16\\paper_evidence\\web_slicing_figures_stages\\r11\\compose_figures.py",
+    "F:\\sim2web_r16_measurements\\figures"
+  ],
+  "exit_code": 0,
+  "seconds": 13.442706199828535,
+  "start_utc": "2026-12-08T03:11:34.252911+00:00",
+  "cpu_percent_before": 11.5,
+  "available_bytes_before": 5638791168
+}

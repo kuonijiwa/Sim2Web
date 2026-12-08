@@ -1,0 +1,46 @@
+{
+  "generator": {
+    "name": "sim2web",
+    "version": "0.2.2"
+  },
+  "source": {
+    "file": "slope_result_ts_1_t_1.000000.vtu",
+    "sha256": "be14eda4aedd992bd24b0ca453c05d8b01c898966d9ddf59b8e797d66d4925fa",
+    "bytes": 2737668,
+    "points": 17493,
+    "cells": 15360
+  },
+  "layers": [
+    {
+      "id": "exterior",
+      "label": "Exterior surface",
+      "kind": "exterior",
+      "role": "primary",
+      "file": "model_cache/gravity/exterior_surface.vtp",
+      "bytes": 338410,
+      "sha256": "a1b63975d55d10d0d28c0f6ac7c739ff84409d43b6c1ab86d5009ac7baaf6e83",
+      "points": 7922,
+      "cells": 7920,
+      "point_arrays": [
+        "Source_Point_ID",
+        "Stress_Max_Principal",
+        "Stress_Mid_Principal",
+        "Stress_Min_Principal",
+        "Stress_XX",
+        "Stress_YY",
+        "Stress_ZZ",
+        "TotalDisplacement",
+        "X_Disp",
+        "Y_Disp",
+        "Z_Disp"
+      ],
+      "cell_arrays": [
+        "MaterialIDs",
+        "MaterialIDs_ID",
+        "Source_Cell_ID"
+      ]
+    }
+  ],
+  "sections": 30,
+  "bytes": 2856530
+}

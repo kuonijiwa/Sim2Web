@@ -1,0 +1,22 @@
+{
+  "captures/case_C.png": {
+    "pixels": 7056000,
+    "delta_gt16": 83,
+    "fraction": 1.1763038548752834e-05
+  },
+  "captures/case_F.png": {
+    "pixels": 7056000,
+    "delta_gt16": 296,
+    "fraction": 4.195011337868481e-05
+  },
+  "plots/surface_b.png": {
+    "pixels": 4455000,
+    "delta_gt16": 67,
+    "fraction": 1.5039281705948373e-05
+  },
+  "plots/detail_b.png": {
+    "pixels": 4455000,
+    "delta_gt16": 0,
+    "fraction": 0.0
+  }
+}

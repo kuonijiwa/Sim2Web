@@ -1,0 +1,13 @@
+{
+  "command": [
+    "cmd.exe",
+    "/d",
+    "/c",
+    "npm run build"
+  ],
+  "exit_code": 0,
+  "seconds": 9.46154489996843,
+  "start_utc": "2026-12-08T02:07:38.437326+00:00",
+  "cpu_percent_before": 9.4,
+  "available_bytes_before": 5720563712
+}

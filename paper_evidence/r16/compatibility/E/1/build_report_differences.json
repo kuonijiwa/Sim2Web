@@ -1,0 +1,57 @@
+[
+  {
+    "key": "/config_sha256",
+    "old": "973c3ba93ac8e8b61b54c7a830c132f8e09bd4f5c8aa505517abea2981a0eaf9",
+    "new": "142e544d6df93f18659baf9f12496b5a270e079bf23827b3d8624325d1c5e44f"
+  },
+  {
+    "key": "/seconds_total",
+    "old": 2.3119874999392778,
+    "new": 2.413163600023836
+  },
+  {
+    "key": "/sim2web",
+    "old": "0.2.1",
+    "new": "0.2.2"
+  },
+  {
+    "key": "/stages/0/contact_coverage",
+    "old": null,
+    "new": "full"
+  },
+  {
+    "key": "/stages/0/seconds/classify",
+    "old": 2.1200161427259445e-05,
+    "new": 1.4899997040629387e-05
+  },
+  {
+    "key": "/stages/0/seconds/exterior",
+    "old": 0.018432199954986572,
+    "new": 0.019790600053966045
+  },
+  {
+    "key": "/stages/0/seconds/fields",
+    "old": 0.015163399977609515,
+    "new": 0.01534479996189475
+  },
+  {
+    "key": "/stages/0/seconds/partition",
+    "old": 0.03864279994741082,
+    "new": 0.03569609997794032
+  },
+  {
+    "key": "/stages/0/seconds/read",
+    "old": 0.034843500005081296,
+    "new": 0.07605649996548891
+  },
+  {
+    "key": "/stages/0/seconds/sections",
+    "old": 1.7540614001918584,
+    "new": 1.7886449000798166
+  },
+  {
+    "key": "/stages/0/seconds/write",
+    "old": 0.32154620019719005,
+    "new": 0.34785849996842444
+  }
+]
