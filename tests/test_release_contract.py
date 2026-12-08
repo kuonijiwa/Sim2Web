@@ -36,7 +36,8 @@ def test_single_cell_publication(dtype, tmp_path):
     cfg = config_from_dict(base_config("one.vtu", **{"fields.stress.order":"from_file",
                            "geometry.excavation.enabled":False, "sections.enabled":False}), tmp_path)
     logs = []
-    build(cfg, log=logs.append)
+    result = build(cfg, log=logs.append)
+    assert result.stages[0].report["contact_coverage"] == "full"
     assert any("indeterminate" in msg and "not enough" in msg for msg in logs)
     surface = pv.read(next(cfg.cache_dir.rglob("exterior_surface.vtp")))
     for attrs in [surface.GetPointData(), surface.GetCellData()]:
@@ -53,13 +54,14 @@ def test_single_cell_publication(dtype, tmp_path):
 
 
 @pytest.mark.parametrize("gap,expected", [(0., 10), (.125 / 2, 10), (.125, 12), (.25, 12)])
-def test_open_contact_threshold(gap, expected):
+@pytest.mark.parametrize("coverage", ["full", "sampled"])
+def test_open_contact_threshold(gap, expected, coverage):
     def cube(x):
         m = pv.ImageData(dimensions=(2,2,2), origin=(x,0,0)).cast_to_unstructured_grid()
         m.points = m.points.astype("float64")
         return m
     solid = pv.merge([cube(0), cube(1 + gap)], merge_points=False)
-    outer, _, _ = split_internal_faces(solid.extract_surface(), solid, gap_tolerance=.125)
+    outer, _, _ = split_internal_faces(solid.extract_surface(), solid, gap_tolerance=.125, coverage=coverage)
     assert outer.n_cells == expected
 
 
@@ -102,14 +104,15 @@ def test_coincident_same_side_is_not_an_internal_contact():
     assert n == 0 and outer.n_cells == 12
 
 
-def test_partial_contact_keeps_face_with_exposed_border():
+@pytest.mark.parametrize("coverage, expected_removed", [("full", 1), ("sampled", 2)])
+def test_partial_contact_with_exposed_border(coverage, expected_removed):
     large = pv.ImageData(dimensions=(2, 2, 2)).cast_to_unstructured_grid()
     neighbour = pv.ImageData(dimensions=(2, 2, 2), origin=(1, .01, .01),
                              spacing=(1, .98, .98)).cast_to_unstructured_grid()
     solid = pv.merge([large, neighbour], merge_points=False)
-    outer, _, removed = split_internal_faces(solid.extract_surface(), solid)
+    outer, _, removed = split_internal_faces(solid.extract_surface(), solid, coverage=coverage)
     # The small face is covered; the large one has a narrow exposed rim.
-    assert removed == 1 and outer.n_cells == 11
+    assert removed == expected_removed and outer.n_cells == 12 - expected_removed
 
 
 def test_thin_cell_cannot_fill_its_own_uncovered_rim():
@@ -119,3 +122,7 @@ def test_thin_cell_cannot_fill_its_own_uncovered_rim():
     solid = pv.merge([thin, adjacent], merge_points=False)
     outer, _, removed = split_internal_faces(solid.extract_surface(), solid, gap_tolerance=.001)
     assert removed == 1 and outer.n_cells == 11
+
+def test_invalid_contact_coverage(tmp_path):
+    with pytest.raises(ConfigError, match="geometry.contact_coverage"):
+        config_from_dict(base_config("input.vtu", **{"geometry.contact_coverage": "approx"}), tmp_path)

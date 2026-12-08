@@ -245,7 +245,17 @@ covered face with an exposed rim is retained. Area residuals below 1e-10 of
 the tested triangle area are treated as arithmetic roundoff.
 The upper distance limit is exclusive. The separate excavation
 `contact_tolerance` selects solid/void boundary vertices or bounding planes.
-The build report records the effective absolute contact gap.
+The build report records the absolute contact gap and the chosen coverage mode.
+With the geometric method, `geometry.contact_coverage: full` (default)
+performs both the sample test and the projected-area check described above.
+Use `geometry.contact_coverage: sampled` for faster processing of block or
+fractured-rock meshes when small exposed rims are unimportant. It tests the
+face centre and each centre-to-corner midpoint against another, oppositely
+oriented boundary within the same exclusive gap limit, then skips projected
+coverage. It can remove an entire partially exposed face if every sample
+is covered. The sampled test is shared by both modes, so sampled mode can
+only remove additional faces relative to full mode. Coverage does not affect
+vertex-matched contacts or an exterior configured to keep internal faces.
 
 The default relative error budget is `validation.relative_error_budget: 5.0e-5`.
 To preserve intricate interfaces, set `sections.preserve_discontinuities: true`.

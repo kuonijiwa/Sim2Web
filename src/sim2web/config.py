@@ -178,6 +178,7 @@ class GeometryConfig:
     #: Which product is the primary browser object: ``exterior`` or ``excavation``.
     primary: str = "exterior"
     contact_gap_tolerance: float | None = None
+    contact_coverage: str = "full"
     exterior: ExteriorConfig = field(default_factory=ExteriorConfig)
     excavation: ExcavationConfig = field(default_factory=ExcavationConfig)
     groups: GroupsConfig = field(default_factory=GroupsConfig)
@@ -393,6 +394,8 @@ def _coerce(tp, value, where):
 def _validate(cfg: CaseConfig) -> None:
     if cfg.sections.coordinate_precision not in ("float32", "float64"):
         raise ConfigError("sections.coordinate_precision must be float32 or float64")
+    if cfg.geometry.contact_coverage not in ("full", "sampled"):
+        raise ConfigError("geometry.contact_coverage must be full|sampled")
     gap = cfg.geometry.contact_gap_tolerance
     if gap is not None and (not math.isfinite(gap) or gap <= 0):
         raise ConfigError("geometry.contact_gap_tolerance must be finite and positive")

@@ -291,7 +291,7 @@ def _covered_samples(surface, shell, candidates, gap, surface_owners):
     return result
 
 
-def enclosed_faces(surface, solid, gap_tolerance=None, candidates=None):
+def enclosed_faces(surface, solid, gap_tolerance=None, candidates=None, *, coverage="full"):
     """Test for an opposing solid boundary within a short outward normal segment.
 
     The centroid and each centroid-to-corner midpoint must all meet an opposing
@@ -349,14 +349,18 @@ def enclosed_faces(surface, solid, gap_tolerance=None, candidates=None):
                 break
         else:
             mask[face] = True
-    return _covered_samples(surface, shell, mask, gap, surface_owners) if mask.any() else mask
+    if coverage == "full" and mask.any():
+        return _covered_samples(surface, shell, mask, gap, surface_owners)
+    return mask
 
 
-def split_internal_faces(surface, solid=None, method: str = "geometric", gap_tolerance=None):
+def split_internal_faces(surface, solid=None, method: str = "geometric", gap_tolerance=None, *, coverage="full"):
     """Split exact vertex matches and geometrically confirmed opposing contacts."""
+    if coverage not in ("full", "sampled"):
+        raise ValueError("coverage must be full or sampled")
     mask = coincident_faces(surface)
     if method == "geometric" and solid is not None:
-        mask |= enclosed_faces(surface, solid, gap_tolerance, candidates=~mask)
+        mask |= enclosed_faces(surface, solid, gap_tolerance, candidates=~mask, coverage=coverage)
     if not mask.any():  # nothing to remove: return the surface untouched
         return surface, None, 0
     outer = surface.extract_cells(np.flatnonzero(~mask)).extract_surface(pass_pointid=False, pass_cellid=False)

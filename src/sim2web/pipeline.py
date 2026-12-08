@@ -176,7 +176,7 @@ def build_stage(cfg: CaseConfig, spec, cache_dir: Path, quality: bool = True, lo
                 if boundary is not None and (regions or 1) > 1:
                     # mesh interfaces without shared gridpoints are boundaries of
                     # the topology but have rock on both sides: not excavation
-                    boundary, _, n_hidden = split_internal_faces(boundary, part.solid, "geometric", gap)
+                    boundary, _, n_hidden = split_internal_faces(boundary, part.solid, "geometric", gap, coverage=geo.contact_coverage)
                     boundary_info["internal_faces_removed"] = n_hidden
                     log(f"[{spec.name}] interface faces removed from the excavation surface: {n_hidden}")
                     if boundary.n_cells:
@@ -196,7 +196,8 @@ def build_stage(cfg: CaseConfig, spec, cache_dir: Path, quality: bool = True, lo
             internal = None
             if internal_mode != "keep":
                 exterior, internal, n_internal = split_internal_faces(exterior, part.solid,
-                                                                      geo.exterior.internal_faces_method, gap)
+                                                                      geo.exterior.internal_faces_method, gap,
+                                                                      coverage=geo.contact_coverage)
                 boundary_info["internal_contact_faces"] = n_internal
                 log(f"[{spec.name}] internal block-contact faces removed from the exterior: {n_internal}")
         with t("write"):
@@ -275,7 +276,7 @@ def build_stage(cfg: CaseConfig, spec, cache_dir: Path, quality: bool = True, lo
     total_bytes = sum(p.stat().st_size for p in stage_dir.rglob("*") if p.is_file())
     report = {"stage": spec.name, "seconds": t.times, "output_bytes": total_bytes,
               "primary_bytes": next((l["bytes"] for l in layers if l["role"] == "primary"), None),
-              "contact_gap_tolerance": gap, "section_count": n_sections, "void_diagnostics": void.diagnostics, "stress_unit_check": unit_check,
+              "contact_coverage": geo.contact_coverage, "contact_gap_tolerance": gap, "section_count": n_sections, "void_diagnostics": void.diagnostics, "stress_unit_check": unit_check,
               "excavation_boundary": boundary_info, "triangle_quality": publish.quality_reports}
     return StageResult(index=index, report={**report, "_meta": meta})
 

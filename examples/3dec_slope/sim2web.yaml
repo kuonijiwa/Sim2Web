@@ -22,6 +22,8 @@ fields:
     sign_convention: "3DEC convention: tension positive, compression negative"
 
 geometry:
+  # Use bounded contact samples for this fractured 3DEC block model.
+  contact_coverage: sampled
   primary: exterior
   exterior:
     enabled: true
