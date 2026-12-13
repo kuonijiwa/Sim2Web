@@ -1,0 +1,3 @@
+{"run":1,"status":"ok","firstMs":2477.5999999046326,"transfer":{"httpBytes":3334180,"incomingWsBytes":0,"outgoingWsBytes":0}}
+{"run":2,"status":"ok","firstMs":2227.5,"transfer":{"httpBytes":3334180,"incomingWsBytes":0,"outgoingWsBytes":0}}
+{"run":3,"status":"ok","firstMs":2302.4000000953674,"transfer":{"httpBytes":3334180,"incomingWsBytes":0,"outgoingWsBytes":0}}

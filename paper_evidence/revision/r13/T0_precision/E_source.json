@@ -1,0 +1,18 @@
+{
+  "source": "slope_result_ts_1_t_1.000000.vtu",
+  "sha256": "be14eda4aedd992bd24b0ca453c05d8b01c898966d9ddf59b8e797d66d4925fa",
+  "coordinates": "float64",
+  "displacement": "float64",
+  "stress": "float64",
+  "order": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "YZ",
+    "XZ"
+  ],
+  "names": null,
+  "method": "configuration (file names no components)",
+  "stress_association": "point"
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "validate",
+    "F:\\sim2web_r13_measurements\\scale\\smoke\\case.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\smoke\\site",
+    "--out",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\paper_evidence\\r14\\candidate\\smoke\\1\\validate"
+  ],
+  "exit_code": 0,
+  "seconds": 3.321676100138575,
+  "version": "0.2.1",
+  "start_utc": "2026-12-07T12:50:26.280932+00:00",
+  "cpu_busy_percent_before": 48.4,
+  "available_ram_bytes_before": 2517745664
+}

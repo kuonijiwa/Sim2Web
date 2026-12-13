@@ -1,0 +1,46 @@
+{
+  "k": "A",
+  "mode": "before",
+  "trial": "1",
+  "errors": [
+    "net::ERR_CONNECTION_RESET"
+  ],
+  "requests": [
+    [
+      "/index.html",
+      200
+    ],
+    [
+      "/assets/index-BRWC9aVK.css",
+      200
+    ],
+    [
+      "/assets/index-BkuvQ62y.js",
+      200
+    ],
+    [
+      "/model_cache/index.json",
+      200
+    ],
+    [
+      "/model_cache/IV-2/excavation_surface.vtp",
+      200
+    ],
+    [
+      "/model_cache/r6_camera_bounds.vtp",
+      200
+    ]
+  ],
+  "switches": [],
+  "retry": [
+    "Loading index…",
+    "Loading surfaces…",
+    "Failed to fetch"
+  ],
+  "browser": "161.0.8198.0",
+  "cdpPacketLossAccepted": true,
+  "abort": "http://127.0.0.1:54368/model_cache/IV-2/sections/slice_x_48.vtp",
+  "status": "Failed to fetch",
+  "failure": "Error: Failed to fetch",
+  "ok": false
+}

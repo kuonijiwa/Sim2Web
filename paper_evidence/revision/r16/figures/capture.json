@@ -1,0 +1,17 @@
+{
+  "command": [
+    "node",
+    "G:\\成果\\papers\\02\\SimWebView\\paper_evidence\\r14\\figure_check\\capture.mjs",
+    "F:\\sim2web_r16_measurements\\figures\\states.json",
+    "F:\\sim2web_r14_measurements\\stages\\site",
+    "F:\\sim2web_r14_measurements\\D\\site",
+    "unused",
+    "F:\\sim2web_r16_measurements\\figures\\captures",
+    "4"
+  ],
+  "exit_code": 0,
+  "seconds": 11.77223760006018,
+  "start_utc": "2026-12-08T03:11:12.821902+00:00",
+  "cpu_percent_before": 42.7,
+  "available_bytes_before": 5591461888
+}

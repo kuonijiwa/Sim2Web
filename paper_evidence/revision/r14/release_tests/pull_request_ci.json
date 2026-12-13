@@ -1,0 +1,86 @@
+{
+  "headRefOid": "de3c9f13c898ea93e57cbfbc68a226ed7ece3078",
+  "state": "OPEN",
+  "statusCheckRollup": [
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-07T13:28:32Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/kuonijiwa/Sim2Web/actions/runs/47830800862/job/146668842036",
+      "name": "Python 3.10 on ubuntu-latest",
+      "startedAt": "2026-12-07T13:27:45Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-07T13:28:21Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/kuonijiwa/Sim2Web/actions/runs/47830800862/job/146668842114",
+      "name": "Python 3.12 on ubuntu-latest",
+      "startedAt": "2026-12-07T13:27:44Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-07T13:30:31Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/kuonijiwa/Sim2Web/actions/runs/47830800862/job/146668841924",
+      "name": "Python 3.10 on windows-latest",
+      "startedAt": "2026-12-07T13:27:45Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-07T13:29:15Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/kuonijiwa/Sim2Web/actions/runs/47830800862/job/146668842271",
+      "name": "Python 3.12 on windows-latest",
+      "startedAt": "2026-12-07T13:27:45Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-07T13:29:20Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/kuonijiwa/Sim2Web/actions/runs/47830800862/job/146668841994",
+      "name": "Python 3.10 on macos-latest",
+      "startedAt": "2026-12-07T13:27:45Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-07T13:29:29Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/kuonijiwa/Sim2Web/actions/runs/47830800862/job/146668842002",
+      "name": "Python 3.12 on macos-latest",
+      "startedAt": "2026-12-07T13:27:45Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-07T13:28:09Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/kuonijiwa/Sim2Web/actions/runs/47830800862/job/146668841532",
+      "name": "Viewer and workbench build and unit tests",
+      "startedAt": "2026-12-07T13:27:44Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-07T13:28:40Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/kuonijiwa/Sim2Web/actions/runs/47830800862/job/146669111883",
+      "name": "Wheel with bundled viewer",
+      "startedAt": "2026-12-07T13:28:11Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    }
+  ]
+}

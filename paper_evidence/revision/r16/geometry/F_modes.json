@@ -1,0 +1,12 @@
+{
+  "full": 20233,
+  "sampled": 20084,
+  "full_area": 1021609.3761973324,
+  "sampled_area": 1020907.925990364,
+  "full_sha256": "0acc9c1e75721d21f20777e63310f78a030b006ff50716871ed19c3633e69421",
+  "sampled_sha256": "c049e3c0fe944cb83c2729ef15167317e8f3f7d57eea01c4c520f86bf196a599",
+  "missing": 149,
+  "extra": 0,
+  "missing_area": 701.4502069683407,
+  "extra_area": 0
+}

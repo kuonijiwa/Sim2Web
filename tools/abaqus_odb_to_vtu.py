@@ -4,13 +4,13 @@
 Run with the Python interpreter shipped with Abaqus (2.7 or 3.x):
 
     abaqus python abaqus_odb_to_vtu.py job.odb job.vtu [--step NAME] [--frame -1]
-                                       [--stress-position auto|centroid|nodal]
+                                       [--stress-position auto|centroid|nodal] [--quadratic subdivide|corner]
 
 What is written
 ---------------
 * nodes of all part instances (coordinates in the model's length unit);
 * 3D continuum elements (C3D4/6/8/10/15/20 and reduced/hybrid variants), quadratic
-  elements reduced to their corner nodes; other elements (beams, shells,
+  elements subdivided by default, or reduced to their corners on request; other elements (beams, shells,
   connectors) are skipped and counted;
 * PointData ``U`` (nodal displacement) with ComponentNames X, Y, Z;
 * stress ``S`` with ComponentNames taken from Abaqus' component labels (S11,
@@ -106,11 +106,47 @@ def _nodal_stress(s_field, inst, node_index, base, n_nodes):
     return None, None
 
 
+# Local node numbers follow the Abaqus connectivity tables (zero based).
+TETS = ((0,4,6,7), (4,1,5,8), (6,5,2,9), (7,8,9,3),
+        (4,5,6,9), (4,6,7,9), (4,7,8,9), (4,8,5,9))
+QUAD_FACES = {
+    15: ((0,1,4,3,6,13,9,12), (1,2,5,4,7,14,10,13), (2,0,3,5,8,12,11,14)),
+    20: ((0,1,2,3,8,9,10,11), (4,5,6,7,12,13,14,15),
+         (0,1,5,4,8,17,12,16), (1,2,6,5,9,18,13,17),
+         (2,3,7,6,10,19,14,18), (3,0,4,7,11,16,15,19))
+}
+HEX_LEVELS = ((0,1,2,3,8,9,10,11,20), (16,17,18,19,22,23,24,25,26),
+              (4,5,6,7,12,13,14,15,21))
+WEDGE_LEVELS = ((0,1,2,6,7,8), (12,13,14,15,16,17), (3,4,5,9,10,11))
+TRIANGLES = ((0,3,5), (3,1,4), (5,4,2), (3,4,5))
+QUADS = ((0,4,8,7), (4,1,5,8), (8,5,2,6), (7,8,6,3))
+
+
+def children(ids, centre):
+    n = len(ids)
+    if n == 10:
+        return [[ids[j] for j in row] for row in TETS]
+    local = list(ids)
+    for face in QUAD_FACES[n]:
+        local.append(centre([ids[i] for i in face], False))
+    if n == 20:
+        local.append(centre(ids, True))
+        levels, patches = HEX_LEVELS, QUADS
+    else:
+        levels, patches = WEDGE_LEVELS, TRIANGLES
+    return [[local[level[j]] for level in pair for j in patch]
+            for pair in zip(levels, levels[1:]) for patch in patches]
+
+
 def main(argv):
     if len(argv) < 3:
         print(__doc__)
         return 1
     odb_path, out_path = argv[1], argv[2]
+    mode = _arg(argv, "--quadratic", "subdivide")
+    if mode not in ("corner", "subdivide"):
+        print("--quadratic must be subdivide or corner")
+        return 2
     frame_index = int(_arg(argv, "--frame", -1))
     position = _arg(argv, "--stress-position", "auto")
     if position not in ("auto", "centroid", "nodal"):
@@ -144,6 +180,29 @@ def main(argv):
     disp, stress, point_stress = [], [], []
     stress_source = None
     skipped = {}
+    parents = []
+    generated = []
+    face_nodes = {}
+    original_count = sum(len(inst.nodes) for inst in instances)
+
+    def centre(ids, body):
+        # Serendipity shape functions at a quad face centre or hex centre.
+        key = tuple(sorted(ids))
+        if not body and key in face_nodes:
+            return face_nodes[key]
+        index = original_count + len(generated)
+        weights = ([-.25] * 8 + [.25] * 12 if body else [-.25] * 4 + [.5] * 4)
+        generated.append((ids, weights))
+        if not body:
+            face_nodes[key] = index
+        return index
+
+    def extend(values):
+        if not generated:
+            return values
+        extra = [np.dot(weights, values[ids]) for ids, weights in generated]
+        return np.vstack((values, extra))
+
     base = 0
     for inst in instances:
         node_index = {}
@@ -162,33 +221,51 @@ def main(argv):
         s_by_label = centroid.get(inst.name, {})
         for e in inst.elements:
             vt = vtk_type(e.type)
+            if vt is None and e.type.startswith("C3D"):
+                print("Unsupported continuum type: %s" % e.type)
+                odb.close()
+                return 2
             if vt is None or (use_cells and e.label not in s_by_label):
                 skipped[e.type] = skipped.get(e.type, 0) + 1
                 continue
             code, ncorner = vt
-            ids = [node_index[n] for n in e.connectivity[:ncorner]]
-            conn.extend(ids)
-            offsets.append(len(conn))
-            types.append(code)
-            inst_of_cell.append(inst.name)
-            if use_cells:
-                stress.append(list(s_by_label[e.label])[:6])
+            ids = [node_index[n] for n in e.connectivity]
+            if len(ids) not in (ncorner, {4:10, 6:15, 8:20}[ncorner]):
+                print("Unsupported connectivity for %s" % e.type)
+                odb.close()
+                return 2
+            parts = [ids[:ncorner]]
+            if mode == "subdivide" and len(ids) > ncorner:
+                parts = children(ids, centre)
+            for part in parts:
+                conn.extend(part)
+                offsets.append(len(conn))
+                types.append(code)
+                parents.append(e.label)
+                inst_of_cell.append(inst.name)
+                if use_cells:
+                    stress.append(list(s_by_label[e.label])[:6])
         base += len(inst.nodes)
 
     if not types:
         print("No 3D continuum element was written (skipped: %s); nothing to export" % (skipped or "none"))
         odb.close()
         return 2
-    points = np.asarray(points, dtype=np.float64)
-    disp = np.vstack(disp)
+    points = extend(np.asarray(points, dtype=np.float64))
+    disp = extend(np.vstack(disp))
     inst_codes, inst_labels, _ = string_array("Instance", inst_of_cell)
     point_arrays = data_array("U", disp, "Float64", ["X", "Y", "Z"])
     cell_arrays = inst_codes
+    parent_ids = np.asarray(parents, dtype=np.int64)
+    cell_arrays += data_array("Source_Cell_ID", parent_ids, "Int64")
+    cell_arrays += data_array("Abaqus_Element_Label", parent_ids, "Int64")
+    interpolated = (np.arange(len(points)) >= original_count).astype(np.uint8)
+    point_arrays += data_array("Interpolated_Node", interpolated, "UInt8")
     if use_cells:
         cell_arrays = data_array("S", np.asarray(stress, dtype=np.float64), "Float64", stress_names) + cell_arrays
         stress_source = "element centroid"
     elif point_stress:
-        nodal = np.vstack(point_stress)
+        nodal = extend(np.vstack(point_stress))
         used = np.unique(np.asarray(conn))
         if np.isnan(nodal[used]).any():
             print("Warning: %d element nodes have no stress value" % int(np.isnan(nodal[used]).any(axis=1).sum()))
@@ -214,7 +291,7 @@ def main(argv):
                                                               stress_source))
     print("Instance codes: %s" % ", ".join("%d=%s" % (i, n) for i, n in enumerate(inst_labels)))
     if skipped:
-        print("Skipped elements (not 3D continuum or no centroid stress): %s" % skipped)
+        print("Warning: skipped elements (not 3D continuum or no centroid stress): %s" % skipped)
     odb.close()
     return 0
 

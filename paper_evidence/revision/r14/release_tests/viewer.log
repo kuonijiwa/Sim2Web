@@ -1,0 +1,16 @@
+✔ banded nodes cover the range with equal bands (2.9745ms)
+✔ degenerate range does not throw (0.2292ms)
+✔ categories get distinct colours centred on integer codes (0.2703ms)
+✔ colormap endpoints (0.1585ms)
+✔ display ranges: full, percentile, all stages and custom (0.3608ms)
+✔ schema check and section helpers (0.6117ms)
+✔ URL state round trip (1.5852ms)
+✔ value formatting (0.4777ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 146.2702

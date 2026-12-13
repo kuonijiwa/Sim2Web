@@ -1,0 +1,23 @@
+
+> sim2web-viewer@0.2.2 test:viewer
+> node --test viewer/tests/lib.test.js
+
+✔ banded nodes cover the range with equal bands (2.7187ms)
+✔ degenerate range does not throw (0.1389ms)
+✔ categories get distinct colours centred on integer codes (0.2435ms)
+✔ colormap endpoints (0.1429ms)
+✔ display ranges: full, percentile, all stages and custom (0.2892ms)
+✔ schema check and section helpers (0.5316ms)
+✔ URL state round trip (1.0184ms)
+✔ value formatting (0.3116ms)
+✔ locate finite point extrema across visible objects or a single selected object (0.6014ms)
+✔ cell extremum uses the source polygon and centroid (0.4079ms)
+✔ transient transport recovery is bounded and permanent failures stop immediately (1.2973ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 133.6983

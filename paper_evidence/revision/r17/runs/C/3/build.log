@@ -1,0 +1,10 @@
+[slopemodel] 599508 points, 495965 cells
+[slopemodel] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[slopemodel] stress unit MPa: consistent, equivalent unit weight 9.8739 kN/m3
+[slopemodel] void cells: 0 (stress (no label matched))
+[slopemodel] connected mesh regions (blocks): 70021
+[slopemodel] internal block-contact faces removed from the exterior: 894843
+[slopemodel] layers: ['exterior'], sections: 151
+Index written to F:\sim2web_r17_measurements\C\site\model_cache\index.json
+Package: F:\sim2web_r17_measurements\C\site
+R17_TIMINGS {"read": 1.2069765999999618, "surface": 0.7831338000000869, "contacts": 66.14456850000033, "vtp": 38.09706689999848, "cut": 10.29503200000363, "index": 0.0017256000000998029, "other": 8.778827599997385}

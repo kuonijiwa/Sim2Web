@@ -1,0 +1,168 @@
+{
+  "k": "A",
+  "mode": "r16LAN",
+  "trial": "1",
+  "errors": [],
+  "requests": [
+    [
+      "/index.html",
+      200
+    ],
+    [
+      "/assets/index-BRWC9aVK.css",
+      200
+    ],
+    [
+      "/assets/index-BkuvQ62y.js",
+      200
+    ],
+    [
+      "/model_cache/index.json",
+      200
+    ],
+    [
+      "/model_cache/IV-2/excavation_surface.vtp",
+      200
+    ],
+    [
+      "/model_cache/r6_camera_bounds.vtp",
+      200
+    ],
+    [
+      "/model_cache/IV-2/sections/slice_x_48.vtp",
+      200
+    ],
+    [
+      "/model_cache/IV-2/sections/slice_x_-112.vtp",
+      200
+    ],
+    [
+      "/model_cache/IV-2/sections/slice_x_-72.vtp",
+      200
+    ],
+    [
+      "/model_cache/IV-2/sections/slice_x_-27.vtp",
+      200
+    ],
+    [
+      "/model_cache/IV-2/sections/slice_x_8.vtp",
+      200
+    ],
+    [
+      "/model_cache/IV-2/sections/slice_x_88.vtp",
+      200
+    ],
+    [
+      "/model_cache/IV-2/sections/slice_x_128.vtp",
+      200
+    ],
+    [
+      "/model_cache/IV-2/sections/slice_x_163.vtp",
+      200
+    ],
+    [
+      "/model_cache/IV-2/sections/slice_x_203.vtp",
+      200
+    ],
+    [
+      "/model_cache/IV-2/sections/slice_x_238.vtp",
+      200
+    ],
+    [
+      "/model_cache/IV-2/sections/slice_x_-107.vtp",
+      200
+    ]
+  ],
+  "switches": [
+    {
+      "axis": "x",
+      "value": -112,
+      "ms": 39.59999999962747,
+      "cached": false,
+      "bytes": 25321
+    },
+    {
+      "axis": "x",
+      "value": -72,
+      "ms": 43.700000000186265,
+      "cached": false,
+      "bytes": 134973
+    },
+    {
+      "axis": "x",
+      "value": -27,
+      "ms": 53.59999999962747,
+      "cached": false,
+      "bytes": 221261
+    },
+    {
+      "axis": "x",
+      "value": 8,
+      "ms": 84.40000000037253,
+      "cached": false,
+      "bytes": 535333
+    },
+    {
+      "axis": "x",
+      "value": 88,
+      "ms": 95.20000000018626,
+      "cached": false,
+      "bytes": 678209
+    },
+    {
+      "axis": "x",
+      "value": 128,
+      "ms": 64.29999999981374,
+      "cached": false,
+      "bytes": 376821
+    },
+    {
+      "axis": "x",
+      "value": 163,
+      "ms": 47.5,
+      "cached": false,
+      "bytes": 214785
+    },
+    {
+      "axis": "x",
+      "value": 203,
+      "ms": 38.299999999813735,
+      "cached": false,
+      "bytes": 137761
+    },
+    {
+      "axis": "x",
+      "value": 238,
+      "ms": 28.700000000186265,
+      "cached": false,
+      "bytes": 23325
+    },
+    {
+      "axis": "x",
+      "value": -107,
+      "ms": 34.700000000186265,
+      "cached": false,
+      "bytes": 25349
+    }
+  ],
+  "retry": [],
+  "browser": "161.0.8198.0",
+  "path": "/index.html?prefetch=0#field=TotalDisplacement&axis=x&pos=48&section=1&parallel=1&range=full&layers=excavation%3A0%3A1%2Cr6_camera_bounds%3A1%3A0&cam=1484.4499778747545%2C21.699996948242102%2C10.912275314331051%2C65.2499961853025%2C21.699996948242102%2C10.912275314331051%2C0%2C0%2C1%2C65.44719999999992",
+  "status": "Ready",
+  "first": 1590.5,
+  "firstFiles": [
+    "/index.html",
+    "/assets/index-BRWC9aVK.css",
+    "/assets/index-BkuvQ62y.js",
+    "/model_cache/index.json",
+    "/model_cache/IV-2/excavation_surface.vtp",
+    "/model_cache/r6_camera_bounds.vtp",
+    "/model_cache/IV-2/sections/slice_x_48.vtp"
+  ],
+  "bytes": {
+    "httpBytes": 4806131,
+    "incomingWsBytes": 0,
+    "outgoingWsBytes": 0
+  },
+  "ok": true
+}

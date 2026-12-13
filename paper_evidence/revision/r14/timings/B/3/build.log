@@ -1,0 +1,9 @@
+[exac_23] 316929 points, 613688 cells
+[exac_23] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[exac_23] stress unit Pa: consistent, equivalent unit weight 11.577 kN/m3
+[exac_23] void cells: 147468 (stress)
+[exac_23] connected mesh regions (blocks): 1
+[exac_23] internal faces: auto -> keep
+[exac_23] layers: ['exterior', 'excavation'], sections: 154
+Index written to F:\sim2web_r14_measurements\B\site\model_cache\index.json
+Package: F:\sim2web_r14_measurements\B\site

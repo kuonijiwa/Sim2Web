@@ -1,0 +1,458 @@
+{
+  "actions": {
+    "A": {
+      "faces": 51973,
+      "default": {
+        "basic": 16,
+        "sections": 320,
+        "export": 2,
+        "order": 0,
+        "total": 338,
+        "seconds": [
+          66.31882459996268,
+          50.266803700011224,
+          50.58731510001235
+        ]
+      },
+      "corrected": {
+        "basic": 16,
+        "sections": 320,
+        "export": 2,
+        "order": 2,
+        "total": 340,
+        "seconds": [
+          52.47853119997308,
+          50.88901249994524,
+          52.01038459991105
+        ]
+      }
+    },
+    "B": {
+      "faces": 38789,
+      "default": {
+        "basic": 16,
+        "sections": 408,
+        "export": 2,
+        "order": 0,
+        "total": 426,
+        "seconds": [
+          55.905262500047684,
+          54.94050220004283,
+          55.70043700002134
+        ]
+      },
+      "corrected": {
+        "basic": 16,
+        "sections": 408,
+        "export": 2,
+        "order": 2,
+        "total": 428,
+        "seconds": [
+          54.804717999882996,
+          55.2613183001522,
+          54.76378890010528
+        ]
+      }
+    },
+    "C": {
+      "faces": 917062,
+      "default": {
+        "basic": 7,
+        "sections": 398,
+        "export": 2,
+        "order": 0,
+        "total": 407,
+        "seconds": [
+          60.420210199896246,
+          75.12611029995605,
+          75.55768059985712
+        ]
+      },
+      "corrected": {
+        "basic": 7,
+        "sections": 398,
+        "export": 2,
+        "order": 2,
+        "total": 409,
+        "seconds": [
+          58.5611739999149,
+          61.0183939000126,
+          68.71389050013386
+        ]
+      }
+    },
+    "D": {
+      "faces": 105508,
+      "default": {
+        "basic": 7,
+        "sections": 294,
+        "export": 2,
+        "order": 0,
+        "total": 303,
+        "seconds": [
+          42.466384100029245,
+          37.10884099989198,
+          37.27733900002204
+        ]
+      },
+      "corrected": {
+        "basic": 7,
+        "sections": 294,
+        "export": 2,
+        "order": 2,
+        "total": 305,
+        "seconds": [
+          39.24434559978545,
+          39.4589270001743,
+          39.14398459997028
+        ]
+      }
+    },
+    "F": {
+      "faces": 693022,
+      "default": {
+        "basic": 7,
+        "sections": 395,
+        "export": 2,
+        "order": 0,
+        "total": 404,
+        "seconds": [
+          62.95920299994759,
+          55.79807720007375,
+          57.574367499910295
+        ]
+      },
+      "corrected": {
+        "basic": 7,
+        "sections": 395,
+        "export": 2,
+        "order": 2,
+        "total": 406,
+        "seconds": [
+          55.68549079983495,
+          56.430483900010586,
+          55.86696449993178
+        ]
+      }
+    }
+  },
+  "loop_lines": 35,
+  "old_web": {
+    "ALAN": {
+      "counts": [
+        3,
+        3,
+        3
+      ],
+      "first": [
+        1745.0999999046326,
+        1425.0999999046326,
+        1238.2999999523163,
+        1923.4000000953674,
+        1167.5999999046326,
+        1365.2999999523163,
+        1805.7999999523163,
+        1121.2999999523163,
+        1161.7000000476837
+      ],
+      "bytes": [
+        4806133,
+        4806133,
+        4806133,
+        4806133,
+        4806133,
+        4806133,
+        4806133,
+        4806133,
+        4806133
+      ]
+    },
+    "A4G": {
+      "counts": [
+        3,
+        3,
+        3
+      ],
+      "first": [
+        3286.399999856949,
+        2987,
+        2949.2999999523163,
+        3303.600000143051,
+        3069.199999809265,
+        3000.5,
+        3174.2999999523163,
+        3154.5,
+        2991.0999999046326
+      ],
+      "bytes": [
+        4806133,
+        4806133,
+        4806133,
+        4806133,
+        4806133,
+        4806133,
+        4806133,
+        4806133,
+        4806133
+      ]
+    },
+    "CLAN": {
+      "counts": [
+        3,
+        3,
+        3
+      ],
+      "first": [
+        1408.7999999523163,
+        992.5,
+        1011.1000001430511,
+        1469.2999999523163,
+        988.8999998569489,
+        1084.0999999046326,
+        1430.7999999523163,
+        1201.1000001430511,
+        1027.7000000476837
+      ],
+      "bytes": [
+        3334180,
+        3334180,
+        3334180,
+        3334180,
+        3334180,
+        3334180,
+        3334180,
+        3334180,
+        3334180
+      ]
+    },
+    "C4G": {
+      "counts": [
+        3,
+        3,
+        3
+      ],
+      "first": [
+        2477.5999999046326,
+        2227.5,
+        2302.4000000953674,
+        2458.7000000476837,
+        2329.2999999523163,
+        2238.4000000953674,
+        2489.300000190735,
+        2320.5,
+        2341.5
+      ],
+      "bytes": [
+        3334180,
+        3334180,
+        3334180,
+        3334180,
+        3334180,
+        3334180,
+        3334180,
+        3334180,
+        3334180
+      ]
+    }
+  },
+  "scale": {
+    "seconds": [
+      53.26715570013039,
+      50.42636359995231,
+      49.49475589999929
+    ],
+    "peak": [
+      3930882048,
+      3930574848,
+      3931717632
+    ],
+    "first": [
+      2246.0999999046326,
+      2110.5999999046326,
+      1965.6000001430511
+    ]
+  },
+  "counts": {
+    "src/sim2web": {
+      "files": {
+        "src/sim2web/__init__.py": [
+          30,
+          21
+        ],
+        "src/sim2web/__main__.py": [
+          5,
+          3
+        ],
+        "src/sim2web/_version.py": [
+          1,
+          1
+        ],
+        "src/sim2web/checks.py": [
+          74,
+          68
+        ],
+        "src/sim2web/cli.py": [
+          202,
+          157
+        ],
+        "src/sim2web/config.py": [
+          532,
+          461
+        ],
+        "src/sim2web/convert.py": [
+          293,
+          264
+        ],
+        "src/sim2web/diagnostics.py": [
+          156,
+          138
+        ],
+        "src/sim2web/fields.py": [
+          280,
+          239
+        ],
+        "src/sim2web/geometry.py": [
+          541,
+          474
+        ],
+        "src/sim2web/inspect.py": [
+          107,
+          98
+        ],
+        "src/sim2web/pipeline.py": [
+          339,
+          303
+        ],
+        "src/sim2web/regions.py": [
+          137,
+          118
+        ],
+        "src/sim2web/site.py": [
+          63,
+          48
+        ],
+        "src/sim2web/validate.py": [
+          523,
+          483
+        ],
+        "src/sim2web/vtkxml.py": [
+          48,
+          38
+        ],
+        "src/sim2web/workbench.py": [
+          474,
+          423
+        ],
+        "src/sim2web/writer.py": [
+          30,
+          23
+        ]
+      },
+      "total": 18,
+      "physical": 3835,
+      "nonblank": 3360
+    },
+    "viewer/src": {
+      "files": {
+        "viewer/src/App.vue": [
+          678,
+          634
+        ],
+        "viewer/src/components/LegendCard.vue": [
+          45,
+          42
+        ],
+        "viewer/src/lib/colormaps.js": [
+          80,
+          73
+        ],
+        "viewer/src/lib/extremum.js": [
+          34,
+          34
+        ],
+        "viewer/src/lib/indexModel.js": [
+          72,
+          63
+        ],
+        "viewer/src/lib/loader.js": [
+          51,
+          46
+        ],
+        "viewer/src/lib/metrics.js": [
+          46,
+          40
+        ],
+        "viewer/src/lib/request.js": [
+          18,
+          18
+        ],
+        "viewer/src/lib/scene.js": [
+          251,
+          226
+        ],
+        "viewer/src/lib/urlState.js": [
+          54,
+          50
+        ],
+        "viewer/src/main.js": [
+          4,
+          3
+        ]
+      },
+      "total": 11,
+      "physical": 1333,
+      "nonblank": 1229
+    },
+    "workbench/src": {
+      "files": {
+        "workbench/src/App.vue": [
+          242,
+          223
+        ],
+        "workbench/src/components/FileDialog.vue": [
+          78,
+          74
+        ],
+        "workbench/src/components/StepBuild.vue": [
+          70,
+          65
+        ],
+        "workbench/src/components/StepFields.vue": [
+          96,
+          90
+        ],
+        "workbench/src/components/StepGeometry.vue": [
+          91,
+          84
+        ],
+        "workbench/src/components/StepModel.vue": [
+          115,
+          106
+        ],
+        "workbench/src/components/StepPublish.vue": [
+          53,
+          47
+        ],
+        "workbench/src/components/StepSections.vue": [
+          65,
+          62
+        ],
+        "workbench/src/lib/api.js": [
+          36,
+          33
+        ],
+        "workbench/src/lib/model.js": [
+          177,
+          164
+        ],
+        "workbench/src/main.js": [
+          4,
+          3
+        ]
+      },
+      "total": 11,
+      "physical": 1027,
+      "nonblank": 951
+    }
+  }
+}

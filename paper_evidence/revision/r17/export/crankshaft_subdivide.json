@@ -1,0 +1,17 @@
+{
+  "command": [
+    "F:\\SIMULIA\\EstProducts\\2020\\win_b64\\code\\bin\\ABQLauncher.exe",
+    "python",
+    "F:\\sim2web_r16\\tools\\abaqus_odb_to_vtu.py",
+    "F:\\SIMULIA\\EstProducts\\2020\\win_b64\\Durability_resources\\data\\Abaqus\\crankshaft_TCD_nodal_averaged_R2020.odb",
+    "F:\\sim2web_r17_measurements\\crankshaft_subdivide\\crankshaft.vtu",
+    "--quadratic",
+    "subdivide"
+  ],
+  "cpu": 13.6,
+  "free": 7382634496,
+  "start": "2026-12-13T13:39:56.584013+00:00",
+  "seconds": 11.976281799999924,
+  "exit_code": 0,
+  "peak_wset": 5910528
+}

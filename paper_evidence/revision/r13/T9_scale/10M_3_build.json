@@ -1,0 +1,20 @@
+{
+  "action": "build",
+  "case": "10M",
+  "trial": 3,
+  "host_cpu_busy_percent_before": 18.037135278514594,
+  "host_free_memory_bytes_before": 7448190976,
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "F:\\sim2web_r13_measurements\\scale\\10M\\case.yaml"
+  ],
+  "exit_code": 1,
+  "seconds": 39.162471800111234,
+  "peak_child_working_set": 7318978560,
+  "peak_child_commit": 9423323136,
+  "minimum_available_commit": 738967552,
+  "stop_reason": "Host commit headroom below 768 MiB; stopped trial to preserve workstation"
+}

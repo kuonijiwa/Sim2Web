@@ -1,0 +1,20 @@
+{
+  "action": "validate",
+  "case": "5M",
+  "trial": 3,
+  "host_cpu_busy_percent_before": 38.6058981233244,
+  "host_free_memory_bytes_before": 5841125376,
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "validate",
+    "F:\\sim2web_r13_measurements\\scale\\5M\\case.yaml"
+  ],
+  "exit_code": 1,
+  "seconds": 10.839264800073579,
+  "peak_child_working_set": 2527952896,
+  "peak_child_commit": 3120332800,
+  "minimum_available_commit": 6819446784,
+  "stop_reason": null
+}

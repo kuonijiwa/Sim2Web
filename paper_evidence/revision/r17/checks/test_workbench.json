@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\npm.cmd",
+    "run",
+    "test:workbench"
+  ],
+  "cpu": 22.8,
+  "free": 7256940544,
+  "start": "2026-12-13T13:40:16.608614+00:00",
+  "seconds": 0.8206331999999747,
+  "exit_code": 0,
+  "peak_wset": 10207232
+}

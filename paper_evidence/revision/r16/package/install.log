@@ -1,0 +1,6 @@
+Processing f:\sim2web_r16_measurements\release\sim2web-0.2.2-py3-none-any.whl
+Installing collected packages: sim2web
+Successfully installed sim2web-0.2.2
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\Users\yjche\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe -m pip install --upgrade pip

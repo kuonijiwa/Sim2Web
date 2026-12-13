@@ -1,0 +1,55 @@
+{
+  "case": "D",
+  "fields": [
+    "Group Slot : Default"
+  ],
+  "tokens": [
+    "null",
+    "excavated"
+  ],
+  "matched": [],
+  "cells": 548417,
+  "label_count": 0,
+  "group_values": {
+    "Group Slot : Default": [
+      "Boundary1",
+      "None"
+    ]
+  },
+  "stress_count": 0,
+  "retained_basis": "removed_zones (no void cells in the export)",
+  "thresholds_MPa": [
+    1e-06,
+    0.0001,
+    0.01,
+    1
+  ],
+  "max_abs": {
+    "retained": [
+      0,
+      0,
+      3598,
+      355128
+    ],
+    "all_exported": [
+      0,
+      0,
+      3598,
+      355128
+    ]
+  },
+  "tensor_frobenius": {
+    "retained": [
+      0,
+      0,
+      1741,
+      198080
+    ],
+    "all_exported": [
+      0,
+      0,
+      1741,
+      198080
+    ]
+  }
+}

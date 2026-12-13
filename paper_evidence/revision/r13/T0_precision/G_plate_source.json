@@ -1,0 +1,25 @@
+{
+  "source": "plate.vtu",
+  "sha256": "7d7a72798017dd002fe8572e530f402b83ef00499d706393a776a021bcba6102",
+  "coordinates": "float64",
+  "displacement": "float64",
+  "stress": "float64",
+  "order": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "names": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "method": "file ComponentName attributes",
+  "stress_association": "point"
+}

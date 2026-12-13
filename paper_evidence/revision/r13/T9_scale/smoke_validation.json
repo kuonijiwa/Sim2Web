@@ -1,0 +1,10 @@
+{
+  "points": 729,
+  "cells": 512,
+  "void_cells": 12,
+  "section_count": 9,
+  "failures": [
+    "final: model_cache/final/exterior_surface.vtp: PointData TotalDisplacement differs from source",
+    "final: model_cache/final/excavation_surface.vtp: PointData TotalDisplacement differs from source"
+  ]
+}

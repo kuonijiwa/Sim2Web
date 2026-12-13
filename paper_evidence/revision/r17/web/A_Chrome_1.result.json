@@ -1,0 +1,53 @@
+{
+  "k": "A",
+  "mode": "Chrome",
+  "trial": "1",
+  "errors": [],
+  "requests": [
+    [
+      "/index.html",
+      200
+    ],
+    [
+      "/assets/index-D4fCgDM4.css",
+      200
+    ],
+    [
+      "/assets/index-EbDDj-50.js",
+      200
+    ],
+    [
+      "/model_cache/index.json",
+      200
+    ],
+    [
+      "/model_cache/IV-2/excavation_surface.vtp",
+      200
+    ],
+    [
+      "/model_cache/IV-2/sections/slice_x_63.vtp",
+      200
+    ]
+  ],
+  "switches": [],
+  "retry": [],
+  "browser": "161.0.8198.0",
+  "path": "/index.html?prefetch=0#range=p5_p95&section=1",
+  "status": "Ready",
+  "first": 1801.5,
+  "firstFiles": [
+    "/index.html",
+    "/assets/index-D4fCgDM4.css",
+    "/assets/index-EbDDj-50.js",
+    "/model_cache/index.json",
+    "/model_cache/IV-2/excavation_surface.vtp",
+    "/model_cache/IV-2/sections/slice_x_63.vtp"
+  ],
+  "minimum": "Excavation surface\n×\nx, y, z\t-7.6, 14.8, 17.8\nSource_Cell_ID\t834882\nSource_Point_ID\t11508 (nearest node)\nDisplacement magnitude\t0.003718 m\nX displacement\t0.002873 m\nY displacement\t-6.416e-4 m\nZ displacement\t0.002272 m\nMaximum principal stress (algebraic)\t-12.35 MPa\nIntermediate principal stress\t-12.83 MPa\nMinimum principal stress (algebraic)\t-43.577579498291016 MPa\nNormal stress σxx\t-12.98 MPa\nNormal stress σyy\t-20.88 MPa\nNormal stress σzz\t-34.90 MPa\nGroup (slot Default)\t0",
+  "minimumMarker": true,
+  "minimumFits": true,
+  "maximum": "Section X = 63.0 m\n×\nx, y, z\t63.0, 10.9, -2.1\nSource_Cell_ID\t73080\nVertex\t258 (interpolated)\nDisplacement magnitude\t0.016923075541853905 m\nX displacement\t-8.902e-5 m\nY displacement\t6.426e-5 m\nZ displacement\t0.01692 m\nMaximum principal stress (algebraic)\t-0.01136 MPa\nIntermediate principal stress\t-1.136 MPa\nMinimum principal stress (algebraic)\t-1.220 MPa\nNormal stress σxx\t-1.136 MPa\nNormal stress σyy\t-1.219 MPa\nNormal stress σzz\t-0.01136 MPa\nGroup (slot Default)\t0",
+  "maximumMarker": true,
+  "maximumFits": true,
+  "ok": true
+}

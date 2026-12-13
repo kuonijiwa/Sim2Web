@@ -262,3 +262,66 @@ To preserve intricate interfaces, set `sections.preserve_discontinuities: true`.
 `sections.coordinate_precision: float64` retains higher precision cut coordinates
 when a small coordinate change would substantially alter the interpolated field.
 Quantitative field products remain Float32.
+
+### Publication choices
+
+Sim2Web selects faces without decimating the mesh. Direct quantitative
+values are rounded once to Float32. The default field error limit is
+5e-5 times the maximum absolute reference value. Derived fields and cuts
+have independent references. Positions of published cuts are fixed at build
+time. Rebuild to add an arbitrary plane.
+
+For geometric contact removal, use `geometry.contact_coverage: full` by
+default. It checks projected coverage after the gap and sample tests.
+`sampled` skips that final check and suits rapid inspection of fractured
+rock if missing small exposed patches is acceptable. Both treat sub-tolerance
+gaps as potentially closed. T-junctions can remain. On the r16 workstation,
+median processing fell from 924.43 to 118.95 s for C and 791.94 to 106.71 s
+for F. Relative to full, sampled removed 180 and 149 more polygons. The
+welded-reference audit found 178 and 147 partially exposed faces missing,
+with exposed areas 10.662706 and 8.076443 m². Use full for boundary analysis.
+
+The Abaqus ODB exporter defaults to `--quadratic subdivide`. Each C3D10,
+C3D15 or C3D20 family element yields eight tetrahedra, wedges or bricks,
+respectively. It retains midside nodal data. Face and body centres use
+parent shape functions and carry `Interpolated_Node=1`. Centroidal stress
+remains constant over siblings. `Source_Cell_ID` is the parent element
+label within its instance. `VTU_Cell_ID` identifies the child in the VTU.
+Use `--quadratic corner` for the previous linear geometry. Both are
+approximations made before the publication error budget applies.
+
+Use **Locate minimum** or **Locate maximum** for the active quantitative
+field. Search all visible objects or select one. The search uses the
+entire point or cell array even with the P5–P95 legend. The marker, camera
+and probe identify the location, value and source cell. Section vertices
+are interpolated and have no original node ID.
+
+### Stress components in the tested exports
+
+| Source | Order or variable names | Interpretation |
+|---|---|---|
+| FLAC3D A, B, D | XX YY ZZ XY XZ YZ | A and B check the declaration against VTU names. D reads names. |
+| 3DEC C, F | XX YY ZZ XY XZ YZ | C checks the declaration. F reads names. |
+| Abaqus G | S11 S22 S33 S12 S13 S23 | Map the actual ODB component labels to axes. |
+| OpenGeoSys 6.5.9 E | XX YY ZZ XY YZ XZ | Declare the unnamed sigma array, checked by simple shear. |
+| MOOSE H | stress_xx, stress_yy, stress_zz, stress_xy, stress_yz, stress_zx | Assemble named Exodus variables during conversion. |
+
+Check the actual export. Solver names alone do not identify column order.
+The gravity check is advisory and requires a gravity-dominated field.
+Prefer explicit excavation groups. A stress-only rule cannot distinguish
+a detached or unloaded zero-stress rock block from a null zone. A numeric
+group code needs a verified interpretation.
+
+### Network and browser scope
+
+The Windows r17 trials used Chrome, Edge and Firefox for extrema checks.
+In Chrome, A and C completed 24 cold starts and 240 new section loads
+across unrestricted loopback, simulated 20/5 Mbit/s at 50 ms, request-level
+30–70 ms delay and one injected first-section request reset. Index and
+product reads retry transient failures up to twice, with visible status.
+The six injected resets recovered. First-section medians were higher in
+two of four comparisons with the preceding candidate. Three repetitions
+cannot establish equivalent latency. Caddy on unrestricted loopback served
+243 complete HTTP client downloads across 1, 10, 20 and 50 clients per
+round. These tests do not establish behavior on a shared limited uplink,
+during sustained outages or under packet loss. macOS remains untested.

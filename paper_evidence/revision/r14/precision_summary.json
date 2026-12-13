@@ -1,0 +1,38 @@
+{
+  "applies_to": "A–H, additional G plate and five-stage package",
+  "source_aligned_tuples": 70293090,
+  "exact_mismatches": 0,
+  "max_ratio": {
+    "direct": 5.4875756170247564e-08,
+    "section_interpolation": 1.04528356339978e-05,
+    "derived": 5.4795482709866665e-08
+  },
+  "budget_limit": 5e-05,
+  "above_original_1e_minus_5": [
+    {
+      "case": "C",
+      "stage": "slopemodel",
+      "field": "X_Disp",
+      "ratio": 1.0349717513415609e-05
+    },
+    {
+      "case": "C",
+      "stage": "slopemodel",
+      "field": "Z_Disp",
+      "ratio": 1.04528356339978e-05
+    }
+  ],
+  "max_section_displacement_error": 3.688580876900355e-07,
+  "five_million": {
+    "before_exit": 1,
+    "after_failures": []
+  },
+  "max_volume_probe_displacement_error": {
+    "case": "F",
+    "stage": "kala_final",
+    "field": "Y_Disp",
+    "volume_max_abs_m": 2.347385279592766e-06,
+    "probe_disagreements": 134789,
+    "vertices_on_discontinuities": 0
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "C:\\swv_r4_20261121\\abaqus\\plate.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\G_plate\\site"
+  ],
+  "exit_code": 0,
+  "seconds": 2.952105399919674,
+  "version": "0.2.1",
+  "runtime_package": "F:\\sim2web_r14_measurements\\release\\install\\sim2web\\__init__.py",
+  "start_utc": "2026-12-07T16:39:02.584422+00:00",
+  "cpu_busy_percent_before": 8.8,
+  "available_ram_bytes_before": 4932825088,
+  "stages": [
+    {
+      "id": "Step_1",
+      "source": {
+        "file": "plate.vtu",
+        "sha256": "7d7a72798017dd002fe8572e530f402b83ef00499d706393a776a021bcba6102",
+        "bytes": 965023,
+        "points": 6788,
+        "cells": 925
+      },
+      "layers": [
+        {
+          "id": "exterior",
+          "label": "Exterior surface",
+          "kind": "exterior",
+          "role": "primary",
+          "file": "model_cache/Step_1/exterior_surface.vtp",
+          "bytes": 120698,
+          "sha256": "bc4ca21c11d6d0c0616604e3539c9623dbcbb8ba94405b5404801e78fd87d597",
+          "points": 1976,
+          "cells": 1974,
+          "point_arrays": [
+            "Source_Point_ID",
+            "Stress_Max_Principal",
+            "Stress_Mid_Principal",
+            "Stress_Min_Principal",
+            "Stress_XX",
+            "Stress_YY",
+            "Stress_ZZ",
+            "TotalDisplacement",
+            "X_Disp",
+            "Y_Disp",
+            "Z_Disp"
+          ],
+          "cell_arrays": [
+            "Instance",
+            "Instance_ID",
+            "Source_Cell_ID"
+          ]
+        }
+      ],
+      "sections": 52
+    }
+  ],
+  "package_bytes": 2255959
+}

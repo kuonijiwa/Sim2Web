@@ -1,0 +1,94 @@
+{
+  "check": {
+    "exit_code": 0,
+    "command": [
+      "C:\\swv_r4_20261121\\pv_portable\\ParaView-5.13.3-Windows-Python3.10-msvc2017-AMD64\\bin\\pvpython.exe",
+      "F:\\sim2web_r13_measurements\\t6\\C\\pv_workflow.py",
+      "F:\\sim2web_r13_measurements\\t6\\C\\job.json",
+      "check",
+      "F:\\sim2web_r13_measurements\\t6\\C\\published_check"
+    ],
+    "seconds": 3.231384400045499,
+    "log": "",
+    "cells": 495965,
+    "false_tensile_cells": 0,
+    "order": [
+      "XX",
+      "YY",
+      "ZZ",
+      "XY",
+      "XZ",
+      "YZ"
+    ],
+    "max_abs_native": [
+      8.526512829121202e-14,
+      5.684341886080802e-14,
+      1.7763568394002505e-14
+    ],
+    "max_abs_mpa": [
+      8.526512829121202e-14,
+      5.684341886080802e-14,
+      1.7763568394002505e-14
+    ],
+    "unit": "MPa",
+    "reorder_seconds": 0.06895079999230802,
+    "operations": [
+      "Open source VTU",
+      "Apply Programmable Filter",
+      "Enter permutation script",
+      "Apply Tensor Principal Invariants",
+      "Choose Stress"
+    ],
+    "max_vs_published_mpa": [
+      3.7670331067829466e-06,
+      2.7143827310283086e-06,
+      3.1846555259562592e-06
+    ],
+    "compared_cell_occurrences": 1356589
+  },
+  "check_default": {
+    "exit_code": 0,
+    "command": [
+      "C:\\swv_r4_20261121\\pv_portable\\ParaView-5.13.3-Windows-Python3.10-msvc2017-AMD64\\bin\\pvpython.exe",
+      "F:\\sim2web_r13_measurements\\t6\\C\\pv_workflow.py",
+      "F:\\sim2web_r13_measurements\\t6\\C\\job.json",
+      "check_default",
+      "F:\\sim2web_r13_measurements\\t6\\C\\published_check_default"
+    ],
+    "seconds": 3.1970689999870956,
+    "log": "",
+    "cells": 495965,
+    "false_tensile_cells": 19608,
+    "order": [
+      "XX",
+      "YY",
+      "ZZ",
+      "XY",
+      "XZ",
+      "YZ"
+    ],
+    "max_abs_native": [
+      14.609444908400846,
+      36.3238206445671,
+      21.71437573616621
+    ],
+    "max_abs_mpa": [
+      14.609444908400846,
+      36.3238206445671,
+      21.71437573616621
+    ],
+    "unit": "MPa",
+    "reorder_seconds": 6.00004568696022e-07,
+    "operations": [
+      "Open source VTU",
+      "Apply Tensor Principal Invariants",
+      "Choose Stress"
+    ],
+    "max_vs_published_mpa": [
+      14.609441680291255,
+      36.32382008979641,
+      21.71437654345571
+    ],
+    "compared_cell_occurrences": 1356589
+  }
+}

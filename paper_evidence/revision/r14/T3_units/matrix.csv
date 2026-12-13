@@ -1,0 +1,82 @@
+scenario,true,declared,result,equivalent_kN_m3,status,candidates,r2
+gravity,Pa,Pa,pass,20.0,ok,Pa,1.0
+gravity,Pa,kPa,warning,20000.0,ok,Pa,1.0
+gravity,Pa,MPa,warning,20000000.0,ok,Pa,1.0
+gravity,kPa,Pa,warning,0.020000000000000007,ok,kPa,1.0
+gravity,kPa,kPa,pass,20.000000000000007,ok,kPa,1.0
+gravity,kPa,MPa,warning,20000.000000000007,ok,kPa,1.0
+gravity,MPa,Pa,warning,2.0000000000000012e-05,ok,MPa,1.0
+gravity,MPa,kPa,warning,0.02000000000000001,ok,MPa,1.0
+gravity,MPa,MPa,pass,20.00000000000001,ok,MPa,1.0
+K2,Pa,Pa,pass,20.0,ok,Pa,1.0
+K2,Pa,kPa,warning,20000.0,ok,Pa,1.0
+K2,Pa,MPa,warning,20000000.0,ok,Pa,1.0
+K2,kPa,Pa,warning,0.020000000000000007,ok,kPa,1.0
+K2,kPa,kPa,pass,20.000000000000007,ok,kPa,1.0
+K2,kPa,MPa,warning,20000.000000000007,ok,kPa,1.0
+K2,MPa,Pa,warning,2.0000000000000012e-05,ok,MPa,1.0
+K2,MPa,kPa,warning,0.02000000000000001,ok,MPa,1.0
+K2,MPa,MPa,pass,20.00000000000001,ok,MPa,1.0
+K3,Pa,Pa,pass,20.0,ok,Pa,1.0
+K3,Pa,kPa,warning,20000.0,ok,Pa,1.0
+K3,Pa,MPa,warning,20000000.0,ok,Pa,1.0
+K3,kPa,Pa,warning,0.020000000000000007,ok,kPa,1.0
+K3,kPa,kPa,pass,20.000000000000007,ok,kPa,1.0
+K3,kPa,MPa,warning,20000.000000000007,ok,kPa,1.0
+K3,MPa,Pa,warning,2.0000000000000012e-05,ok,MPa,1.0
+K3,MPa,kPa,warning,0.02000000000000001,ok,MPa,1.0
+K3,MPa,MPa,pass,20.00000000000001,ok,MPa,1.0
+uniform,Pa,Pa,indeterminate,2.201497145148549e-14,ok,,1.0
+uniform,Pa,kPa,indeterminate,2.201497145148549e-11,ok,,1.0
+uniform,Pa,MPa,indeterminate,2.201497145148549e-08,ok,,1.0
+uniform,kPa,Pa,indeterminate,1.2855896471004036e-17,ok,,1.0
+uniform,kPa,kPa,indeterminate,1.2855896471004036e-14,ok,,1.0
+uniform,kPa,MPa,indeterminate,1.2855896471004034e-11,ok,,1.0
+uniform,MPa,Pa,indeterminate,2.4277808136303556e-20,ok,,1.0
+uniform,MPa,kPa,indeterminate,2.4277808136303558e-17,ok,,1.0
+uniform,MPa,MPa,indeterminate,2.4277808136303557e-14,ok,,1.0
+layered,Pa,Pa,pass,22.394736842105274,ok,Pa,0.9901607525539468
+layered,Pa,kPa,warning,22394.736842105274,ok,Pa,0.9901607525539468
+layered,Pa,MPa,warning,22394736.842105273,ok,Pa,0.9901607525539468
+layered,kPa,Pa,warning,0.02239473684210527,ok,kPa,0.9901607525539468
+layered,kPa,kPa,pass,22.39473684210527,ok,kPa,0.9901607525539468
+layered,kPa,MPa,warning,22394.73684210527,ok,kPa,0.9901607525539468
+layered,MPa,Pa,warning,2.2394736842105265e-05,ok,MPa,0.9901607525539468
+layered,MPa,kPa,warning,0.022394736842105266,ok,MPa,0.9901607525539468
+layered,MPa,MPa,pass,22.394736842105267,ok,MPa,0.9901607525539468
+adversarial_non_gravity_low_gradient,Pa,Pa,warning,0.020000000000007945,ok,kPa,1.0
+adversarial_non_gravity_low_gradient,Pa,kPa,pass,20.000000000007944,ok,kPa,1.0
+adversarial_non_gravity_low_gradient,Pa,MPa,warning,20000.00000000794,ok,kPa,1.0
+adversarial_non_gravity_low_gradient,kPa,Pa,warning,1.9999999999983186e-05,ok,MPa,1.0
+adversarial_non_gravity_low_gradient,kPa,kPa,warning,0.019999999999983187,ok,MPa,1.0
+adversarial_non_gravity_low_gradient,kPa,MPa,pass,19.99999999998319,ok,MPa,1.0
+adversarial_non_gravity_low_gradient,MPa,Pa,warning,1.9999999999998432e-08,ok,GPa,1.0
+adversarial_non_gravity_low_gradient,MPa,kPa,warning,1.9999999999998433e-05,ok,GPa,1.0
+adversarial_non_gravity_low_gradient,MPa,MPa,warning,0.019999999999998432,ok,GPa,1.0
+insufficient,Pa,Pa,indeterminate,,not enough stressed cells,,
+insufficient,Pa,kPa,indeterminate,,not enough stressed cells,,
+insufficient,Pa,MPa,indeterminate,,not enough stressed cells,,
+insufficient,kPa,Pa,indeterminate,,not enough stressed cells,,
+insufficient,kPa,kPa,indeterminate,,not enough stressed cells,,
+insufficient,kPa,MPa,indeterminate,,not enough stressed cells,,
+insufficient,MPa,Pa,indeterminate,,not enough stressed cells,,
+insufficient,MPa,kPa,indeterminate,,not enough stressed cells,,
+insufficient,MPa,MPa,indeterminate,,not enough stressed cells,,
+insufficient_depth_bins,Pa,Pa,indeterminate,,not enough depth bins,,
+insufficient_depth_bins,Pa,kPa,indeterminate,,not enough depth bins,,
+insufficient_depth_bins,Pa,MPa,indeterminate,,not enough depth bins,,
+insufficient_depth_bins,kPa,Pa,indeterminate,,not enough depth bins,,
+insufficient_depth_bins,kPa,kPa,indeterminate,,not enough depth bins,,
+insufficient_depth_bins,kPa,MPa,indeterminate,,not enough depth bins,,
+insufficient_depth_bins,MPa,Pa,indeterminate,,not enough depth bins,,
+insufficient_depth_bins,MPa,kPa,indeterminate,,not enough depth bins,,
+insufficient_depth_bins,MPa,MPa,indeterminate,,not enough depth bins,,
+A,Pa,Pa,indeterminate,21.681362576355447,ok,,0.4035749095567004
+A,Pa,kPa,indeterminate,21681.36257635545,ok,,0.4035749095567004
+A,Pa,MPa,indeterminate,21681362.57635545,ok,,0.4035749095567004
+A,kPa,Pa,indeterminate,0.021681362576355452,ok,,0.4035749095567005
+A,kPa,kPa,indeterminate,21.68136257635545,ok,,0.4035749095567005
+A,kPa,MPa,indeterminate,21681.36257635545,ok,,0.4035749095567005
+A,MPa,Pa,indeterminate,2.1681362576355466e-05,ok,,0.4035749095567005
+A,MPa,kPa,indeterminate,0.021681362576355466,ok,,0.4035749095567005
+A,MPa,MPa,indeterminate,21.681362576355465,ok,,0.4035749095567005

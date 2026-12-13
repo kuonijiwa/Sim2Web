@@ -1,0 +1,3 @@
+Wrote F:\sim2web_r17_measurements\plate_subdivide\plate.vtu: 11475 nodes, 7400 cells; step Step-1, frame -1
+Stress components: S11,S22,S33,S12,S13,S23 -> XX,YY,ZZ,XY,XZ,YZ; position: element-nodal average
+Instance codes: 0=PLATE-1

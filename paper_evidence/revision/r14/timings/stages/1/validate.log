@@ -1,0 +1,8 @@
+[I-1] files=134 exact arrays=942 (mismatches 0), interpolated arrays=532, max interpolation nRMSE=1.914e-07, failures=0
+[I-3] files=134 exact arrays=942 (mismatches 0), interpolated arrays=532, max interpolation nRMSE=1.914e-07, failures=0
+[II-2] files=134 exact arrays=942 (mismatches 0), interpolated arrays=532, max interpolation nRMSE=1.591e-07, failures=0
+[III-3] files=134 exact arrays=942 (mismatches 0), interpolated arrays=532, max interpolation nRMSE=1.692e-07, failures=0
+[IV-2] files=134 exact arrays=942 (mismatches 0), interpolated arrays=532, max interpolation nRMSE=1.829e-07, failures=0
+Summary: G:\成果\papers\02\SimWebView\paper_evidence\r14\timings\stages\1\validate\validation_summary.json
+Pairs:   G:\成果\papers\02\SimWebView\paper_evidence\r14\timings\stages\1\validate\validation_pairs.csv
+All checks passed.

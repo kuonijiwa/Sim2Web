@@ -1,0 +1,49 @@
+{
+  "generator": {
+    "name": "sim2web",
+    "version": "0.2.2"
+  },
+  "source": {
+    "file": "plate.vtu",
+    "sha256": "dee62676a2341a5082c147246c392b1e4ea7b6ccf744b342b9d25e6423156d3b",
+    "bytes": 2403219,
+    "points": 11475,
+    "cells": 7400
+  },
+  "layers": [
+    {
+      "id": "exterior",
+      "label": "Exterior surface",
+      "kind": "exterior",
+      "role": "primary",
+      "file": "model_cache/Step_1/exterior_surface.vtp",
+      "bytes": 525256,
+      "sha256": "7817148d56a3d10d443b7801c4db9ae8233e6250ea21e791f29d9d4ac20776a8",
+      "points": 7898,
+      "cells": 7896,
+      "point_arrays": [
+        "Interpolated_Node",
+        "Source_Point_ID",
+        "Stress_Max_Principal",
+        "Stress_Mid_Principal",
+        "Stress_Min_Principal",
+        "Stress_XX",
+        "Stress_YY",
+        "Stress_ZZ",
+        "TotalDisplacement",
+        "X_Disp",
+        "Y_Disp",
+        "Z_Disp"
+      ],
+      "cell_arrays": [
+        "Abaqus_Element_Label",
+        "Instance",
+        "Instance_ID",
+        "Source_Cell_ID",
+        "VTU_Cell_ID"
+      ]
+    }
+  ],
+  "sections": 52,
+  "bytes": 3795861
+}

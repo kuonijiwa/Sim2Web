@@ -1,0 +1,49 @@
+{
+  "generator": {
+    "name": "sim2web",
+    "version": "0.2.2"
+  },
+  "source": {
+    "file": "crankshaft.vtu",
+    "sha256": "95f0f5de8973db46a50b079c1d42079df2bcc431a7832c5fb45b07a0c81a8fb4",
+    "bytes": 78721322,
+    "points": 152538,
+    "cells": 705808
+  },
+  "layers": [
+    {
+      "id": "exterior",
+      "label": "Exterior surface",
+      "kind": "exterior",
+      "role": "primary",
+      "file": "model_cache/Step_1/exterior_surface.vtp",
+      "bytes": 1902252,
+      "sha256": "e3b16a73fc1f31c73abb9c51405ba13413531e5b20ac3bd1e247db636d3eb66e",
+      "points": 20494,
+      "cells": 40104,
+      "point_arrays": [
+        "Interpolated_Node",
+        "Source_Point_ID",
+        "Stress_Max_Principal",
+        "Stress_Mid_Principal",
+        "Stress_Min_Principal",
+        "Stress_XX",
+        "Stress_YY",
+        "Stress_ZZ",
+        "TotalDisplacement",
+        "X_Disp",
+        "Y_Disp",
+        "Z_Disp"
+      ],
+      "cell_arrays": [
+        "Abaqus_Element_Label",
+        "Instance",
+        "Instance_ID",
+        "Source_Cell_ID",
+        "VTU_Cell_ID"
+      ]
+    }
+  ],
+  "sections": 54,
+  "bytes": 36293163
+}

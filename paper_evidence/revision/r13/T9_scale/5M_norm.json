@@ -1,0 +1,18 @@
+[
+  {
+    "layer": "excavation_surface.vtp",
+    "points": 13065,
+    "mismatches_vs_native_f32_norm": 0,
+    "mismatches_vs_f64_norm_rounded": 2398,
+    "max_abs": 3.725290298461914e-09,
+    "max_ulp": 1
+  },
+  {
+    "layer": "exterior_surface.vtp",
+    "points": 187138,
+    "mismatches_vs_native_f32_norm": 0,
+    "mismatches_vs_f64_norm_rounded": 36194,
+    "max_abs": 7.450580596923828e-09,
+    "max_ulp": 1
+  }
+]

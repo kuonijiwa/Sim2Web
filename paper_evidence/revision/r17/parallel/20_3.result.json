@@ -1,0 +1,109 @@
+{
+  "command": [
+    "F:\\sim2web_r17_measurements\\caddy\\caddy.exe",
+    "file-server",
+    "--root",
+    "F:\\sim2web_r17_measurements\\concurrent",
+    "--listen",
+    "127.0.0.1:54996"
+  ],
+  "server": "Caddy 2.10.2",
+  "clients": [
+    {
+      "client": 0,
+      "ms": 272.7297000001272
+    },
+    {
+      "client": 1,
+      "ms": 265.4829000002792
+    },
+    {
+      "client": 2,
+      "ms": 271.9772999998895
+    },
+    {
+      "client": 3,
+      "ms": 257.66959999964456
+    },
+    {
+      "client": 4,
+      "ms": 268.2193000000552
+    },
+    {
+      "client": 5,
+      "ms": 271.3917000000947
+    },
+    {
+      "client": 6,
+      "ms": 270.99809999981517
+    },
+    {
+      "client": 7,
+      "ms": 266.6294000000562
+    },
+    {
+      "client": 8,
+      "ms": 227.56630000003497
+    },
+    {
+      "client": 9,
+      "ms": 241.08150000029127
+    },
+    {
+      "client": 10,
+      "ms": 270.48000000013417
+    },
+    {
+      "client": 11,
+      "ms": 256.153300000733
+    },
+    {
+      "client": 12,
+      "ms": 262.3497000004136
+    },
+    {
+      "client": 13,
+      "ms": 267.3374000005424
+    },
+    {
+      "client": 14,
+      "ms": 265.83519999985583
+    },
+    {
+      "client": 15,
+      "ms": 264.91020000048593
+    },
+    {
+      "client": 16,
+      "ms": 273.12869999968825
+    },
+    {
+      "client": 17,
+      "ms": 265.5133999996906
+    },
+    {
+      "client": 18,
+      "ms": 265.88230000015756
+    },
+    {
+      "client": 19,
+      "ms": 257.73839999965276
+    }
+  ],
+  "files": {
+    "/index.html": 516,
+    "/assets/index-D4fCgDM4.css": 5448,
+    "/assets/index-EbDDj-50.js": 1385114,
+    "/model_cache/index.json": 148613,
+    "/model_cache/IV-2/excavation_surface.vtp": 5099246,
+    "/model_cache/r6_camera_bounds.vtp": 603,
+    "/model_cache/IV-2/sections/slice_x_48.vtp": 826917
+  },
+  "median_ms": 265.8587500000067,
+  "p95_ms": 272.7297000001272,
+  "failures": 0,
+  "seconds": 0.2739518999997017,
+  "cpu_seconds": 0.359375,
+  "cpu_percent_one_core": 131.1817877519343,
+  "server_peak": 38244352
+}

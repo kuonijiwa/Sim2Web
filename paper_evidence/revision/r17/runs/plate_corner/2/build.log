@@ -1,0 +1,7 @@
+[Step_1] 6788 points, 925 cells
+[Step_1] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)
+[Step_1] void cells: 0 (disabled)
+[Step_1] layers: ['exterior'], sections: 52
+Index written to F:\sim2web_r17_measurements\plate_corner\site\model_cache\index.json
+Package: F:\sim2web_r17_measurements\plate_corner\site
+R17_TIMINGS {"read": 0.014955900000131805, "surface": 0.0031558000000586617, "vtp": 0.37895290000415116, "cut": 0.14715600000363338, "index": 0.0005317000004652073, "other": 1.2392112999923484}

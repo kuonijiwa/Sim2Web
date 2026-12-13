@@ -9,7 +9,7 @@ description = "One-click post-processing and verifiable web publishing of geotec
 readme = "README.md"
 license = {file = "LICENSE"}
 requires-python = ">=3.10"
-authors = [{name = "Yongjin Cheng"}, {name = "Weijiang Chu"}]
+authors = [{name = "Yongjin Cheng"}, {name = "Weijiang Chu"}, {name = "HydroChina Itasca"}]
 keywords = ["geotechnical engineering", "scientific visualization", "VTK", "PyVista", "web visualization"]
 classifiers = [
   "Programming Language :: Python :: 3",

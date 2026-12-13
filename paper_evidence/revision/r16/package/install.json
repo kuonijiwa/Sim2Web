@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "pip",
+    "install",
+    "--no-deps",
+    "--target",
+    "F:\\sim2web_r16_measurements\\install",
+    "F:\\sim2web_r16_measurements\\release\\sim2web-0.2.2-py3-none-any.whl"
+  ],
+  "exit_code": 0,
+  "seconds": 1.3610433000139892,
+  "start_utc": "2026-12-08T02:07:53.918161+00:00",
+  "cpu_percent_before": 10.9,
+  "available_bytes_before": 5670686720
+}

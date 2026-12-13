@@ -1,0 +1,32 @@
+[
+  {
+    "reference_face": 28060,
+    "source_cell": 388476,
+    "matching_published_faces": [
+      20144
+    ],
+    "source_is_present": true,
+    "weld_shift": 4.239524105414438e-05,
+    "reference_exposed_area": 0.008541830513236374,
+    "centroid": [
+      816.7099606317721,
+      380.8937119342648,
+      2059.792578774801
+    ]
+  },
+  {
+    "reference_face": 28238,
+    "source_cell": 388614,
+    "matching_published_faces": [
+      20134
+    ],
+    "source_is_present": true,
+    "weld_shift": 4.239524105414438e-05,
+    "reference_exposed_area": 0.28054211235543575,
+    "centroid": [
+      816.9276872505442,
+      380.301384349179,
+      2059.7957020891968
+    ]
+  }
+]

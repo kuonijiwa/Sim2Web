@@ -1,0 +1,6 @@
+[final] files=11 exact arrays=74 (mismatches 2), interpolated arrays=12, max interpolation nRMSE=1.905e-08, failures=2
+Summary: F:\sim2web_r13_measurements\scale\5M\site\validation\validation_summary.json
+Pairs:   F:\sim2web_r13_measurements\scale\5M\site\validation\validation_pairs.csv
+FAILED:
+  final: model_cache/final/exterior_surface.vtp: PointData TotalDisplacement differs from source
+  final: model_cache/final/excavation_surface.vtp: PointData TotalDisplacement differs from source

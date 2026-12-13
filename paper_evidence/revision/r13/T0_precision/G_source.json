@@ -1,0 +1,25 @@
+{
+  "source": "crankshaft.vtu",
+  "sha256": "415c0d5232f5a76d9506fe24f43958d9d12d62948c99c2ec9f0e77857a9a421e",
+  "coordinates": "float64",
+  "displacement": "float64",
+  "stress": "float64",
+  "order": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "names": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "method": "file ComponentName attributes",
+  "stress_association": "point"
+}

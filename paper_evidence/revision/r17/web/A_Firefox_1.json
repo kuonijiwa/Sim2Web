@@ -1,0 +1,17 @@
+{
+  "command": [
+    "node",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\network.mjs",
+    "F:\\sim2web_r17_measurements",
+    "A",
+    "Firefox",
+    "1",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\web\\A_Firefox_1"
+  ],
+  "cpu": 72.5,
+  "free": 6517612544,
+  "start": "2026-12-13T14:06:30.711851+00:00",
+  "seconds": 6.690014900000278,
+  "exit_code": 0,
+  "peak_wset": 101916672
+}

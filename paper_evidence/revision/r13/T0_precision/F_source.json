@@ -1,0 +1,25 @@
+{
+  "source": "kala_final.vtu",
+  "sha256": "2e02f30a8040c38a522bfd5b57370eb26dd904293c505de4e324ea6977e4bd3f",
+  "coordinates": "float64",
+  "displacement": "float64",
+  "stress": "float64",
+  "order": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "names": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "method": "file ComponentName attributes",
+  "stress_association": "cell"
+}

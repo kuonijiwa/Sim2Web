@@ -1,0 +1,27 @@
+{"argv": ["id"], "exit": 0, "stdout": "uid=1000(agent) gid=1000(agent) groups=1000(agent)\n", "stderr": ""}
+{"argv": ["sudo", "-n", "id"], "exit": null, "stderr": "[Errno 2] No such file or directory: 'sudo'"}
+{"argv": ["ip", "netns", "add", "r15probe6"], "exit": 1, "stdout": "", "stderr": "Cannot open netlink socket: Operation not permitted\n"}
+{"argv": ["ip", "link", "add", "r15a6", "type", "veth", "peer", "name", "r15b6"], "exit": 1, "stdout": "", "stderr": "Cannot open netlink socket: Operation not permitted\n"}
+{"argv": ["tc", "qdisc", "show"], "exit": 1, "stdout": "", "stderr": "Cannot open netlink socket: Operation not permitted\nCannot open rtnetlink\n"}
+{"phase": "probe", "command": "ip netns add r15-probe; ip link add r15probe0 type veth peer name r15probe1", "result": "both exit 1; Cannot open netlink socket: Operation not permitted"}
+{"phase": "probe", "command": "tc qdisc add dev lo root netem delay 50ms loss 1%; tc qdisc add dev lo root tbf rate 20mbit burst 32kb latency 50ms", "result": "both exit 1; Cannot open netlink socket: Operation not permitted; no state changed"}
+{"phase": "git", "command": "git ls-remote https://github.com/kuonijiwa/Sim2Web.git refs/heads/main refs/tags/v0.2.1 refs/tags/v0.2.1^{} refs/heads/evidence/r15-dot", "result": "main only: 16dc5bbffd931bc3af94828d54438336e181a3cb"}
+{"phase": "git", "command": "GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/kuonijiwa/Sim2Web.git repo", "result": "exit 0"}
+{"phase": "git", "command": "cd repo; git lfs pull -I \"examples/flac3d_cavern_iv2/**,examples/3dec_slope/**\"; git lfs install --local; git lfs checkout", "result": "objects downloaded; explicit checkout required after local LFS setup; intended VTUs verified"}
+{"phase": "python", "command": "python -m venv venv; venv/bin/pip install -r repo/requirements.txt; venv/bin/pip install -e repo", "result": "exit 0"}
+{"phase": "node", "command": "cd repo; npm ci && npm run build", "result": "initial cache path not writable (ENOENT)"}
+{"phase": "node", "command": "cd repo; npm ci --cache ../npmcache --fetch-retries=1 && npm run build", "result": "exit 0; viewer and workbench bundles built"}
+{"phase": "browser", "command": "PLAYWRIGHT_BROWSERS_PATH=$PWD/browsers python -m playwright install firefox", "result": "exit 0 via Playwright mirror after first CDN returned 403"}
+{"phase": "browser", "command": "PLAYWRIGHT_BROWSERS_PATH=$PWD/browsers python -m playwright install chromium", "result": "exit 1, Playwright CDN 403"}
+{"phase": "browser", "command": "curl -fL https://storage.googleapis.com/chrome-for-testing-public/151.0.7922.34/linux64/chrome-linux64.zip -o chrome.zip; python -m zipfile -e chrome.zip browsers/cft", "result": "official Chrome for Testing download; full Chrome preflight ProcessSingleton Unix socket EPERM"}
+{"phase": "browser", "command": "curl -fL https://storage.googleapis.com/chrome-for-testing-public/151.0.7922.34/linux64/chrome-headless-shell-linux64.zip -o headless.zip; python -m zipfile -e headless.zip browsers/cft; chmod +x browsers/cft/chrome-headless-shell-linux64/chrome-headless-shell", "result": "headless shell launches with WebGL2 SwiftShader"}
+{"phase": "browser", "command": "Launch Playwright Firefox headless and test document.createElement(\"canvas\").getContext(\"webgl2\")", "result": "with writable XDG_CACHE_HOME browser starts but context is null; excluded from formal suite"}
+{"phase": "browser", "command": "curl -fL https://deb.debian.org/debian/pool/main/x/xorg-server/xvfb_21.1.16-1.3+deb13u4_amd64.deb -o xvfb.deb; dpkg-deb -x xvfb.deb xvfb", "result": "unprivileged checkout; display usable when Firefox launched in same executor invocation"}
+{"phase": "nginx", "command": "curl -fL https://deb.debian.org/debian/pool/main/n/nginx/nginx_1.26.3-3+deb13u12_amd64.deb -o nginx.deb; dpkg-deb -x nginx.deb nginx; nginx/usr/sbin/nginx -v", "result": "nginx/1.26.3; executable extracted and checked, not used to serve browser runs"}
+{"phase": "build", "command": "cd repo; ../venv/bin/sim2web build examples/flac3d_cavern_iv2/sim2web.yaml", "result": "exit 0; build_A.log"}
+{"phase": "build", "command": "cd repo; ../venv/bin/sim2web build examples/3dec_slope/sim2web.yaml", "result": "exit 0; build_C.log"}
+{"phase": "browser", "command": "export PLAYWRIGHT_BROWSERS_PATH=$PWD/browsers XDG_CACHE_HOME=$PWD/xdg_cache; python evidence/r15_dot/measure_browser.py --repo repo --out evidence/r15_dot --case A --browser chromium --chrome \"$PWD/browsers/cft/chrome-headless-shell-linux64/chrome-headless-shell\"", "result": "3/3 passed"}
+{"phase": "browser", "command": "export PLAYWRIGHT_BROWSERS_PATH=$PWD/browsers XDG_CACHE_HOME=$PWD/xdg_cache; python evidence/r15_dot/measure_browser.py --repo repo --out evidence/r15_dot --case C --browser chromium --chrome \"$PWD/browsers/cft/chrome-headless-shell-linux64/chrome-headless-shell\"", "result": "3/3 passed"}
+{"phase": "browser", "command": "export PLAYWRIGHT_BROWSERS_PATH=$PWD/browsers XDG_CACHE_HOME=$PWD/xdg_cache R15_XVFB=$PWD/xvfb/usr/bin/Xvfb; bash evidence/r15_dot/firefox_xvfb.sh --repo repo --out evidence/r15_dot", "result": "6/6 passed"}
+{"phase": "analysis", "command": "python evidence/r15_dot/compare_pixels.py evidence/r15_dot", "result": "3 cross-browser pairs per case; includes controls across replicates within each browser"}
+{"phase": "analysis", "command": "venv/bin/python evidence/r15_dot/verify_index.py --repo repo --out evidence/r15_dot", "result": "12/12 passed"}

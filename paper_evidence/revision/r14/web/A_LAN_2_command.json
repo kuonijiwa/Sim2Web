@@ -1,0 +1,15 @@
+{
+  "command": [
+    "node",
+    "benchmark/web_slicing/measure.mjs",
+    "F:\\sim2web_r14_measurements\\web_slicing",
+    "A",
+    "W",
+    "LAN",
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "3",
+    "5"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 14.09212170005776
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "run": 1,
+    "engine": "Chrome",
+    "key": "5M_2",
+    "errors": [],
+    "host_free_memory_bytes_before": 5945024512,
+    "host_cpu_busy_percent_before": 8.239576439444074,
+    "version": "161.0.8198.0",
+    "initial_actors": {
+      "layer:excavation": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0.01498212106525898,
+          0.0345710925757885
+        ],
+        "lutRange": [
+          0,
+          0.06457430117825406
+        ],
+        "points": 13065,
+        "cells": 12992
+      },
+      "section": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0.008538829162716866,
+          0.06275476515293121
+        ],
+        "lutRange": [
+          0,
+          0.06457430117825406
+        ],
+        "points": 26916,
+        "cells": 26486
+      },
+      "layer:exterior": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0,
+          0.06457430124282837
+        ],
+        "lutRange": [
+          0,
+          0.06457430117825406
+        ],
+        "points": 187138,
+        "cells": 187136
+      }
+    },
+    "canvas": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+    },
+    "expected_field": "TotalDisplacement",
+    "expected_association": "point",
+    "initial_field_matches": true,
+    "first_ms": 2110.5999999046326,
+    "switches": [
+      {
+        "axis": "x",
+        "k": 0,
+        "ms": 95.39999985694885,
+        "cached": false
+      },
+      {
+        "axis": "x",
+        "k": 1,
+        "ms": 19.100000143051147,
+        "cached": true
+      },
+      {
+        "axis": "x",
+        "k": 2,
+        "ms": 104.20000004768372,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 0,
+        "ms": 104.59999990463257,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 1,
+        "ms": 96.89999985694885,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 2,
+        "ms": 103.40000009536743,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 0,
+        "ms": 115.40000009536743,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 1,
+        "ms": 93.79999995231628,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 2,
+        "ms": 82.60000014305115,
+        "cached": false
+      }
+    ],
+    "sampled_peak_js_heap_bytes": 308667042,
+    "process_memory": {
+      "sampled_peak_sum_working_sets_bytes": 1027563520,
+      "sampled_peak_sum_private_bytes": 738254848,
+      "max_processes": 8,
+      "samples": 16,
+      "unreadable_process_samples": 0,
+      "min_interval_s": 0.2
+    },
+    "wall_seconds": 3.66
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-c",
+    "import sim2web;print(sim2web.__file__,sim2web.__version__)"
+  ],
+  "cpu": 10.0,
+  "free": 6942498816,
+  "start": "2026-12-13T14:14:11.209228+00:00",
+  "seconds": 0.05879259999983333,
+  "exit_code": 0,
+  "peak_wset": 2097152
+}

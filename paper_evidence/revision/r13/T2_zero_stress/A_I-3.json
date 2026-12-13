@@ -1,0 +1,57 @@
+{
+  "case": "A_I-3",
+  "fields": [
+    "Group Slot : Default"
+  ],
+  "tokens": [
+    "null",
+    "excavated"
+  ],
+  "matched": [],
+  "cells": 1211385,
+  "label_count": 0,
+  "group_values": {
+    "Group Slot : Default": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "stress_count": 84723,
+  "retained_basis": "stress",
+  "thresholds_MPa": [
+    1e-06,
+    0.0001,
+    0.01,
+    1
+  ],
+  "max_abs": {
+    "retained": [
+      0,
+      0,
+      0,
+      6451
+    ],
+    "all_exported": [
+      84723,
+      84723,
+      84723,
+      91174
+    ]
+  },
+  "tensor_frobenius": {
+    "retained": [
+      0,
+      0,
+      0,
+      4674
+    ],
+    "all_exported": [
+      84723,
+      84723,
+      84723,
+      89397
+    ]
+  }
+}

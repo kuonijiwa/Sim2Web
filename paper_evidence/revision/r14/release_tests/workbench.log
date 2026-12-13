@@ -1,0 +1,15 @@
+✔ paths are read and written without mutating the input (1.0949ms)
+✔ candidate arrays per role (1.9813ms)
+✔ the file order is offered only when the file names its components (0.385ms)
+✔ unit advice follows the gravity check of the same array (1.4068ms)
+✔ step status and diagnostics (21.2969ms)
+✔ stage names stay unique (0.3614ms)
+✔ clone copies proxies of plain data (0.194ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 168.9817

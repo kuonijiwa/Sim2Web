@@ -1,0 +1,4 @@
+[kala_final] files=151 exact arrays=910 (mismatches 0), interpolated arrays=64, max interpolation nRMSE=1.647e-06, failures=0
+Summary: F:\sim2web_r16\paper_evidence\r16\timings\F\2\sample\validation_summary.json
+Pairs:   F:\sim2web_r16\paper_evidence\r16\timings\F\2\sample\validation_pairs.csv
+All checks passed.

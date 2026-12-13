@@ -1,0 +1,3 @@
+run 1: first image 1098 ms, startup 4.36 MB, section switch median 58.4 ms (max 125.2), 60.3 fps, heap 9.7→14.2 MiB, verification passed
+run 2: first image 924 ms, startup 4.36 MB, section switch median 69.5 ms (max 125.6), 60.2 fps, heap 9.6→17.2 MiB, verification passed
+run 3: first image 965 ms, startup 4.36 MB, section switch median 65.9 ms (max 117.2), 60.2 fps, heap 9.6→17.2 MiB, verification passed

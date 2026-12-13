@@ -1,0 +1,162 @@
+{
+  "actions": [
+    "Open source in inspect",
+    "Save generated configuration",
+    "Set description",
+    "Set fields.categories",
+    "Set fields.stress.order",
+    "Set fields.stress.sign_convention",
+    "Set geometry.display_averaging",
+    "Set geometry.excavation.contact_tolerance",
+    "Set geometry.excavation.enabled",
+    "Set geometry.excavation.required",
+    "Set geometry.excavation.strategy",
+    "Set geometry.exterior.enabled",
+    "Set geometry.groups.field",
+    "Set geometry.primary",
+    "Set input.stages",
+    "Set sections.positions.x",
+    "Set sections.spacing",
+    "Set solver",
+    "Set title",
+    "Set viewer.default_axis",
+    "Set viewer.default_field",
+    "Set viewer.subtitle",
+    "Build package",
+    "Validate package"
+  ],
+  "settings": [
+    {
+      "setting": "description",
+      "from_draft": "",
+      "to_final": "Underground cavern; the excavation surface is extracted from within the surrounding rock domain and inspected together with axis-aligned sections."
+    },
+    {
+      "setting": "fields.categories",
+      "from_draft": [
+        {
+          "name": "Group Slot : Default",
+          "label": "Group Slot : Default",
+          "labels": {}
+        }
+      ],
+      "to_final": [
+        {
+          "name": "Group Slot : Default",
+          "label": "Group (slot Default)",
+          "labels": {}
+        }
+      ]
+    },
+    {
+      "setting": "fields.stress.order",
+      "from_draft": "from_file",
+      "to_final": "XX,YY,ZZ,XY,XZ,YZ"
+    },
+    {
+      "setting": "fields.stress.sign_convention",
+      "from_draft": "tension positive",
+      "to_final": "FLAC3D convention: tension positive, compression negative"
+    },
+    {
+      "setting": "geometry.display_averaging",
+      "from_draft": "per_group",
+      "to_final": "whole_solid"
+    },
+    {
+      "setting": "geometry.excavation.contact_tolerance",
+      "from_draft": 0.001,
+      "to_final": 1e-05
+    },
+    {
+      "setting": "geometry.excavation.enabled",
+      "from_draft": false,
+      "to_final": true
+    },
+    {
+      "setting": "geometry.excavation.required",
+      "from_draft": false,
+      "to_final": true
+    },
+    {
+      "setting": "geometry.excavation.strategy",
+      "from_draft": "labels_then_stress",
+      "to_final": "stress"
+    },
+    {
+      "setting": "geometry.exterior.enabled",
+      "from_draft": true,
+      "to_final": false
+    },
+    {
+      "setting": "geometry.groups.field",
+      "from_draft": "Group Slot : Default",
+      "to_final": ""
+    },
+    {
+      "setting": "geometry.primary",
+      "from_draft": "exterior",
+      "to_final": "excavation"
+    },
+    {
+      "setting": "input.stages",
+      "from_draft": [
+        {
+          "file": "input/IV-2.vtu",
+          "name": "",
+          "label": ""
+        }
+      ],
+      "to_final": [
+        {
+          "file": "input/IV-2.vtu",
+          "name": "IV-2",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "setting": "sections.positions.x",
+      "from_draft": null,
+      "to_final": [
+        0.0,
+        54.0,
+        108.0,
+        162.0,
+        189.0,
+        234.0
+      ]
+    },
+    {
+      "setting": "sections.spacing",
+      "from_draft": 10.0,
+      "to_final": 5.0
+    },
+    {
+      "setting": "solver",
+      "from_draft": "",
+      "to_final": "FLAC3D"
+    },
+    {
+      "setting": "title",
+      "from_draft": "IV-2",
+      "to_final": "Case A: FLAC3D underground cavern (IV-2)"
+    },
+    {
+      "setting": "viewer.default_axis",
+      "from_draft": "",
+      "to_final": "x"
+    },
+    {
+      "setting": "viewer.default_field",
+      "from_draft": "",
+      "to_final": "TotalDisplacement"
+    },
+    {
+      "setting": "viewer.subtitle",
+      "from_draft": "",
+      "to_final": "Inner excavation surface and sections"
+    }
+  ],
+  "scope": "One logical list-valued setting counts once; CLI authoring path. Per-stage filename edits are grouped."
+}

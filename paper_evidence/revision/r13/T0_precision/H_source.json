@@ -1,0 +1,25 @@
+{
+  "source": "moose.vtu",
+  "sha256": "ebe99d1de7548973cdf4761362f37e718c8c4f5b3e3ad140c83372cfb218d8e1",
+  "coordinates": "float64",
+  "displacement": "float64",
+  "stress": "float64",
+  "order": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "YZ",
+    "ZX"
+  ],
+  "names": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "YZ",
+    "ZX"
+  ],
+  "method": "file ComponentName attributes",
+  "stress_association": "cell"
+}

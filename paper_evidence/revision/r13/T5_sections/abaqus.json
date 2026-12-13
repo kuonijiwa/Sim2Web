@@ -1,0 +1,81 @@
+{
+  "coverage": {
+    "valid_linear": 145509,
+    "valid_quadratic": 143476,
+    "same_element": 143437
+  },
+  "locator": "vtkCellLocatorStrategy",
+  "types": {
+    "C3D15": 9292,
+    "C3D10": 78934
+  },
+  "max_edge_deviation": 0.15395021438598633,
+  "max_fraction_element_diameter": 0.05219598667098343,
+  "locations": 145509,
+  "valid_both": 143476,
+  "fields": {
+    "TotalDisplacement": {
+      "max": 0.0002777319602212565,
+      "rms": 1.690870881986106e-05,
+      "full_color_span": 0.22070293844967637,
+      "max_fraction": 0.001258397202013618,
+      "rms_fraction": 7.661297551648368e-05,
+      "same_element_max": 0.0002777319602212565,
+      "same_element_rms": 1.6910913841227393e-05
+    },
+    "X_Disp": {
+      "max": 0.00027212550715365914,
+      "rms": 1.585019331886009e-05,
+      "full_color_span": 0.28169847279787064,
+      "max_fraction": 0.0009660169771275954,
+      "rms_fraction": 5.626652200643348e-05,
+      "same_element_max": 0.00027212550715365914,
+      "same_element_rms": 1.5852229807478867e-05
+    },
+    "Y_Disp": {
+      "max": 0.0001834580719878888,
+      "rms": 1.5333869760170316e-05,
+      "full_color_span": 0.1995946541428566,
+      "max_fraction": 0.0009191532347183092,
+      "rms_fraction": 7.682505238439578e-05,
+      "same_element_max": 0.0001834580719878888,
+      "same_element_rms": 1.533586079311145e-05
+    },
+    "Z_Disp": {
+      "max": 0.00013469707190485493,
+      "rms": 7.767003801956627e-06,
+      "full_color_span": 0.026316044852137566,
+      "max_fraction": 0.005118439061100549,
+      "rms_fraction": 0.00029514328029144315,
+      "same_element_max": 0.00013469707190485493,
+      "same_element_rms": 7.767749835382788e-06
+    },
+    "Stress_Min_Principal": {
+      "max": 24.1567125417411,
+      "rms": 0.6290392250582496,
+      "full_color_span": 165.1102113723755,
+      "max_fraction": 0.1463065932806549,
+      "rms_fraction": 0.0038098141830826453,
+      "same_element_max": 24.1567125417411,
+      "same_element_rms": 0.6262865592752508
+    },
+    "Stress_Mid_Principal": {
+      "max": 7.176502580175226,
+      "rms": 0.1982664789348491,
+      "full_color_span": 19.926345825195312,
+      "max_fraction": 0.3601514619454761,
+      "rms_fraction": 0.009949966776354778,
+      "same_element_max": 7.176502580175226,
+      "same_element_rms": 0.19744070423393728
+    },
+    "Stress_Max_Principal": {
+      "max": 27.454395768827283,
+      "rms": 0.6295304714282484,
+      "full_color_span": 164.4485321044922,
+      "max_fraction": 0.16694825680403455,
+      "rms_fraction": 0.0038281306824206776,
+      "same_element_max": 27.454395768827283,
+      "same_element_rms": 0.628263323404901
+    }
+  }
+}

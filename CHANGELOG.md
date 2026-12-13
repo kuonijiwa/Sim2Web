@@ -2,6 +2,11 @@
 
 ## 0.2.2
 
+- Subdivide quadratic Abaqus solids into eight linear children by default.
+  Keep parent labels and mark interpolated nodes. Provide --quadratic corner.
+- Locate visible scalar minima and maxima independently of legend clipping.
+- Retry transient index and product downloads twice with visible status.
+
 - Add sampled contact coverage for faster publication of fractured block models.
   Full projected coverage remains the default. Both modes enforce the same
   exclusive contact gap. Sampled coverage can omit partially exposed faces.

@@ -1,0 +1,22 @@
+{
+  "action": "browser",
+  "case": "5M",
+  "trial": 2,
+  "host_cpu_busy_percent_before": 8.661417322834641,
+  "host_free_memory_bytes_before": 6016753664,
+  "command": [
+    "node",
+    "G:\\成果\\papers\\02\\SimWebView\\paper_evidence\\r13\\T7_browsers\\measure.mjs",
+    "5M_2",
+    "Chrome",
+    "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "F:\\sim2web_r13_measurements\\scale\\5M\\site",
+    "scale"
+  ],
+  "exit_code": 0,
+  "seconds": 4.682977399788797,
+  "peak_child_working_set": 96432128,
+  "peak_child_commit": 107708416,
+  "minimum_available_commit": 8999845888,
+  "stop_reason": null
+}

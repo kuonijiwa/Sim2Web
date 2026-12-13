@@ -1,0 +1,17 @@
+{
+  "command": [
+    "node",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\network.mjs",
+    "F:\\sim2web_r17_measurements",
+    "C",
+    "baseline",
+    "2",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\web\\C_baseline_2"
+  ],
+  "cpu": 10.9,
+  "free": 6752321536,
+  "start": "2026-12-13T14:05:22.519412+00:00",
+  "seconds": 7.424553999999262,
+  "exit_code": 0,
+  "peak_wset": 99102720
+}

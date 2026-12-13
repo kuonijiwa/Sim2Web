@@ -1,0 +1,8 @@
+[slopemodel] files=152 exact arrays=916 (mismatches 0), interpolated arrays=604, max interpolation nRMSE=1.743e-06, failures=4
+Summary: G:\成果\papers\02\SimWebView\paper_evidence\r14\preflight\C\1\validate\validation_summary.json
+Pairs:   G:\成果\papers\02\SimWebView\paper_evidence\r14\preflight\C\1\validate\validation_pairs.csv
+FAILED:
+  slopemodel: section_interpolation: X_Disp relative error 5.910955135649437e-05 exceeds budget 1e-05
+  slopemodel: section_interpolation: Y_Disp relative error 2.3567897493788008e-05 exceeds budget 1e-05
+  slopemodel: section_interpolation: Z_Disp relative error 4.7977798493229645e-05 exceeds budget 1e-05
+  slopemodel: section_interpolation: TotalDisplacement relative error 3.630517835116324e-05 exceeds budget 1e-05

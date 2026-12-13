@@ -1,0 +1,7 @@
+[Step_1] 138490 points, 88226 cells
+[Step_1] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)
+[Step_1] void cells: 0 (disabled)
+[Step_1] layers: ['exterior'], sections: 54
+Index written to F:\sim2web_r17_measurements\crankshaft_corner\site\model_cache\index.json
+Package: F:\sim2web_r17_measurements\crankshaft_corner\site
+R17_TIMINGS {"read": 0.32756349999999657, "surface": 0.06175089999987904, "vtp": 6.698322800001279, "cut": 1.8301321999992979, "index": 0.000682899999901565, "other": 2.0076069999995525}

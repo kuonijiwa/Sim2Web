@@ -1,0 +1,33 @@
+{
+  "command": [
+    "F:\\sim2web_r17_measurements\\caddy\\caddy.exe",
+    "file-server",
+    "--root",
+    "F:\\sim2web_r17_measurements\\concurrent",
+    "--listen",
+    "127.0.0.1:57580"
+  ],
+  "server": "Caddy 2.10.2",
+  "clients": [
+    {
+      "client": 0,
+      "ms": 100.44470000048022
+    }
+  ],
+  "files": {
+    "/index.html": 516,
+    "/assets/index-D4fCgDM4.css": 5448,
+    "/assets/index-EbDDj-50.js": 1385114,
+    "/model_cache/index.json": 148613,
+    "/model_cache/IV-2/excavation_surface.vtp": 5099246,
+    "/model_cache/r6_camera_bounds.vtp": 603,
+    "/model_cache/IV-2/sections/slice_x_48.vtp": 826917
+  },
+  "median_ms": 100.44470000048022,
+  "p95_ms": 100.44470000048022,
+  "failures": 0,
+  "seconds": 0.10063090000039665,
+  "cpu_seconds": 0.09375,
+  "cpu_percent_one_core": 93.16223943105992,
+  "server_peak": 33284096
+}

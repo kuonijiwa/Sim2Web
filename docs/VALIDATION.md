@@ -104,8 +104,8 @@ Missing references fail validation. For sampled validation the section budget
 covers only selected sections. Node-averaged display copies, categories and
 identifiers are excluded from the quantitative budget.
 
-Abaqus quadratic elements are linearized at their corner nodes by the ODB
-exporter. The budget starts at the exported VTU. In the r13 crankshaft
+The ODB exporter subdivides supported quadratic elements into eight linear
+children by default. Use --quadratic corner to retain only corner connectivity. The budget starts at the exported VTU. In the r13 crankshaft
 comparison, the largest intermediate-principal-stress difference between
 the quadratic and corner-only models was 36.02% of the field's colour span
 (RMS 1.00%); the largest midside deviation was 5.22% of element diameter.

@@ -1,0 +1,10 @@
+[IV-2] 764381 points, 1211385 cells
+[IV-2] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[IV-2] stress unit MPa: indeterminate, equivalent unit weight 21.681 kN/m3: no supported gravity-like vertical stress gradient
+[IV-2] void cells: 227947 (stress)
+[IV-2] connected mesh regions (blocks): 1
+[IV-2] internal faces: auto -> keep
+[IV-2] layers: ['excavation'], sections: 132
+Index written to F:\sim2web_r17_measurements\A\site\model_cache\index.json
+Package: F:\sim2web_r17_measurements\A\site
+R17_TIMINGS {"read": 3.2562012999997023, "surface": 1.3828917000000729, "vtp": 33.301515099999506, "cut": 30.95474149999609, "index": 0.0009869999998954881, "other": 23.88847600000463}

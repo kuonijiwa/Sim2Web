@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\npm.cmd",
+    "run",
+    "build"
+  ],
+  "cpu": 16.9,
+  "free": 6635233280,
+  "start": "2026-12-13T14:02:49.990617+00:00",
+  "seconds": 8.604762999999366,
+  "exit_code": 0,
+  "peak_wset": 10072064
+}

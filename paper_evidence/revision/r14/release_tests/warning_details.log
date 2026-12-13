@@ -1,0 +1,12 @@
+...............................................ssssssss................. [ 96%]
+...                                                                      [100%]
+============================== warnings summary ===============================
+tests/test_convert.py: 1 warning
+tests/test_pipeline.py: 15 warnings
+tests/test_release_contract.py: 2 warnings
+tests/test_workbench.py: 3 warnings
+  F:\sim2web_r14_measurements\release\install\sim2web\geometry.py:383: DeprecationWarning: Call to deprecated class vtkIdFilter. (Please use `vtkGenerateIds` instead.) -- Deprecated since version 9.4.0.
+    ids = vtk.vtkIdFilter()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+67 passed, 8 skipped, 21 warnings in 19.63s

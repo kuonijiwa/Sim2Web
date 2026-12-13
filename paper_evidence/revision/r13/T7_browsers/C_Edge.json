@@ -1,0 +1,359 @@
+[
+  {
+    "run": 1,
+    "engine": "Edge",
+    "key": "C",
+    "errors": [],
+    "host_free_memory_bytes_before": 5677326336,
+    "host_cpu_busy_percent_before": 23.647358370464676,
+    "version": "158.0.4370.61",
+    "initial_actors": {
+      "section": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0,
+          0.0034516160376369953
+        ],
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "points": 13427,
+        "cells": 10253
+      },
+      "layer:exterior": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0,
+          0.014239802025258541
+        ],
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "points": 35507,
+        "cells": 21293
+      }
+    },
+    "canvas": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+    },
+    "expected_field": "TotalDisplacement",
+    "expected_association": "point",
+    "initial_field_matches": true,
+    "first_ms": 1138.2999999523163,
+    "switches": [
+      {
+        "axis": "x",
+        "k": 0,
+        "ms": 75.30000019073486,
+        "cached": false
+      },
+      {
+        "axis": "x",
+        "k": 27,
+        "ms": 29.90000009536743,
+        "cached": true
+      },
+      {
+        "axis": "x",
+        "k": 54,
+        "ms": 55.10000014305115,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 0,
+        "ms": 120.40000009536743,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 13,
+        "ms": 203.69999980926514,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 25,
+        "ms": 89.70000004768372,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 0,
+        "ms": 40.10000014305115,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 35,
+        "ms": 75.5,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 69,
+        "ms": 28,
+        "cached": false
+      }
+    ],
+    "sampled_peak_js_heap_bytes": 120468309,
+    "process_memory": {
+      "sampled_peak_sum_working_sets_bytes": 693075968,
+      "sampled_peak_sum_private_bytes": 424022016,
+      "max_processes": 8,
+      "samples": 12,
+      "unreadable_process_samples": 0,
+      "min_interval_s": 0.2
+    },
+    "wall_seconds": 3.129
+  },
+  {
+    "run": 2,
+    "engine": "Edge",
+    "key": "C",
+    "errors": [],
+    "host_free_memory_bytes_before": 5542711296,
+    "host_cpu_busy_percent_before": 36.73333333333333,
+    "version": "158.0.4370.61",
+    "initial_actors": {
+      "section": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0,
+          0.0034516160376369953
+        ],
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "points": 13427,
+        "cells": 10253
+      },
+      "layer:exterior": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0,
+          0.014239802025258541
+        ],
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "points": 35507,
+        "cells": 21293
+      }
+    },
+    "canvas": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+    },
+    "expected_field": "TotalDisplacement",
+    "expected_association": "point",
+    "initial_field_matches": true,
+    "first_ms": 954.2999999523163,
+    "switches": [
+      {
+        "axis": "x",
+        "k": 0,
+        "ms": 54,
+        "cached": false
+      },
+      {
+        "axis": "x",
+        "k": 27,
+        "ms": 20.300000190734863,
+        "cached": true
+      },
+      {
+        "axis": "x",
+        "k": 54,
+        "ms": 36.09999990463257,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 0,
+        "ms": 96.5,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 13,
+        "ms": 191.5,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 25,
+        "ms": 82.19999980926514,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 0,
+        "ms": 69.5,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 35,
+        "ms": 60.200000047683716,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 69,
+        "ms": 31.700000047683716,
+        "cached": false
+      }
+    ],
+    "sampled_peak_js_heap_bytes": 101990114,
+    "process_memory": {
+      "sampled_peak_sum_working_sets_bytes": 688300032,
+      "sampled_peak_sum_private_bytes": 420225024,
+      "max_processes": 8,
+      "samples": 10,
+      "unreadable_process_samples": 0,
+      "min_interval_s": 0.2
+    },
+    "wall_seconds": 2.753
+  },
+  {
+    "run": 3,
+    "engine": "Edge",
+    "key": "C",
+    "errors": [],
+    "host_free_memory_bytes_before": 5868912640,
+    "host_cpu_busy_percent_before": 11.093195743308614,
+    "version": "158.0.4370.61",
+    "initial_actors": {
+      "section": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0,
+          0.0034516160376369953
+        ],
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "points": 13427,
+        "cells": 10253
+      },
+      "layer:exterior": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0,
+          0.014239802025258541
+        ],
+        "lutRange": [
+          0,
+          0.014239802011018739
+        ],
+        "points": 35507,
+        "cells": 21293
+      }
+    },
+    "canvas": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+    },
+    "expected_field": "TotalDisplacement",
+    "expected_association": "point",
+    "initial_field_matches": true,
+    "first_ms": 995.2999999523163,
+    "switches": [
+      {
+        "axis": "x",
+        "k": 0,
+        "ms": 48.39999985694885,
+        "cached": false
+      },
+      {
+        "axis": "x",
+        "k": 27,
+        "ms": 26.90000009536743,
+        "cached": true
+      },
+      {
+        "axis": "x",
+        "k": 54,
+        "ms": 39.89999985694885,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 0,
+        "ms": 88.5,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 13,
+        "ms": 174.79999995231628,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 25,
+        "ms": 82.10000014305115,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 0,
+        "ms": 41.700000047683716,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 35,
+        "ms": 59.299999952316284,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 69,
+        "ms": 28.5,
+        "cached": false
+      }
+    ],
+    "sampled_peak_js_heap_bytes": 122392060,
+    "process_memory": {
+      "sampled_peak_sum_working_sets_bytes": 697421824,
+      "sampled_peak_sum_private_bytes": 428593152,
+      "max_processes": 8,
+      "samples": 10,
+      "unreadable_process_samples": 0,
+      "min_interval_s": 0.2
+    },
+    "wall_seconds": 2.544
+  }
+]

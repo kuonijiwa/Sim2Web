@@ -1,0 +1,12 @@
+[
+  {
+    "key": "/config_sha256",
+    "old": "f233293983f366e325f73745cb91addd3bf3c1bf398bc8191a081519460a178f",
+    "new": "81e9791552e515b4dc386de8aa5b282101829411cbd55db76b353a29dd2b7af6"
+  },
+  {
+    "key": "/generator/version",
+    "old": "0.2.1",
+    "new": "0.2.2"
+  }
+]

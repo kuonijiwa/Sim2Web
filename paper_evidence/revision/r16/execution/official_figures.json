@@ -1,0 +1,11 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "F:\\sim2web_r16\\paper_evidence\\r16\\figures.py"
+  ],
+  "exit_code": 0,
+  "seconds": 36.419074800098315,
+  "start_utc": "2026-12-08T03:11:11.350979+00:00",
+  "cpu_percent_before": 39.3,
+  "available_bytes_before": 5663326208
+}

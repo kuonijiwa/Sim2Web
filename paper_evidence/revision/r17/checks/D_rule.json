@@ -1,0 +1,12 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\D_rule.py"
+  ],
+  "cpu": 25.6,
+  "free": 6957092864,
+  "start": "2026-12-13T13:46:19.055139+00:00",
+  "seconds": 7.4015030999999,
+  "exit_code": 0,
+  "peak_wset": 347852800
+}

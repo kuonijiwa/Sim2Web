@@ -1,0 +1,40 @@
+{
+  "product_from": "F:\\sim2web_r14_measurements\\release_contract_realdata\\test_current_configuration_val4\\model_cache\\index.json",
+  "produced_by": "tests/test_realdata.py::test_current_configuration_validates",
+  "processing_seconds": 2.4036071998998523,
+  "layers": [
+    {
+      "id": "exterior",
+      "label": "Exterior surface",
+      "kind": "exterior",
+      "role": "primary",
+      "file": "model_cache/kala_final/exterior_surface.vtp",
+      "bytes": 2463556,
+      "sha256": "0acc9c1e75721d21f20777e63310f78a030b006ff50716871ed19c3633e69421",
+      "points": 32142,
+      "cells": 20233,
+      "point_arrays": [
+        "Source_Point_ID",
+        "Stress_Max_Principal_DisplayOnly",
+        "Stress_Mid_Principal_DisplayOnly",
+        "Stress_Min_Principal_DisplayOnly",
+        "Stress_XX_DisplayOnly",
+        "Stress_YY_DisplayOnly",
+        "Stress_ZZ_DisplayOnly",
+        "TotalDisplacement",
+        "X_Disp",
+        "Y_Disp",
+        "Z_Disp"
+      ],
+      "cell_arrays": [
+        "Source_Cell_ID",
+        "Stress_Max_Principal",
+        "Stress_Mid_Principal",
+        "Stress_Min_Principal",
+        "Stress_XX",
+        "Stress_YY",
+        "Stress_ZZ"
+      ]
+    }
+  ]
+}

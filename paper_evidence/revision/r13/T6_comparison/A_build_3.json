@@ -1,0 +1,18 @@
+{
+  "case": "A",
+  "trial": 3,
+  "host_cpu_busy_percent_before": 8.355437665782494,
+  "host_free_physical_MiB_before": 6455.77734375,
+  "action": "build",
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "F:\\sim2web_r13_measurements\\t6\\A\\sim2web.yaml"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 74.18923589983024,
+  "stdout_tail": "[IV-2] 764381 points, 1211385 cells\n[IV-2] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)\n[IV-2] void cells: 227947 (stress)\n[IV-2] connected mesh regions (blocks): 1\n[IV-2] internal faces: auto -> keep\n[IV-2] layers: ['excavation'], sections: 132\nIndex written to F:\\sim2web_r13_measurements\\t6\\A\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r13_measurements\\t6\\A\\site\n",
+  "stderr_tail": ""
+}

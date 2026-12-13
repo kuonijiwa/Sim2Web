@@ -1,0 +1,25 @@
+{
+  "source": "EXC12_dis.vtu",
+  "sha256": "5accc289db001aef9f82b2da766200fae75f406d564bf1084598d8e5962a1585",
+  "coordinates": "float64",
+  "displacement": "float64",
+  "stress": "float64",
+  "order": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "names": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "method": "file ComponentName attributes",
+  "stress_association": "cell"
+}

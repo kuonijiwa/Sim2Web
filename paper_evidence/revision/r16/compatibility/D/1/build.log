@@ -1,0 +1,11 @@
+[EXC12_dis] 332510 points, 548417 cells
+[EXC12_dis] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)
+[EXC12_dis] stress unit MPa: consistent, equivalent unit weight 14.619 kN/m3
+[EXC12_dis] void cells: 0 (removed_zones (no void cells in the export))
+[EXC12_dis] connected mesh regions (blocks): 5
+[EXC12_dis] internal faces: auto -> drop
+[EXC12_dis] interface faces removed from the excavation surface: 85214
+[EXC12_dis] internal block-contact faces removed from the exterior: 89900
+[EXC12_dis] layers: ['exterior', 'excavation'], sections: 112
+Index written to F:\sim2web_r16_measurements\D\site\model_cache\index.json
+Package: F:\sim2web_r16_measurements\D\site

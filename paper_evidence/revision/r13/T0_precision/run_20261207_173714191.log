@@ -1,0 +1,6 @@
+[Step_1] 6788 points, 925 cells
+[Step_1] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)
+[Step_1] void cells: 0 (disabled)
+[Step_1] layers: ['exterior'], sections: 52
+Index written to F:\sim2web_r13_measurements\G_plate\site\model_cache\index.json
+G_plate {'source': 'plate.vtu', 'sha256': '7d7a72798017dd002fe8572e530f402b83ef00499d706393a776a021bcba6102', 'coordinates': 'float64', 'displacement': 'float64', 'stress': 'float64', 'order': ['XX', 'YY', 'ZZ', 'XY', 'XZ', 'YZ'], 'names': ['XX', 'YY', 'ZZ', 'XY', 'XZ', 'YZ'], 'method': 'file ComponentName attributes', 'stress_association': 'point'}

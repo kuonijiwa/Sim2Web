@@ -1,0 +1,18 @@
+{
+  "case": "G",
+  "fields": [
+    "Instance"
+  ],
+  "tokens": [
+    "null",
+    "excavated"
+  ],
+  "matched": [],
+  "cells": 88226,
+  "label_count": 0,
+  "group_values": {
+    "Instance": [
+      "0"
+    ]
+  }
+}

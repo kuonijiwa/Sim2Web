@@ -1,0 +1,6447 @@
+{
+  "site": "F:\\sim2web_r14_measurements\\D\\site",
+  "gzip": false,
+  "host": {
+    "platform": "win32 10.0.26300",
+    "cpus": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "cores": 12,
+    "memoryGiB": 15.8
+  },
+  "runs": [
+    {
+      "run": 1,
+      "browser": "161.0.8198.0",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "navigationToFirstImageMs": 1451.4000000953674,
+      "indexToFirstImageMs": 999.7000000476837,
+      "wallClockMs": 1471,
+      "startupBytes": 5432647,
+      "startupFiles": [
+        {
+          "file": "model_cache/EXC12_dis/sections/slice_x_14.942.vtp",
+          "bytes": 1398539,
+          "fetchMs": 46.8,
+          "parseMs": 141.5
+        },
+        {
+          "file": "model_cache/EXC12_dis/excavation_surface.vtp",
+          "bytes": 1785874,
+          "fetchMs": 190.6,
+          "parseMs": 96.1
+        },
+        {
+          "file": "model_cache/EXC12_dis/exterior_surface.vtp",
+          "bytes": 2248234,
+          "fetchMs": 288.7,
+          "parseMs": 101.1
+        }
+      ],
+      "serverBytesAtStartup": 6953319,
+      "heapAfterStartupMiB": 10.8,
+      "sectionSwitches": [
+        {
+          "axis": "x",
+          "value": -46,
+          "ms": 24.9,
+          "cached": false,
+          "bytes": 73811
+        },
+        {
+          "axis": "x",
+          "value": -26,
+          "ms": 26.1,
+          "cached": false,
+          "bytes": 149387
+        },
+        {
+          "axis": "x",
+          "value": -14,
+          "ms": 96.6,
+          "cached": false,
+          "bytes": 1390655
+        },
+        {
+          "axis": "x",
+          "value": 0,
+          "ms": 72.5,
+          "cached": false,
+          "bytes": 772983
+        },
+        {
+          "axis": "x",
+          "value": 13.743,
+          "ms": 109,
+          "cached": false,
+          "bytes": 1642187
+        },
+        {
+          "axis": "x",
+          "value": 26,
+          "ms": 26.3,
+          "cached": false,
+          "bytes": 303099
+        },
+        {
+          "axis": "x",
+          "value": 42,
+          "ms": 29.9,
+          "cached": false,
+          "bytes": 345147
+        },
+        {
+          "axis": "x",
+          "value": 62,
+          "ms": 34.7,
+          "cached": false,
+          "bytes": 256031
+        },
+        {
+          "axis": "x",
+          "value": 78,
+          "ms": 28.7,
+          "cached": false,
+          "bytes": 259015
+        },
+        {
+          "axis": "x",
+          "value": 98,
+          "ms": 28.6,
+          "cached": false,
+          "bytes": 207607
+        },
+        {
+          "axis": "y",
+          "value": -46,
+          "ms": 28.4,
+          "cached": false,
+          "bytes": 70159
+        },
+        {
+          "axis": "y",
+          "value": -30,
+          "ms": 30.3,
+          "cached": false,
+          "bytes": 186347
+        },
+        {
+          "axis": "y",
+          "value": -14,
+          "ms": 90.5,
+          "cached": false,
+          "bytes": 1454683
+        },
+        {
+          "axis": "y",
+          "value": 0,
+          "ms": 80.9,
+          "cached": false,
+          "bytes": 1118839
+        },
+        {
+          "axis": "y",
+          "value": 14,
+          "ms": 97.3,
+          "cached": false,
+          "bytes": 1684743
+        },
+        {
+          "axis": "y",
+          "value": 34,
+          "ms": 27,
+          "cached": false,
+          "bytes": 284915
+        },
+        {
+          "axis": "y",
+          "value": 50,
+          "ms": 24.4,
+          "cached": false,
+          "bytes": 229931
+        },
+        {
+          "axis": "y",
+          "value": 66,
+          "ms": 28.3,
+          "cached": false,
+          "bytes": 192599
+        },
+        {
+          "axis": "y",
+          "value": 82,
+          "ms": 27.4,
+          "cached": false,
+          "bytes": 141351
+        },
+        {
+          "axis": "y",
+          "value": 98,
+          "ms": 29.9,
+          "cached": false,
+          "bytes": 62751
+        },
+        {
+          "axis": "z",
+          "value": -96,
+          "ms": 29.7,
+          "cached": false,
+          "bytes": 50923
+        },
+        {
+          "axis": "z",
+          "value": -84,
+          "ms": 27.5,
+          "cached": false,
+          "bytes": 72647
+        },
+        {
+          "axis": "z",
+          "value": -68,
+          "ms": 40.5,
+          "cached": false,
+          "bytes": 591663
+        },
+        {
+          "axis": "z",
+          "value": -57.5003,
+          "ms": 84.7,
+          "cached": false,
+          "bytes": 1194751
+        },
+        {
+          "axis": "z",
+          "value": -44,
+          "ms": 64.7,
+          "cached": false,
+          "bytes": 1046643
+        },
+        {
+          "axis": "z",
+          "value": -32,
+          "ms": 41.9,
+          "cached": false,
+          "bytes": 529691
+        },
+        {
+          "axis": "z",
+          "value": -16,
+          "ms": 37,
+          "cached": false,
+          "bytes": 476027
+        },
+        {
+          "axis": "z",
+          "value": -6.0003,
+          "ms": 63.3,
+          "cached": false,
+          "bytes": 408319
+        },
+        {
+          "axis": "z",
+          "value": 1.4999,
+          "ms": 30.5,
+          "cached": false,
+          "bytes": 302547
+        },
+        {
+          "axis": "z",
+          "value": 8,
+          "ms": 30.4,
+          "cached": false,
+          "bytes": 380099
+        }
+      ],
+      "verification": [
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.008896168321371078
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 634,
+          "cells": 1191,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 5,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007516936864703894
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1265,
+          "cells": 2444,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 5,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 5,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 9,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007349818013608456
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 11954,
+          "cells": 23777,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 9,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 9,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 14,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007287797052413225
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 6626,
+          "cells": 12813,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 14,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 14,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007385952863842249
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 14090,
+          "cells": 27891,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 23,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006402020342648029
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2601,
+          "cells": 5117,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 23,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 23,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 27,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.003848213702440262
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2916,
+          "cells": 5751,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 27,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 27,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 32,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.003272967878729105
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2194,
+          "cells": 4315,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 32,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 32,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 36,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007013743743300438
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2211,
+          "cells": 4345,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 36,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 36,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006222439929842949
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1812,
+          "cells": 3539,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.008596252650022507
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 604,
+          "cells": 1131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 4,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010240215808153152
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1590,
+          "cells": 3089,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 4,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 4,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 8,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.008950251154601574
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 12559,
+          "cells": 24978,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 8,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 8,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 12,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007374664302915335
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 9722,
+          "cells": 18964,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 12,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 12,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 16,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007291708141565323
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 14576,
+          "cells": 29009,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 16,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 16,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 21,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007173281628638506
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2418,
+          "cells": 4749,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 21,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 21,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 25,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006736828945577145
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1971,
+          "cells": 3852,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 25,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 25,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 29,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006971374619752169
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1639,
+          "cells": 3200,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 29,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 29,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 33,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.005237915553152561
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1197,
+          "cells": 2308,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 33,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 33,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006769806146621704
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 534,
+          "cells": 982,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000003556739557097899,
+            0.0000507600670971442
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 419,
+          "cells": 795,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000013581817256635986,
+            0.00028037038282491267
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 608,
+          "cells": 1161,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000017891075913212262,
+            0.0013300381833687425
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 5142,
+          "cells": 10206,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000015786572475917637,
+            0.0013095204485580325
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 10813,
+          "cells": 21385,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000008693606105225626,
+            0.0015539787709712982
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 9088,
+          "cells": 17956,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            5.252740038486081e-7,
+            0.0013274486409500241
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 4504,
+          "cells": 8826,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003275953349657357,
+            0.006079846993088722
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 4084,
+          "cells": 8010,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000031899980967864394,
+            0.00653429888188839
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 3702,
+          "cells": 7210,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.0000598224469285924,
+            0.006176563911139965
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2712,
+          "cells": 5234,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000053964296967023984,
+            0.010217156261205673
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 3259,
+          "cells": 6324,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        }
+      ],
+      "errors": [],
+      "heapAfterSweepMiB": 16.5,
+      "frameRate": {
+        "frames": 120,
+        "seconds": 1.9967999999523163,
+        "fps": 60.096153847588944
+      },
+      "sectionSwitchMedianMs": 30.4,
+      "sectionSwitchMaxMs": 109,
+      "verificationPassed": true
+    },
+    {
+      "run": 2,
+      "browser": "161.0.8198.0",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "navigationToFirstImageMs": 1052,
+      "indexToFirstImageMs": 849.6000001430511,
+      "wallClockMs": 1070,
+      "startupBytes": 5432647,
+      "startupFiles": [
+        {
+          "file": "model_cache/EXC12_dis/exterior_surface.vtp",
+          "bytes": 2248234,
+          "fetchMs": 36.6,
+          "parseMs": 203.3
+        },
+        {
+          "file": "model_cache/EXC12_dis/excavation_surface.vtp",
+          "bytes": 1785874,
+          "fetchMs": 252.4,
+          "parseMs": 89.8
+        },
+        {
+          "file": "model_cache/EXC12_dis/sections/slice_x_14.942.vtp",
+          "bytes": 1398539,
+          "fetchMs": 342.1,
+          "parseMs": 74.1
+        }
+      ],
+      "serverBytesAtStartup": 6953319,
+      "heapAfterStartupMiB": 9.2,
+      "sectionSwitches": [
+        {
+          "axis": "x",
+          "value": -46,
+          "ms": 32.4,
+          "cached": false,
+          "bytes": 73811
+        },
+        {
+          "axis": "x",
+          "value": -26,
+          "ms": 28.8,
+          "cached": false,
+          "bytes": 149387
+        },
+        {
+          "axis": "x",
+          "value": -14,
+          "ms": 87.3,
+          "cached": false,
+          "bytes": 1390655
+        },
+        {
+          "axis": "x",
+          "value": 0,
+          "ms": 68.8,
+          "cached": false,
+          "bytes": 772983
+        },
+        {
+          "axis": "x",
+          "value": 13.743,
+          "ms": 98.6,
+          "cached": false,
+          "bytes": 1642187
+        },
+        {
+          "axis": "x",
+          "value": 26,
+          "ms": 28.9,
+          "cached": false,
+          "bytes": 303099
+        },
+        {
+          "axis": "x",
+          "value": 42,
+          "ms": 38.7,
+          "cached": false,
+          "bytes": 345147
+        },
+        {
+          "axis": "x",
+          "value": 62,
+          "ms": 26.9,
+          "cached": false,
+          "bytes": 256031
+        },
+        {
+          "axis": "x",
+          "value": 78,
+          "ms": 29.3,
+          "cached": false,
+          "bytes": 259015
+        },
+        {
+          "axis": "x",
+          "value": 98,
+          "ms": 42.7,
+          "cached": false,
+          "bytes": 207607
+        },
+        {
+          "axis": "y",
+          "value": -46,
+          "ms": 26.4,
+          "cached": false,
+          "bytes": 70159
+        },
+        {
+          "axis": "y",
+          "value": -30,
+          "ms": 30.2,
+          "cached": false,
+          "bytes": 186347
+        },
+        {
+          "axis": "y",
+          "value": -14,
+          "ms": 91.1,
+          "cached": false,
+          "bytes": 1454683
+        },
+        {
+          "axis": "y",
+          "value": 0,
+          "ms": 81.2,
+          "cached": false,
+          "bytes": 1118839
+        },
+        {
+          "axis": "y",
+          "value": 14,
+          "ms": 124.1,
+          "cached": false,
+          "bytes": 1684743
+        },
+        {
+          "axis": "y",
+          "value": 34,
+          "ms": 27.4,
+          "cached": false,
+          "bytes": 284915
+        },
+        {
+          "axis": "y",
+          "value": 50,
+          "ms": 28.1,
+          "cached": false,
+          "bytes": 229931
+        },
+        {
+          "axis": "y",
+          "value": 66,
+          "ms": 28.7,
+          "cached": false,
+          "bytes": 192599
+        },
+        {
+          "axis": "y",
+          "value": 82,
+          "ms": 25.7,
+          "cached": false,
+          "bytes": 141351
+        },
+        {
+          "axis": "y",
+          "value": 98,
+          "ms": 26.6,
+          "cached": false,
+          "bytes": 62751
+        },
+        {
+          "axis": "z",
+          "value": -96,
+          "ms": 27.6,
+          "cached": false,
+          "bytes": 50923
+        },
+        {
+          "axis": "z",
+          "value": -84,
+          "ms": 30,
+          "cached": false,
+          "bytes": 72647
+        },
+        {
+          "axis": "z",
+          "value": -68,
+          "ms": 79.5,
+          "cached": false,
+          "bytes": 591663
+        },
+        {
+          "axis": "z",
+          "value": -57.5003,
+          "ms": 85,
+          "cached": false,
+          "bytes": 1194751
+        },
+        {
+          "axis": "z",
+          "value": -44,
+          "ms": 89.7,
+          "cached": false,
+          "bytes": 1046643
+        },
+        {
+          "axis": "z",
+          "value": -32,
+          "ms": 46.7,
+          "cached": false,
+          "bytes": 529691
+        },
+        {
+          "axis": "z",
+          "value": -16,
+          "ms": 71.2,
+          "cached": false,
+          "bytes": 476027
+        },
+        {
+          "axis": "z",
+          "value": -6.0003,
+          "ms": 30.9,
+          "cached": false,
+          "bytes": 408319
+        },
+        {
+          "axis": "z",
+          "value": 1.4999,
+          "ms": 26.7,
+          "cached": false,
+          "bytes": 302547
+        },
+        {
+          "axis": "z",
+          "value": 8,
+          "ms": 30.2,
+          "cached": false,
+          "bytes": 380099
+        }
+      ],
+      "verification": [
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.008896168321371078
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 634,
+          "cells": 1191,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 5,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 5,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 5,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007516936864703894
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1265,
+          "cells": 2444,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 9,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 9,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 9,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007349818013608456
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 11954,
+          "cells": 23777,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 14,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 14,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 14,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007287797052413225
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 6626,
+          "cells": 12813,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007385952863842249
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 14090,
+          "cells": 27891,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 23,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 23,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 23,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006402020342648029
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2601,
+          "cells": 5117,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 27,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 27,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 27,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.003848213702440262
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2916,
+          "cells": 5751,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 32,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 32,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 32,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.003272967878729105
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2194,
+          "cells": 4315,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 36,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 36,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 36,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007013743743300438
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2211,
+          "cells": 4345,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006222439929842949
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1812,
+          "cells": 3539,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.008596252650022507
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 604,
+          "cells": 1131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 4,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 4,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 4,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010240215808153152
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1590,
+          "cells": 3089,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 8,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 8,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 8,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.008950251154601574
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 12559,
+          "cells": 24978,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 12,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 12,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 12,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007374664302915335
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 9722,
+          "cells": 18964,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 16,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 16,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 16,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007291708141565323
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 14576,
+          "cells": 29009,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 21,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 21,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 21,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007173281628638506
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2418,
+          "cells": 4749,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 25,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 25,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 25,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006736828945577145
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1971,
+          "cells": 3852,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 29,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 29,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 29,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006971374619752169
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1639,
+          "cells": 3200,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 33,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 33,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 33,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.005237915553152561
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1197,
+          "cells": 2308,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006769806146621704
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 534,
+          "cells": 982,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000003556739557097899,
+            0.0000507600670971442
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 419,
+          "cells": 795,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000013581817256635986,
+            0.00028037038282491267
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 608,
+          "cells": 1161,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000017891075913212262,
+            0.0013300381833687425
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 5142,
+          "cells": 10206,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000015786572475917637,
+            0.0013095204485580325
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 10813,
+          "cells": 21385,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000008693606105225626,
+            0.0015539787709712982
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 9088,
+          "cells": 17956,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            5.252740038486081e-7,
+            0.0013274486409500241
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 4504,
+          "cells": 8826,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003275953349657357,
+            0.006079846993088722
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 4084,
+          "cells": 8010,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000031899980967864394,
+            0.00653429888188839
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 3702,
+          "cells": 7210,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.0000598224469285924,
+            0.006176563911139965
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2712,
+          "cells": 5234,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000053964296967023984,
+            0.010217156261205673
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 3259,
+          "cells": 6324,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        }
+      ],
+      "errors": [],
+      "heapAfterSweepMiB": 16.6,
+      "frameRate": {
+        "frames": 120,
+        "seconds": 1.9855999999046325,
+        "fps": 60.435132960195176
+      },
+      "sectionSwitchMedianMs": 30.9,
+      "sectionSwitchMaxMs": 124.1,
+      "verificationPassed": true
+    },
+    {
+      "run": 3,
+      "browser": "161.0.8198.0",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "navigationToFirstImageMs": 1146.7000000476837,
+      "indexToFirstImageMs": 950,
+      "wallClockMs": 1169,
+      "startupBytes": 5432647,
+      "startupFiles": [
+        {
+          "file": "model_cache/EXC12_dis/exterior_surface.vtp",
+          "bytes": 2248234,
+          "fetchMs": 40.8,
+          "parseMs": 233.5
+        },
+        {
+          "file": "model_cache/EXC12_dis/excavation_surface.vtp",
+          "bytes": 1785874,
+          "fetchMs": 287.2,
+          "parseMs": 83.8
+        },
+        {
+          "file": "model_cache/EXC12_dis/sections/slice_x_14.942.vtp",
+          "bytes": 1398539,
+          "fetchMs": 370.9,
+          "parseMs": 72.8
+        }
+      ],
+      "serverBytesAtStartup": 6953319,
+      "heapAfterStartupMiB": 9.1,
+      "sectionSwitches": [
+        {
+          "axis": "x",
+          "value": -46,
+          "ms": 32.2,
+          "cached": false,
+          "bytes": 73811
+        },
+        {
+          "axis": "x",
+          "value": -26,
+          "ms": 27.5,
+          "cached": false,
+          "bytes": 149387
+        },
+        {
+          "axis": "x",
+          "value": -14,
+          "ms": 94.3,
+          "cached": false,
+          "bytes": 1390655
+        },
+        {
+          "axis": "x",
+          "value": 0,
+          "ms": 75.1,
+          "cached": false,
+          "bytes": 772983
+        },
+        {
+          "axis": "x",
+          "value": 13.743,
+          "ms": 106.2,
+          "cached": false,
+          "bytes": 1642187
+        },
+        {
+          "axis": "x",
+          "value": 26,
+          "ms": 61.6,
+          "cached": false,
+          "bytes": 303099
+        },
+        {
+          "axis": "x",
+          "value": 42,
+          "ms": 30.7,
+          "cached": false,
+          "bytes": 345147
+        },
+        {
+          "axis": "x",
+          "value": 62,
+          "ms": 38.9,
+          "cached": false,
+          "bytes": 256031
+        },
+        {
+          "axis": "x",
+          "value": 78,
+          "ms": 29.2,
+          "cached": false,
+          "bytes": 259015
+        },
+        {
+          "axis": "x",
+          "value": 98,
+          "ms": 25.6,
+          "cached": false,
+          "bytes": 207607
+        },
+        {
+          "axis": "y",
+          "value": -46,
+          "ms": 25.1,
+          "cached": false,
+          "bytes": 70159
+        },
+        {
+          "axis": "y",
+          "value": -30,
+          "ms": 30.1,
+          "cached": false,
+          "bytes": 186347
+        },
+        {
+          "axis": "y",
+          "value": -14,
+          "ms": 99.6,
+          "cached": false,
+          "bytes": 1454683
+        },
+        {
+          "axis": "y",
+          "value": 0,
+          "ms": 74,
+          "cached": false,
+          "bytes": 1118839
+        },
+        {
+          "axis": "y",
+          "value": 14,
+          "ms": 106.3,
+          "cached": false,
+          "bytes": 1684743
+        },
+        {
+          "axis": "y",
+          "value": 34,
+          "ms": 27,
+          "cached": false,
+          "bytes": 284915
+        },
+        {
+          "axis": "y",
+          "value": 50,
+          "ms": 26.5,
+          "cached": false,
+          "bytes": 229931
+        },
+        {
+          "axis": "y",
+          "value": 66,
+          "ms": 28.4,
+          "cached": false,
+          "bytes": 192599
+        },
+        {
+          "axis": "y",
+          "value": 82,
+          "ms": 27.8,
+          "cached": false,
+          "bytes": 141351
+        },
+        {
+          "axis": "y",
+          "value": 98,
+          "ms": 29.8,
+          "cached": false,
+          "bytes": 62751
+        },
+        {
+          "axis": "z",
+          "value": -96,
+          "ms": 30.3,
+          "cached": false,
+          "bytes": 50923
+        },
+        {
+          "axis": "z",
+          "value": -84,
+          "ms": 30.3,
+          "cached": false,
+          "bytes": 72647
+        },
+        {
+          "axis": "z",
+          "value": -68,
+          "ms": 73.3,
+          "cached": false,
+          "bytes": 591663
+        },
+        {
+          "axis": "z",
+          "value": -57.5003,
+          "ms": 79.1,
+          "cached": false,
+          "bytes": 1194751
+        },
+        {
+          "axis": "z",
+          "value": -44,
+          "ms": 79.4,
+          "cached": false,
+          "bytes": 1046643
+        },
+        {
+          "axis": "z",
+          "value": -32,
+          "ms": 47.5,
+          "cached": false,
+          "bytes": 529691
+        },
+        {
+          "axis": "z",
+          "value": -16,
+          "ms": 68.5,
+          "cached": false,
+          "bytes": 476027
+        },
+        {
+          "axis": "z",
+          "value": -6.0003,
+          "ms": 30.7,
+          "cached": false,
+          "bytes": 408319
+        },
+        {
+          "axis": "z",
+          "value": 1.4999,
+          "ms": 28.3,
+          "cached": false,
+          "bytes": 302547
+        },
+        {
+          "axis": "z",
+          "value": 8,
+          "ms": 35.7,
+          "cached": false,
+          "bytes": 380099
+        }
+      ],
+      "verification": [
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.008896168321371078
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 634,
+          "cells": 1191,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 5,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 5,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 5,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007516936864703894
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1265,
+          "cells": 2444,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 9,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 9,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 9,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007349818013608456
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 11954,
+          "cells": 23777,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 14,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 14,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 14,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007287797052413225
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 6626,
+          "cells": 12813,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007385952863842249
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 14090,
+          "cells": 27891,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 23,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 23,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 23,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006402020342648029
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2601,
+          "cells": 5117,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 27,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 27,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 27,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.003848213702440262
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2916,
+          "cells": 5751,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 32,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 32,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 32,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.003272967878729105
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2194,
+          "cells": 4315,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 36,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 36,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 36,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007013743743300438
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2211,
+          "cells": 4345,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 41,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006222439929842949
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1812,
+          "cells": 3539,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.008596252650022507
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 604,
+          "cells": 1131,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 4,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 4,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 4,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010240215808153152
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1590,
+          "cells": 3089,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 8,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 8,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 8,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.008950251154601574
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 12559,
+          "cells": 24978,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 12,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 12,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 12,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007374664302915335
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 9722,
+          "cells": 18964,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 16,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 16,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 16,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007291708141565323
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 14576,
+          "cells": 29009,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 21,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 21,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 21,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007173281628638506
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2418,
+          "cells": 4749,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 25,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 25,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 25,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006736828945577145
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1971,
+          "cells": 3852,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 29,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 29,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 29,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006971374619752169
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1639,
+          "cells": 3200,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 33,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 33,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 33,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.005237915553152561
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 1197,
+          "cells": 2308,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 37,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.006769806146621704
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 534,
+          "cells": 982,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000003556739557097899,
+            0.0000507600670971442
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 419,
+          "cells": 795,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 3,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000013581817256635986,
+            0.00028037038282491267
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 608,
+          "cells": 1161,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 7,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000017891075913212262,
+            0.0013300381833687425
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 5142,
+          "cells": 10206,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 10,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000015786572475917637,
+            0.0013095204485580325
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 10813,
+          "cells": 21385,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 14,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000008693606105225626,
+            0.0015539787709712982
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 9088,
+          "cells": 17956,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 17,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            5.252740038486081e-7,
+            0.0013274486409500241
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 4504,
+          "cells": 8826,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 21,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003275953349657357,
+            0.006079846993088722
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 4084,
+          "cells": 8010,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 24,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000031899980967864394,
+            0.00653429888188839
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 3702,
+          "cells": 7210,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 28,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.0000598224469285924,
+            0.006176563911139965
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 2712,
+          "cells": 5234,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010675342753529549
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 22439,
+          "cells": 20294,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "layer:excavation",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.00003094708517892286,
+            0.006506145000457764
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 16878,
+          "cells": 17005,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0.000053964296967023984,
+            0.010217156261205673
+          ],
+          "lutRange": [
+            0.000048743901425041264,
+            0.00555638544642014
+          ],
+          "points": 3259,
+          "cells": 6324,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        }
+      ],
+      "errors": [],
+      "heapAfterSweepMiB": 16.4,
+      "frameRate": {
+        "frames": 120,
+        "seconds": 1.9915999999046325,
+        "fps": 60.25306286691413
+      },
+      "sectionSwitchMedianMs": 32.2,
+      "sectionSwitchMaxMs": 106.3,
+      "verificationPassed": true
+    }
+  ]
+}

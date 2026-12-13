@@ -1,0 +1,133 @@
+[
+  {
+    "run": 1,
+    "engine": "Chrome",
+    "key": "C",
+    "errors": [],
+    "host_free_memory_bytes_before": 7226908672,
+    "host_cpu_busy_percent_before": 16.266794625719772,
+    "version": "161.0.8198.0",
+    "initial_actors": {
+      "section": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0,
+          0.0034516160376369953
+        ],
+        "lutRange": [
+          0.000014384772475750664,
+          0.0014421552172554127
+        ],
+        "points": 13427,
+        "cells": 10253
+      },
+      "layer:exterior": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0,
+          0.014239802025258541
+        ],
+        "lutRange": [
+          0.000014384772475750664,
+          0.0014421552172554127
+        ],
+        "points": 35507,
+        "cells": 21293
+      }
+    },
+    "canvas": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+    },
+    "expected_field": "TotalDisplacement",
+    "expected_association": "point",
+    "initial_field_matches": true,
+    "first_ms": 1431,
+    "pick": {
+      "layer": "Exterior surface",
+      "isSection": false,
+      "position": [
+        822.6301633935788,
+        352.6289655786375,
+        2138.8091312206548
+      ],
+      "sourceCell": 222165,
+      "sourcePoint": 312495,
+      "rows": [
+        {
+          "name": "TotalDisplacement",
+          "label": "Displacement magnitude",
+          "text": "0.001383 m"
+        },
+        {
+          "name": "X_Disp",
+          "label": "X displacement",
+          "text": "-0.001300 m"
+        },
+        {
+          "name": "Y_Disp",
+          "label": "Y displacement",
+          "text": "-3.787e-4 m"
+        },
+        {
+          "name": "Z_Disp",
+          "label": "Z displacement",
+          "text": "-2.822e-4 m"
+        },
+        {
+          "name": "Stress_Max_Principal",
+          "label": "Maximum principal stress (algebraic)",
+          "text": "-0.06519 MPa"
+        },
+        {
+          "name": "Stress_Mid_Principal",
+          "label": "Intermediate principal stress",
+          "text": "-0.2147 MPa"
+        },
+        {
+          "name": "Stress_Min_Principal",
+          "label": "Minimum principal stress (algebraic)",
+          "text": "-0.5038 MPa"
+        },
+        {
+          "name": "Stress_XX",
+          "label": "Normal stress σxx",
+          "text": "-0.1778 MPa"
+        },
+        {
+          "name": "Stress_YY",
+          "label": "Normal stress σyy",
+          "text": "-0.4040 MPa"
+        },
+        {
+          "name": "Stress_ZZ",
+          "label": "Normal stress σzz",
+          "text": "-0.2019 MPa"
+        },
+        {
+          "name": "Material_ID",
+          "label": "Group (constant)",
+          "text": "0"
+        }
+      ]
+    },
+    "legend": "Displacement magnitude (m)\npoint data · P5–P95\n0.001442\n0.001264\n0.001085\n9.067e-4\n7.283e-4\n5.498e-4\n3.713e-4\n1.929e-4\n1.438e-5",
+    "field": "TotalDisplacement",
+    "indexed_stage_range": {
+      "min": 0,
+      "max": 0.014239802025258541,
+      "p5": 0.000014384772475750664,
+      "p95": 0.0014421552186831832
+    },
+    "full_legend": "Displacement magnitude (m)\npoint data · full range\n0.01424\n0.01246\n0.01068\n0.00890\n0.00712\n0.00534\n0.00356\n0.00178\n0",
+    "wall_seconds": 3.275
+  }
+]

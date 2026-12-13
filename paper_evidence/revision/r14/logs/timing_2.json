@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "G:\\成果\\papers\\02\\SimWebView\\paper_evidence\\r14\\run_cases.py",
+    "E",
+    "G",
+    "G_plate",
+    "H",
+    "stages",
+    "--trials",
+    "3",
+    "--tasks",
+    "build",
+    "validate"
+  ],
+  "exit_code": 0,
+  "seconds": 2125.5409962998237
+}

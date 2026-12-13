@@ -1,0 +1,17 @@
+{
+  "command": [
+    "node",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\network.mjs",
+    "F:\\sim2web_r17_measurements",
+    "A",
+    "Edge",
+    "1",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\web\\A_Edge_1"
+  ],
+  "cpu": 9.6,
+  "free": 6780432384,
+  "start": "2026-12-13T14:03:11.302355+00:00",
+  "seconds": 0.7638058000002275,
+  "exit_code": 1,
+  "peak_wset": 78217216
+}

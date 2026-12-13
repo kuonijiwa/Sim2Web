@@ -1,0 +1,88 @@
+{
+  "settings": [
+    {
+      "setting": "description",
+      "before": "",
+      "after": "Conventional slope; exterior and internal views of the same cell-based stress field.  The excavated part is exported as zero-stress zones, whose contact surface is kept as a supplementary layer."
+    },
+    {
+      "setting": "fields.categories[0].label",
+      "before": "Group Slot : Default",
+      "after": "Group (slot Default)"
+    },
+    {
+      "setting": "fields.stress.order",
+      "before": "from_file",
+      "after": "XX,YY,ZZ,XY,XZ,YZ"
+    },
+    {
+      "setting": "fields.stress.sign_convention",
+      "before": "tension positive",
+      "after": "FLAC3D convention: tension positive, compression negative"
+    },
+    {
+      "setting": "geometry.excavation.enabled",
+      "before": false,
+      "after": true
+    },
+    {
+      "setting": "geometry.excavation.strategy",
+      "before": "labels_then_stress",
+      "after": "stress"
+    },
+    {
+      "setting": "input.stages[0].name",
+      "before": "",
+      "after": "exac_23"
+    },
+    {
+      "setting": "solver",
+      "before": "",
+      "after": "FLAC3D"
+    },
+    {
+      "setting": "title",
+      "before": "exac_23",
+      "after": "Case B: FLAC3D slope (exac_23)"
+    },
+    {
+      "setting": "viewer.default_axis",
+      "before": "",
+      "after": "y"
+    },
+    {
+      "setting": "viewer.default_field",
+      "before": "",
+      "after": "Stress_Max_Principal"
+    },
+    {
+      "setting": "viewer.range_mode",
+      "before": "full",
+      "after": "p5_p95"
+    },
+    {
+      "setting": "viewer.subtitle",
+      "before": "",
+      "after": "Slope exterior, excavation contact and sections"
+    }
+  ],
+  "actions": [
+    "Open VTU in inspect",
+    "Save draft",
+    "Set description",
+    "Set fields.categories[0].label",
+    "Set fields.stress.order",
+    "Set fields.stress.sign_convention",
+    "Set geometry.excavation.enabled",
+    "Set geometry.excavation.strategy",
+    "Set input.stages[0].name",
+    "Set solver",
+    "Set title",
+    "Set viewer.default_axis",
+    "Set viewer.default_field",
+    "Set viewer.range_mode",
+    "Set viewer.subtitle",
+    "Run build",
+    "Run full validate"
+  ]
+}

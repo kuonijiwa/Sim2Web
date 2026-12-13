@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "-m",
+    "realdata",
+    "--disable-warnings",
+    "--basetemp=F:\\sim2web_r16_measurements\\pytest_realdata"
+  ],
+  "exit_code": 0,
+  "seconds": 763.6323959999718,
+  "start_utc": "2026-12-08T01:54:52.766814+00:00",
+  "cpu_percent_before": 16.5,
+  "available_bytes_before": 1775931392
+}

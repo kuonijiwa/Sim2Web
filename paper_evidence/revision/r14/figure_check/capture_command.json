@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "node",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\paper_evidence\\r14\\figure_check\\capture.mjs",
+    "F:\\sim2web_r14_measurements\\figures\\states.json",
+    "F:\\sim2web_r14_measurements\\stages\\site",
+    "F:\\sim2web_r14_measurements\\D\\site",
+    "http://127.0.0.1:55569",
+    "F:\\sim2web_r14_measurements\\figures\\captures",
+    "24"
+  ],
+  "seconds": 14.787686999887228,
+  "exit_code": 0
+}

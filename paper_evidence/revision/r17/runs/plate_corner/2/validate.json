@@ -1,0 +1,19 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "validate",
+    "F:\\sim2web_r17_measurements\\plate_corner\\plate.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r17_measurements\\plate_corner\\site",
+    "--out",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\runs\\plate_corner\\2\\validation"
+  ],
+  "cpu": 18.3,
+  "free": 6218788864,
+  "start": "2026-12-13T13:58:03.187274+00:00",
+  "seconds": 2.5364072000002125,
+  "exit_code": 0,
+  "peak_wset": 156426240
+}

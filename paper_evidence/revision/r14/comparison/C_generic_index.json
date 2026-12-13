@@ -1,0 +1,306 @@
+{
+  "schema": "sim2web-index/2",
+  "generator": {
+    "name": "sim2web",
+    "version": "0.2.1"
+  },
+  "title": "Case C: 3DEC discontinuous slope",
+  "description": "Discontinuous (block) slope with a dense retained surface topology.",
+  "solver": "3DEC",
+  "config_sha256": "b2710affb15bfd3f73789fa13ddbf8437cb3d0f360673d4b226fda772fbe1c15",
+  "viewer": {
+    "title": "Case C: 3DEC discontinuous slope",
+    "subtitle": "Exterior surface and sections",
+    "default_field": "TotalDisplacement",
+    "default_axis": "x",
+    "colormap": "jet",
+    "bands": 8,
+    "background": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "range_mode": "full",
+    "length_unit": "m"
+  },
+  "fields": {
+    "TotalDisplacement": {
+      "label": "Displacement magnitude",
+      "unit": "m",
+      "association": "point",
+      "kind": "continuous",
+      "source": "Displacement"
+    },
+    "X_Disp": {
+      "label": "X displacement",
+      "unit": "m",
+      "association": "point",
+      "kind": "continuous",
+      "source": "Displacement"
+    },
+    "Y_Disp": {
+      "label": "Y displacement",
+      "unit": "m",
+      "association": "point",
+      "kind": "continuous",
+      "source": "Displacement"
+    },
+    "Z_Disp": {
+      "label": "Z displacement",
+      "unit": "m",
+      "association": "point",
+      "kind": "continuous",
+      "source": "Displacement"
+    },
+    "Stress_Max_Principal": {
+      "label": "Maximum principal stress (algebraic)",
+      "unit": "MPa",
+      "association": "cell",
+      "kind": "continuous",
+      "source": "Stress",
+      "component_order": "XX,YY,ZZ,XY,XZ,YZ",
+      "sign_convention": "3DEC convention: tension positive, compression negative"
+    },
+    "Stress_Mid_Principal": {
+      "label": "Intermediate principal stress",
+      "unit": "MPa",
+      "association": "cell",
+      "kind": "continuous",
+      "source": "Stress",
+      "component_order": "XX,YY,ZZ,XY,XZ,YZ",
+      "sign_convention": "3DEC convention: tension positive, compression negative"
+    },
+    "Stress_Min_Principal": {
+      "label": "Minimum principal stress (algebraic)",
+      "unit": "MPa",
+      "association": "cell",
+      "kind": "continuous",
+      "source": "Stress",
+      "component_order": "XX,YY,ZZ,XY,XZ,YZ",
+      "sign_convention": "3DEC convention: tension positive, compression negative"
+    },
+    "Stress_XX": {
+      "label": "Normal stress σxx",
+      "unit": "MPa",
+      "association": "cell",
+      "kind": "continuous",
+      "source": "Stress",
+      "component_order": "XX,YY,ZZ,XY,XZ,YZ",
+      "sign_convention": "3DEC convention: tension positive, compression negative"
+    },
+    "Stress_YY": {
+      "label": "Normal stress σyy",
+      "unit": "MPa",
+      "association": "cell",
+      "kind": "continuous",
+      "source": "Stress",
+      "component_order": "XX,YY,ZZ,XY,XZ,YZ",
+      "sign_convention": "3DEC convention: tension positive, compression negative"
+    },
+    "Stress_ZZ": {
+      "label": "Normal stress σzz",
+      "unit": "MPa",
+      "association": "cell",
+      "kind": "continuous",
+      "source": "Stress",
+      "component_order": "XX,YY,ZZ,XY,XZ,YZ",
+      "sign_convention": "3DEC convention: tension positive, compression negative"
+    },
+    "Material_ID": {
+      "label": "Group (constant)",
+      "unit": "",
+      "association": "cell",
+      "kind": "categorical",
+      "source": "",
+      "categories": [
+        {
+          "code": 0,
+          "value": "0",
+          "label": "0"
+        }
+      ]
+    }
+  },
+  "ranges": {
+    "TotalDisplacement": {
+      "min": 0.0,
+      "max": 0.016519756987690926
+    },
+    "X_Disp": {
+      "min": -0.009245334193110466,
+      "max": 0.008882066234946251
+    },
+    "Y_Disp": {
+      "min": -0.01322552002966404,
+      "max": 0.005903308745473623
+    },
+    "Z_Disp": {
+      "min": -0.013594002462923527,
+      "max": 0.010892420075833797
+    },
+    "Stress_Max_Principal": {
+      "min": -68.1043472290039,
+      "max": 8.636083602905273
+    },
+    "Stress_Mid_Principal": {
+      "min": -117.84452819824219,
+      "max": 1.60605788230896
+    },
+    "Stress_Min_Principal": {
+      "min": -211.25340270996094,
+      "max": 0.5129144191741943
+    },
+    "Stress_XX": {
+      "min": -99.72256469726562,
+      "max": 8.134892463684082
+    },
+    "Stress_YY": {
+      "min": -126.36591339111328,
+      "max": 4.135299205780029
+    },
+    "Stress_ZZ": {
+      "min": -179.0667266845703,
+      "max": 2.612230062484741
+    },
+    "Material_ID": {
+      "min": 0.0,
+      "max": 0.0
+    }
+  },
+  "stages": [
+    {
+      "id": "slopemodel",
+      "label": "slopemodel",
+      "source": {
+        "file": "slopemodel.vtu",
+        "sha256": "8b5302c4113a398b97b88a782a3d4e0f410bcdf1f43f70e42cef8f7afff4ef45",
+        "bytes": 97224531,
+        "points": 599508,
+        "cells": 495965
+      },
+      "void": {
+        "method": "stress (no label matched)",
+        "cells": 0
+      },
+      "mesh_regions": 70021,
+      "internal_faces": "keep",
+      "stress_component_order": {
+        "order": "XX,YY,ZZ,XY,XZ,YZ",
+        "source": "configuration, matches file"
+      },
+      "layers": [
+        {
+          "id": "exterior",
+          "label": "Exterior surface",
+          "kind": "exterior",
+          "role": "primary",
+          "file": "model_cache/slopemodel/exterior_surface.vtp",
+          "bytes": 56682877,
+          "sha256": "edba2ff6113dd94552fc6d66afea16d5aae0452dedd9ab32db5342f0591d6b6c",
+          "points": 598568,
+          "cells": 917062,
+          "point_arrays": [
+            "Source_Point_ID",
+            "Stress_Max_Principal_DisplayOnly",
+            "Stress_Mid_Principal_DisplayOnly",
+            "Stress_Min_Principal_DisplayOnly",
+            "Stress_XX_DisplayOnly",
+            "Stress_YY_DisplayOnly",
+            "Stress_ZZ_DisplayOnly",
+            "TotalDisplacement",
+            "X_Disp",
+            "Y_Disp",
+            "Z_Disp"
+          ],
+          "cell_arrays": [
+            "Material_ID",
+            "Source_Cell_ID",
+            "Stress_Max_Principal",
+            "Stress_Mid_Principal",
+            "Stress_Min_Principal",
+            "Stress_XX",
+            "Stress_YY",
+            "Stress_ZZ"
+          ]
+        }
+      ],
+      "sections": {},
+      "section_rules": {
+        "placement": "interior",
+        "spacing": 10.0,
+        "displacement_magnitude": "vector_norm",
+        "preserve_discontinuities": true,
+        "point_stress_principal": null,
+        "display_averaging": "per_group"
+      },
+      "fields": {
+        "TotalDisplacement": {
+          "min": 0.0,
+          "max": 0.016519756987690926,
+          "p5": 3.288681618869305e-05,
+          "p95": 0.0019672862254083157
+        },
+        "X_Disp": {
+          "min": -0.009245334193110466,
+          "max": 0.008882066234946251,
+          "p5": -0.0009301918325945735,
+          "p95": 0.00046043633628869437
+        },
+        "Y_Disp": {
+          "min": -0.01322552002966404,
+          "max": 0.005903308745473623,
+          "p5": -0.00030030521884327754,
+          "p95": 0.00035838826443068683
+        },
+        "Z_Disp": {
+          "min": -0.013594002462923527,
+          "max": 0.010892420075833797,
+          "p5": -0.0005400356603786349,
+          "p95": 0.0011241924948990345
+        },
+        "Stress_Max_Principal": {
+          "min": -68.1043472290039,
+          "max": 8.636083602905273,
+          "p5": -3.626267910003662,
+          "p95": 0.009989859582856296
+        },
+        "Stress_Mid_Principal": {
+          "min": -117.84452819824219,
+          "max": 1.60605788230896,
+          "p5": -9.02752742767334,
+          "p95": -0.08512988686561584
+        },
+        "Stress_Min_Principal": {
+          "min": -211.25340270996094,
+          "max": 0.5129144191741943,
+          "p5": -10.003868675231933,
+          "p95": -0.2957269862294199
+        },
+        "Stress_XX": {
+          "min": -99.72256469726562,
+          "max": 8.134892463684082,
+          "p5": -4.859527587890625,
+          "p95": -0.032723765820264816
+        },
+        "Stress_YY": {
+          "min": -126.36591339111328,
+          "max": 4.135299205780029,
+          "p5": -9.754584312438965,
+          "p95": -0.07287409901618958
+        },
+        "Stress_ZZ": {
+          "min": -179.0667266845703,
+          "max": 2.612230062484741,
+          "p5": -8.350303649902344,
+          "p95": -0.14313526600599305
+        },
+        "Material_ID": {
+          "min": 0.0,
+          "max": 0.0,
+          "p5": 0.0,
+          "p95": 0.0
+        }
+      }
+    }
+  ]
+}

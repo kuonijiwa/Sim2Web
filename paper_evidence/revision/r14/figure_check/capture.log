@@ -1,0 +1,23 @@
+pit.png TotalDisplacement turbo 8 [ 0.000048743901425041264, 0.005556385451927781 ] {
+  'layer:exterior': { opacity: 0.2, color: '#D9D9D9', cells: 1405 },
+  'layer:excavation': { opacity: 1, color: 'turbo', cells: 17005 }
+} undefined
+case_A.png Stress_Min_Principal turbo 8 [ -8.703127908706664, -4.034004282951356 ] {
+  section: { opacity: 1, color: 'turbo', cells: 7668 },
+  'layer:excavation': { opacity: 1, color: 'turbo', cells: 49677 }
+} undefined
+case_B.png Stress_Max_Principal turbo 8 [ -1990911.875, 20460.052734375 ] {
+  'layer:excavation': { opacity: 1, color: 'turbo', cells: 11131 },
+  section: { opacity: 1, color: 'turbo', cells: 5268 },
+  'layer:exterior': { opacity: 0.2, color: '#D9D9D9', cells: 38789 }
+} undefined
+case_C.png TotalDisplacement turbo 8 [ 0.000014413180224437383, 0.001442595908883959 ] { 'layer:exterior': { opacity: 1, color: 'turbo', cells: 22399 } } undefined
+case_D.png Y_Disp turbo 8 [ -0.001640252361539751, 0.0014992905315011822 ] {
+  'layer:excavation': { opacity: 1, color: 'turbo', cells: 17005 },
+  'layer:exterior': { opacity: 0.2, color: '#D9D9D9', cells: 1405 }
+} undefined
+case_E.png Stress_Min_Principal turbo 8 [ -2068770.025, -279622.5656250001 ] { 'layer:exterior': { opacity: 1, color: 'turbo', cells: 7920 } } undefined
+case_F.png TotalDisplacement turbo 8 [ 0.00012084762420272456, 0.004404351115226746 ] {
+  'layer:exterior': { opacity: 0.2, color: '#D9D9D9', cells: 20233 },
+  section: { opacity: 1, color: 'turbo', cells: 19897 }
+} undefined

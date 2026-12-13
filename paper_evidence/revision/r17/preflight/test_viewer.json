@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Program Files\\nodejs\\npm.cmd",
+    "run",
+    "test:viewer"
+  ],
+  "cpu": 10.7,
+  "free": 7378194432,
+  "start": "2026-12-13T13:40:14.214332+00:00",
+  "seconds": 1.3914440999997169,
+  "exit_code": 0,
+  "peak_wset": 10067968
+}

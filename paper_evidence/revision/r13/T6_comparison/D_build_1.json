@@ -1,0 +1,18 @@
+{
+  "case": "D",
+  "trial": 1,
+  "host_cpu_busy_percent_before": 16.40625,
+  "host_free_physical_MiB_before": 5938.78125,
+  "action": "build",
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "F:\\sim2web_r13_measurements\\t6\\D\\sim2web.yaml"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 54.75370440003462,
+  "stdout_tail": "[EXC12_dis] 332510 points, 548417 cells\n[EXC12_dis] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)\n[EXC12_dis] void cells: 0 (removed_zones (no void cells in the export))\n[EXC12_dis] connected mesh regions (blocks): 5\n[EXC12_dis] internal faces: auto -> drop\n[EXC12_dis] interface faces removed from the excavation surface: 85215\n[EXC12_dis] internal block-contact faces removed from the exterior: 89901\n[EXC12_dis] layers: ['exterior', 'excavation'], sections: 112\nIndex written to F:\\sim2web_r13_measurements\\t6\\D\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r13_measurements\\t6\\D\\site\n",
+  "stderr_tail": ""
+}

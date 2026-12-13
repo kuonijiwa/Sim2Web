@@ -1,0 +1,11 @@
+{
+  "command": [
+    "node",
+    "--test",
+    "workbench/tests/model.test.js"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 0.2507593999616802,
+  "realdata": null,
+  "release_candidate": "de3c9f13c898ea93e57cbfbc68a226ed7ece3078"
+}

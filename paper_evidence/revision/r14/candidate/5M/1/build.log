@@ -1,0 +1,9 @@
+[final] 5087934 points, 4999700 cells
+[final] stress order XX,YY,ZZ,XY,YZ,XZ (file ComponentName attributes)
+[final] stress unit MPa: consistent, equivalent unit weight 20 kN/m3
+[final] void cells: 99416 (field:void)
+[final] connected mesh regions (blocks): 1
+[final] internal faces: auto -> keep
+[final] layers: ['exterior', 'excavation'], sections: 9
+Index written to F:\sim2web_r14_measurements\5M\site\model_cache\index.json
+Package: F:\sim2web_r14_measurements\5M\site

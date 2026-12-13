@@ -1,0 +1,19 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "pip",
+    "install",
+    "--no-deps",
+    "--upgrade",
+    "--target",
+    "F:\\sim2web_r17_measurements\\package-2zbeeyqn\\installed",
+    "F:\\sim2web_r17_measurements\\candidate\\sim2web-0.2.2-py3-none-any.whl"
+  ],
+  "cpu": 6.6,
+  "free": 7003459584,
+  "start": "2026-12-13T14:16:22.611281+00:00",
+  "seconds": 1.3195943000000625,
+  "exit_code": 0,
+  "peak_wset": 61317120
+}

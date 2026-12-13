@@ -1,0 +1,19 @@
+{
+  "case": "E",
+  "fields": [
+    "MaterialIDs"
+  ],
+  "tokens": [
+    "null",
+    "excavated"
+  ],
+  "matched": [],
+  "cells": 15360,
+  "label_count": 0,
+  "group_values": {
+    "MaterialIDs": [
+      "0",
+      "1"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "pytest",
+    "-q"
+  ],
+  "cpu": 18.6,
+  "free": 7204675584,
+  "start": "2026-12-13T13:40:29.700119+00:00",
+  "seconds": 19.55802820000008,
+  "exit_code": 1,
+  "peak_wset": 220262400
+}

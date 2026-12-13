@@ -1,0 +1,12 @@
+Processing f:\sim2web_r17_measurements\package-2zbeeyqn
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: sim2web
+  Building wheel for sim2web (pyproject.toml): started
+  Building wheel for sim2web (pyproject.toml): finished with status 'done'
+  Created wheel for sim2web: filename=sim2web-0.2.2-py3-none-any.whl size=493763 sha256=81bb199140cd91fe6072c0154b22dfabe5ab69f1fb78fab254e78339a97c4dc5
+  Stored in directory: c:\users\yjche\appdata\local\pip\cache\wheels\b1\5f\ca\f235e805772019f235dafe4ecf1b9840533c9f686f3d3dbd7e
+Successfully built sim2web
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: C:\Users\yjche\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe -m pip install --upgrade pip

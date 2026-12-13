@@ -1,0 +1,121 @@
+[
+  {
+    "run": 1,
+    "engine": "Chrome",
+    "key": "A_retry1",
+    "errors": [],
+    "host_free_memory_bytes_before": 5765005312,
+    "host_cpu_busy_percent_before": 8.7809585075587,
+    "version": "161.0.8198.0",
+    "initial_actors": {
+      "section": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0,
+          0.016923075541853905
+        ],
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "points": 9178,
+        "cells": 10213
+      },
+      "layer:excavation": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0.00005127207259647548,
+          0.01697235181927681
+        ],
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "points": 49065,
+        "cells": 49677
+      }
+    },
+    "canvas": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+    },
+    "expected_field": "TotalDisplacement",
+    "expected_association": "point",
+    "initial_field_matches": true,
+    "first_ms": 1116,
+    "switches": [
+      {
+        "axis": "x",
+        "k": 0,
+        "ms": 30.59999990463257,
+        "cached": false
+      },
+      {
+        "axis": "x",
+        "k": 38,
+        "ms": 57.299999952316284,
+        "cached": false
+      },
+      {
+        "axis": "x",
+        "k": 75,
+        "ms": 36,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 0,
+        "ms": 36,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 18,
+        "ms": 71.10000014305115,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 36,
+        "ms": 30.90000009536743,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 0,
+        "ms": 31.899999856948853,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 9,
+        "ms": 209.79999995231628,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 18,
+        "ms": 27.700000047683716,
+        "cached": false
+      }
+    ],
+    "sampled_peak_js_heap_bytes": 147998347,
+    "process_memory": {
+      "sampled_peak_sum_working_sets_bytes": 799711232,
+      "sampled_peak_sum_private_bytes": 534245376,
+      "max_processes": 8,
+      "samples": 10,
+      "unreadable_process_samples": 0,
+      "min_interval_s": 0.2
+    },
+    "wall_seconds": 2.328
+  }
+]

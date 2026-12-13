@@ -1,0 +1,17 @@
+{
+  "command": [
+    "F:\\SIMULIA\\EstProducts\\2020\\win_b64\\code\\bin\\ABQLauncher.exe",
+    "python",
+    "F:\\sim2web_r16\\tools\\abaqus_odb_to_vtu.py",
+    "F:\\SIMULIA\\EstProducts\\2020\\win_b64\\Durability_resources\\data\\Abaqus\\abaqus_plate_single_R2020.odb",
+    "F:\\sim2web_r17_measurements\\plate_subdivide\\plate.vtu",
+    "--quadratic",
+    "subdivide"
+  ],
+  "cpu": 7.0,
+  "free": 7351197696,
+  "start": "2026-12-13T13:40:11.841818+00:00",
+  "seconds": 1.3183151000002908,
+  "exit_code": 0,
+  "peak_wset": 5885952
+}

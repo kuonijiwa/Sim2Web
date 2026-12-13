@@ -1,0 +1,11 @@
+{
+  "wall_seconds": 8.6816263,
+  "command": [
+    "F:/SIMULIA/EstProducts/2020/win_b64/code/bin/ABQLauncher.exe",
+    "python",
+    "F:\\sim2web_r13_measurements\\odb_connectivity.py",
+    "F:/SIMULIA/EstProducts/2020/win_b64/Durability_resources/data/Abaqus/crankshaft_TCD_nodal_averaged_R2020.odb",
+    "F:/sim2web_r13_measurements/crankshaft_odb.npz"
+  ],
+  "exit_code": 0
+}

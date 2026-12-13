@@ -1,0 +1,10 @@
+[kala_final] 442373 points, 393228 cells
+[kala_final] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)
+[kala_final] stress unit MPa: consistent, equivalent unit weight 10.889 kN/m3
+[kala_final] void cells: 0 (disabled)
+[kala_final] connected mesh regions (blocks): 47384
+[kala_final] internal block-contact faces removed from the exterior: 672938
+[kala_final] layers: ['exterior'], sections: 150
+Index written to F:\sim2web_r17_measurements\F\site\model_cache\index.json
+Package: F:\sim2web_r17_measurements\F\site
+R17_TIMINGS {"read": 1.4944596000000274, "surface": 0.7627594999999019, "contacts": 44.175645599999825, "vtp": 34.34159510000154, "cut": 10.359338400003253, "index": 0.001966700000139099, "other": 9.121229699995183}

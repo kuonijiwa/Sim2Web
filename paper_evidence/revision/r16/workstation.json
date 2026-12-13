@@ -1,0 +1,28 @@
+{
+  "os": "Microsoft Windows 11 家庭版 中文版",
+  "build": "10.0.26300",
+  "memory_bytes": 16919121920,
+  "cpu": [
+    {
+      "Name": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+      "NumberOfCores": 6,
+      "NumberOfLogicalProcessors": 12
+    }
+  ],
+  "gpu": [
+    {
+      "Name": "OrayIddDriver Device",
+      "DriverVersion": "17.50.19.949"
+    },
+    {
+      "Name": "Intel(R) UHD Graphics",
+      "DriverVersion": "31.0.101.2134"
+    },
+    {
+      "Name": "NVIDIA Quadro P620",
+      "DriverVersion": "32.0.15.7391"
+    }
+  ],
+  "browser": "161.0.8198.0",
+  "time": "2026-12-08T10:58:56.8537664+09:00"
+}

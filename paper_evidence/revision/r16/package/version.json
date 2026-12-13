@@ -1,0 +1,12 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-c",
+    "import sim2web;print(sim2web.__file__,sim2web.__version__);assert sim2web.__version__=='0.2.2'"
+  ],
+  "exit_code": 0,
+  "seconds": 0.038239500019699335,
+  "start_utc": "2026-12-08T02:07:56.281430+00:00",
+  "cpu_percent_before": 19.6,
+  "available_bytes_before": 5647630336
+}

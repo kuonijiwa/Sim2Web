@@ -1,0 +1,10 @@
+{
+  "command": [
+    "C:\\Users\\yjche/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-m",
+    "pytest",
+    "-q"
+  ],
+  "exit_code": 0,
+  "seconds": 22.0784009
+}

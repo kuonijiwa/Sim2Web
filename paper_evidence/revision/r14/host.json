@@ -1,0 +1,35 @@
+{
+  "time": "2026-12-07T22:20:09.7427771+09:00",
+  "os": {
+    "Caption": "Microsoft Windows 11 家庭版 中文版",
+    "Version": "10.0.26300",
+    "BuildNumber": "26300",
+    "OSArchitecture": "64 位",
+    "TotalVisibleMemorySize": 16522580
+  },
+  "cpu": {
+    "Name": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "NumberOfCores": 6,
+    "NumberOfLogicalProcessors": 12
+  },
+  "gpu": [
+    {
+      "Name": "OrayIddDriver Device",
+      "DriverVersion": "17.50.19.949",
+      "AdapterRAM": null
+    },
+    {
+      "Name": "Intel(R) UHD Graphics",
+      "DriverVersion": "31.0.101.2134",
+      "AdapterRAM": 1073741824
+    },
+    {
+      "Name": "NVIDIA Quadro P620",
+      "DriverVersion": "32.0.15.7391",
+      "AdapterRAM": 4293918720
+    }
+  ],
+  "chrome": "161.0.8198.0",
+  "wheel": "BFD084EC7CA224FA99939C6BC4E26A2DEF999454E2A61AF46246DAD7086F4A17",
+  "notes": "Each formal process records its start UTC, available physical memory, CPU utilization, elapsed wall time and exit code. GPT remained open by agreement."
+}

@@ -1,0 +1,22 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "validate",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\examples\\flac3d_cavern_iv2\\sim2web.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\A\\site",
+    "--out",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\paper_evidence\\r14\\timings\\A\\2\\sample",
+    "--sections",
+    "10"
+  ],
+  "exit_code": 0,
+  "seconds": 14.273408599896356,
+  "version": "0.2.1",
+  "runtime_package": "F:\\sim2web_r14_measurements\\release\\install\\sim2web\\__init__.py",
+  "start_utc": "2026-12-07T15:01:13.963400+00:00",
+  "cpu_busy_percent_before": 5.4,
+  "available_ram_bytes_before": 5200449536
+}

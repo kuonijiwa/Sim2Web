@@ -1,0 +1,50 @@
+{
+  "Chrome": {
+    "minimum": {
+      "expected": -43.577579498291016,
+      "source": 834882,
+      "location": "/model_cache/IV-2/excavation_surface.vtp",
+      "value_ok": true,
+      "owner_ok": true
+    },
+    "maximum": {
+      "expected": 0.016923075541853905,
+      "source": 73080,
+      "location": "/model_cache/IV-2/sections/slice_x_63.vtp",
+      "value_ok": true,
+      "owner_ok": true
+    }
+  },
+  "Edge": {
+    "minimum": {
+      "expected": -43.577579498291016,
+      "source": 834882,
+      "location": "/model_cache/IV-2/excavation_surface.vtp",
+      "value_ok": true,
+      "owner_ok": true
+    },
+    "maximum": {
+      "expected": 0.016923075541853905,
+      "source": 73080,
+      "location": "/model_cache/IV-2/sections/slice_x_63.vtp",
+      "value_ok": true,
+      "owner_ok": true
+    }
+  },
+  "Firefox": {
+    "minimum": {
+      "expected": -43.577579498291016,
+      "source": 834882,
+      "location": "/model_cache/IV-2/excavation_surface.vtp",
+      "value_ok": true,
+      "owner_ok": true
+    },
+    "maximum": {
+      "expected": 0.016923075541853905,
+      "source": 73080,
+      "location": "/model_cache/IV-2/sections/slice_x_63.vtp",
+      "value_ok": true,
+      "owner_ok": true
+    }
+  }
+}

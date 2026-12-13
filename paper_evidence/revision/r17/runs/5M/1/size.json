@@ -1,0 +1,83 @@
+{
+  "generator": {
+    "name": "sim2web",
+    "version": "0.2.2"
+  },
+  "source": {
+    "file": "grid.vtu",
+    "sha256": "607121c00164ecaf59663a7135d10ddb1f6ac2dc2c6510db82a2d398d68c039b",
+    "bytes": 493148150,
+    "points": 5087934,
+    "cells": 4999700
+  },
+  "layers": [
+    {
+      "id": "exterior",
+      "label": "Exterior surface",
+      "kind": "exterior",
+      "role": "primary",
+      "file": "model_cache/final/exterior_surface.vtp",
+      "bytes": 6111076,
+      "sha256": "c342adf20eb484092facb63da79cdb60e8067b5a64da3619fa90715023be37be",
+      "points": 187138,
+      "cells": 187136,
+      "point_arrays": [
+        "Source_Point_ID",
+        "Stress_Max_Principal_DisplayOnly",
+        "Stress_Mid_Principal_DisplayOnly",
+        "Stress_Min_Principal_DisplayOnly",
+        "Stress_XX_DisplayOnly",
+        "Stress_YY_DisplayOnly",
+        "Stress_ZZ_DisplayOnly",
+        "TotalDisplacement",
+        "X_Disp",
+        "Y_Disp",
+        "Z_Disp"
+      ],
+      "cell_arrays": [
+        "Source_Cell_ID",
+        "Stress_Max_Principal",
+        "Stress_Mid_Principal",
+        "Stress_Min_Principal",
+        "Stress_XX",
+        "Stress_YY",
+        "Stress_ZZ"
+      ]
+    },
+    {
+      "id": "excavation",
+      "label": "Excavation surface",
+      "kind": "excavation",
+      "role": "supplementary",
+      "file": "model_cache/final/excavation_surface.vtp",
+      "bytes": 455300,
+      "sha256": "46f05a9dabb249fe85094647be11ef375047f9da57bc9c4368c88d47061eda50",
+      "points": 13065,
+      "cells": 12992,
+      "point_arrays": [
+        "Source_Point_ID",
+        "Stress_Max_Principal_DisplayOnly",
+        "Stress_Mid_Principal_DisplayOnly",
+        "Stress_Min_Principal_DisplayOnly",
+        "Stress_XX_DisplayOnly",
+        "Stress_YY_DisplayOnly",
+        "Stress_ZZ_DisplayOnly",
+        "TotalDisplacement",
+        "X_Disp",
+        "Y_Disp",
+        "Z_Disp"
+      ],
+      "cell_arrays": [
+        "Source_Cell_ID",
+        "Stress_Max_Principal",
+        "Stress_Mid_Principal",
+        "Stress_Min_Principal",
+        "Stress_XX",
+        "Stress_YY",
+        "Stress_ZZ"
+      ]
+    }
+  ],
+  "sections": 9,
+  "bytes": 14841474
+}

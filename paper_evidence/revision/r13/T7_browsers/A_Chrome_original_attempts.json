@@ -1,0 +1,259 @@
+[
+  {
+    "run": 1,
+    "engine": "Chrome",
+    "key": "A",
+    "errors": [],
+    "host_free_memory_bytes_before": 5765156864,
+    "host_cpu_busy_percent_before": 15.61119293078056,
+    "version": "161.0.8198.0",
+    "initial_actors": {
+      "section": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0,
+          0.016923075541853905
+        ],
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "points": 9178,
+        "cells": 10213
+      },
+      "layer:excavation": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "points": 49065,
+        "cells": 49677
+      }
+    },
+    "canvas": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+    },
+    "expected_field": "TotalDisplacement",
+    "expected_association": "point",
+    "initial_field_matches": true,
+    "first_ms": 1562.5,
+    "switches": [
+      {
+        "axis": "x",
+        "k": 0,
+        "ms": 28.200000047683716,
+        "cached": false
+      },
+      {
+        "axis": "x",
+        "k": 38,
+        "ms": 64.09999990463257,
+        "cached": false
+      },
+      {
+        "axis": "x",
+        "k": 75,
+        "ms": 27.200000047683716,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 0,
+        "ms": 29.200000047683716,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 18,
+        "ms": 76.79999995231628,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 36,
+        "ms": 34.5,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 0,
+        "ms": 30.5,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 9,
+        "ms": 222.90000009536743,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 18,
+        "ms": 38.09999990463257,
+        "cached": false
+      }
+    ],
+    "sampled_peak_js_heap_bytes": 137374810,
+    "process_memory": {
+      "sampled_peak_sum_working_sets_bytes": 781529088,
+      "sampled_peak_sum_private_bytes": 503205888,
+      "max_processes": 9,
+      "samples": 15,
+      "unreadable_process_samples": 0,
+      "min_interval_s": 0.2
+    },
+    "wall_seconds": 3.518
+  },
+  {
+    "run": 2,
+    "engine": "Chrome",
+    "key": "A",
+    "errors": [],
+    "host_free_memory_bytes_before": 5723918336,
+    "host_cpu_busy_percent_before": 15.59372915276851,
+    "version": "161.0.8198.0",
+    "initial_actors": {
+      "section": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          0,
+          0.016923075541853905
+        ],
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "points": 9178,
+        "cells": 10213
+      },
+      "layer:excavation": {
+        "scalarVisibility": true,
+        "array": "TotalDisplacement",
+        "association": "point",
+        "arrayFound": true,
+        "dataRange": [
+          5.127207259647548e-05,
+          0.01697235181927681
+        ],
+        "lutRange": [
+          0,
+          0.01697235180230446
+        ],
+        "points": 49065,
+        "cells": 49677
+      }
+    },
+    "canvas": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 800
+    },
+    "expected_field": "TotalDisplacement",
+    "expected_association": "point",
+    "initial_field_matches": true,
+    "first_ms": 1234.2000000476837,
+    "switches": [
+      {
+        "axis": "x",
+        "k": 0,
+        "ms": 29.199999809265137,
+        "cached": false
+      },
+      {
+        "axis": "x",
+        "k": 38,
+        "ms": 57.90000009536743,
+        "cached": false
+      },
+      {
+        "axis": "x",
+        "k": 75,
+        "ms": 35.39999985694885,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 0,
+        "ms": 29.299999952316284,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 18,
+        "ms": 76.29999995231628,
+        "cached": false
+      },
+      {
+        "axis": "y",
+        "k": 36,
+        "ms": 33.90000009536743,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 0,
+        "ms": 30.700000047683716,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 9,
+        "ms": 235.90000009536743,
+        "cached": false
+      },
+      {
+        "axis": "z",
+        "k": 18,
+        "ms": 24.899999856948853,
+        "cached": false
+      }
+    ],
+    "sampled_peak_js_heap_bytes": 136644260,
+    "process_memory": {
+      "sampled_peak_sum_working_sets_bytes": 775020544,
+      "sampled_peak_sum_private_bytes": 514719744,
+      "max_processes": 8,
+      "samples": 10,
+      "unreadable_process_samples": 0,
+      "min_interval_s": 0.2
+    },
+    "wall_seconds": 2.502
+  },
+  {
+    "run": 3,
+    "engine": "Chrome",
+    "key": "A",
+    "errors": [],
+    "host_free_memory_bytes_before": 5689204736,
+    "host_cpu_busy_percent_before": 12.877686217482632,
+    "version": "161.0.8198.0",
+    "error": "Error: browser.newPage: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:/Program Files/Google/Chrome/Application/chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=ImprovedCookieControls,LazyFrameLoading,GlobalMediaControls,DestroyProfileOnBrowserClose,MediaRouter,DialMediaRouteProvider,AcceptCHFrame,AutoExpandDetailsElement,CertificateTransparencyComponentUpdater,AvoidUnnecessaryBeforeUnloadCheckSync,Translate,HttpsUpgrades,PaintHolding,ThirdPartyStoragePartitioning,LensOverlay,PlzDedicatedWorker --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --enable-automation --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --enable-unsafe-swiftshader --ignore-gpu-blocklist --enable-precise-memory-info --user-data-dir=C:\\Users\\yjche\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-cLdVQk --remote-debugging-pipe --no-startup-window\n<launched> pid=26952",
+    "process_memory": {
+      "sampled_peak_sum_working_sets_bytes": 173154304,
+      "sampled_peak_sum_private_bytes": 62590976,
+      "max_processes": 5,
+      "samples": 2,
+      "unreadable_process_samples": 0,
+      "min_interval_s": 0.2
+    },
+    "wall_seconds": 0.479
+  }
+]

@@ -1,0 +1,99 @@
+[IV-2] 764381 points, 1211385 cells
+[IV-2] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[IV-2] void cells: 227947 (stress)
+[IV-2] connected mesh regions (blocks): 1
+[IV-2] internal faces: auto -> keep
+[IV-2] layers: ['excavation'], sections: 132
+Index written to F:\sim2web_r13_measurements\serialization\A\model_cache\index.json
+[exac_23] 316929 points, 613688 cells
+[exac_23] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[exac_23] void cells: 147468 (stress)
+[exac_23] connected mesh regions (blocks): 1
+[exac_23] internal faces: auto -> keep
+[exac_23] layers: ['exterior', 'excavation'], sections: 154
+Index written to F:\sim2web_r13_measurements\serialization\B\model_cache\index.json
+[slopemodel] 599508 points, 495965 cells
+[slopemodel] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[slopemodel] void cells: 0 (stress (no label matched))
+[slopemodel] connected mesh regions (blocks): 70021
+[slopemodel] internal block-contact faces removed from the exterior: 895769
+[slopemodel] layers: ['exterior'], sections: 151
+Index written to F:\sim2web_r13_measurements\serialization\C\model_cache\index.json
+[EXC12_dis] 332510 points, 548417 cells
+[EXC12_dis] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)
+[EXC12_dis] void cells: 0 (removed_zones (no void cells in the export))
+[EXC12_dis] connected mesh regions (blocks): 5
+[EXC12_dis] internal faces: auto -> drop
+[EXC12_dis] interface faces removed from the excavation surface: 85215
+[EXC12_dis] internal block-contact faces removed from the exterior: 89901
+[EXC12_dis] layers: ['exterior', 'excavation'], sections: 112
+Index written to F:\sim2web_r13_measurements\serialization\D\model_cache\index.json
+[gravity] 17493 points, 15360 cells
+[gravity] stress order XX,YY,ZZ,XY,YZ,XZ (configuration (file names no components))
+[gravity] void cells: 0 (disabled)
+[gravity] connected mesh regions (blocks): 1
+[gravity] internal faces: auto -> keep
+[gravity] layers: ['exterior'], sections: 30
+Index written to F:\sim2web_r13_measurements\serialization\E\model_cache\index.json
+[kala_final] 442373 points, 393228 cells
+[kala_final] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)
+[kala_final] void cells: 0 (disabled)
+[kala_final] connected mesh regions (blocks): 47384
+[kala_final] internal block-contact faces removed from the exterior: 673628
+[kala_final] layers: ['exterior'], sections: 150
+Index written to F:\sim2web_r13_measurements\serialization\F\model_cache\index.json
+[Step_1] 138490 points, 88226 cells
+[Step_1] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)
+[Step_1] void cells: 0 (disabled)
+[Step_1] layers: ['exterior'], sections: 54
+Index written to F:\sim2web_r13_measurements\serialization\G\model_cache\index.json
+[final_t2] 16 points, 7 cells
+[final_t2] stress order XX,YY,ZZ,XY,YZ,ZX (file ComponentName attributes)
+[final_t2] void cells: 0 (disabled)
+[final_t2] layers: ['exterior'], sections: 12
+Index written to F:\sim2web_r13_measurements\serialization\H\model_cache\index.json
+[Step_1] 6788 points, 925 cells
+[Step_1] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)
+[Step_1] void cells: 0 (disabled)
+[Step_1] layers: ['exterior'], sections: 52
+Index written to F:\sim2web_r13_measurements\serialization\G_plate\model_cache\index.json
+[I-1] 764381 points, 1211385 cells
+[I-1] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[I-1] void cells: 49229 (stress)
+[I-1] connected mesh regions (blocks): 1
+[I-1] internal faces: auto -> keep
+[I-1] layers: ['excavation'], sections: 133
+Index written to F:\sim2web_r13_measurements\serialization\A_I-1\model_cache\index.json
+A_I-1 {'source': 'I-1.vtu', 'sha256': 'bd50ef42bdca1453daa52cf41ac79bf8c7481be02dfe6cd120943f0c202857e8', 'coordinates': 'float64', 'displacement': 'float64', 'stress': 'float64', 'order': ['XX', 'YY', 'ZZ', 'XY', 'XZ', 'YZ'], 'names': ['XX', 'YY', 'ZZ', 'XY', 'XZ', 'YZ'], 'method': 'configuration, matches file', 'stress_association': 'cell'}
+[I-3] 764381 points, 1211385 cells
+[I-3] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[I-3] void cells: 84723 (stress)
+[I-3] connected mesh regions (blocks): 1
+[I-3] internal faces: auto -> keep
+[I-3] layers: ['excavation'], sections: 133
+Index written to F:\sim2web_r13_measurements\serialization\A_I-3\model_cache\index.json
+A_I-3 {'source': 'I-3.vtu', 'sha256': '9a6801e80a1e12394fc804df9ce9db94f68a59b78338f3c87f9fe8202f4e5641', 'coordinates': 'float64', 'displacement': 'float64', 'stress': 'float64', 'order': ['XX', 'YY', 'ZZ', 'XY', 'XZ', 'YZ'], 'names': ['XX', 'YY', 'ZZ', 'XY', 'XZ', 'YZ'], 'method': 'configuration, matches file', 'stress_association': 'cell'}
+[II-2] 764381 points, 1211385 cells
+[II-2] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[II-2] void cells: 113208 (stress)
+[II-2] connected mesh regions (blocks): 1
+[II-2] internal faces: auto -> keep
+[II-2] layers: ['excavation'], sections: 133
+Index written to F:\sim2web_r13_measurements\serialization\A_II-2\model_cache\index.json
+A_II-2 {'source': 'II-2.vtu', 'sha256': 'd00f7728ab9414f77bdc6e3fc4a7506ccff7d27da28bccb0db7d7b0101bf8079', 'coordinates': 'float64', 'displacement': 'float64', 'stress': 'float64', 'order': ['XX', 'YY', 'ZZ', 'XY', 'XZ', 'YZ'], 'names': ['XX', 'YY', 'ZZ', 'XY', 'XZ', 'YZ'], 'method': 'configuration, matches file', 'stress_association': 'cell'}
+[III-3] 764381 points, 1211385 cells
+[III-3] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[III-3] void cells: 150636 (stress)
+[III-3] connected mesh regions (blocks): 1
+[III-3] internal faces: auto -> keep
+[III-3] layers: ['excavation'], sections: 133
+Index written to F:\sim2web_r13_measurements\serialization\A_III-3\model_cache\index.json
+A_III-3 {'source': 'III-3.vtu', 'sha256': 'b07e1780faa3b53376e3cb8bff488de1c5c810a72ab51312666736454481244d', 'coordinates': 'float64', 'displacement': 'float64', 'stress': 'float64', 'order': ['XX', 'YY', 'ZZ', 'XY', 'XZ', 'YZ'], 'names': ['XX', 'YY', 'ZZ', 'XY', 'XZ', 'YZ'], 'method': 'configuration, matches file', 'stress_association': 'cell'}
+[IV-2] 764381 points, 1211385 cells
+[IV-2] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[IV-2] void cells: 227947 (stress)
+[IV-2] connected mesh regions (blocks): 1
+[IV-2] internal faces: auto -> keep
+[IV-2] layers: ['excavation'], sections: 133
+Index written to F:\sim2web_r13_measurements\serialization\A_IV-2\model_cache\index.json
+A_IV-2 {'source': 'IV-2.vtu', 'sha256': '199507997ddcc2e6d1a43c581d42d12abe87915a10e6261fe236ce4b2f87c9b6', 'coordinates': 'float64', 'displacement': 'float64', 'stress': 'float64', 'order': ['XX', 'YY', 'ZZ', 'XY', 'XZ', 'YZ'], 'names': ['XX', 'YY', 'ZZ', 'XY', 'XZ', 'YZ'], 'method': 'configuration, matches file', 'stress_association': 'cell'}

@@ -1,0 +1,40 @@
+[
+  {
+    "layer": "excavation_surface.vtp",
+    "points": 49,
+    "mismatches_vs_native_f32_norm": 0,
+    "mismatches_vs_f64_norm_rounded": 7,
+    "max_abs": 1.1641532182693481e-10,
+    "max_ulp": 1,
+    "example": {
+      "node": 518,
+      "u": [
+        0.0005000000237487257,
+        0.0006000000284984708,
+        -0.0007875000010244548
+      ],
+      "published": 0.0011091240448877215,
+      "f32_norm": 0.0011091240448877215,
+      "f64_norm_rounded": 0.0011091241613030434
+    }
+  },
+  {
+    "layer": "exterior_surface.vtp",
+    "points": 410,
+    "mismatches_vs_native_f32_norm": 0,
+    "mismatches_vs_f64_norm_rounded": 61,
+    "max_abs": 2.3283064365386963e-10,
+    "max_ulp": 1,
+    "example": {
+      "node": 11,
+      "u": [
+        0.00019999999494757503,
+        0.00019999999494757503,
+        -0.002474999986588955
+      ],
+      "published": 0.0024911093059927225,
+      "f32_norm": 0.0024911093059927225,
+      "f64_norm_rounded": 0.002491109073162079
+    }
+  }
+]

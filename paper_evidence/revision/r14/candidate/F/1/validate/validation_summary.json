@@ -1,0 +1,168 @@
+{
+  "index": "index.json",
+  "schema": "sim2web-index/2",
+  "stages": {
+    "kala_final": {
+      "exact_arrays": 910,
+      "exact_tuples": 7058546,
+      "exact_mismatches": 0,
+      "interpolated_arrays": 600,
+      "interpolated_tuples": 4650104,
+      "max_interp_nrmse": 1.207442117305828e-07,
+      "max_interp_abs_error": {
+        "X_Disp": 1.254623133600287e-07,
+        "Y_Disp": 1.2908359755913054e-07,
+        "Z_Disp": 6.2313423226934e-08,
+        "TotalDisplacement": 1.3428326054365156e-07
+      },
+      "unlocated_section_points": 0,
+      "closest_cell_fallback_points": 0,
+      "fallback_max_abs_error": {},
+      "probe_disagreements": 274933,
+      "vertices_on_discontinuities": 0,
+      "cell_restricted_max_abs_error": {
+        "X_Disp": 1.082412687258838e-09,
+        "Y_Disp": 8.230480533222284e-10,
+        "Z_Disp": 7.971882980128964e-10
+      },
+      "max_jump_across_discontinuity": {
+        "X_Disp": 3.8638602083487794e-10,
+        "Y_Disp": 4.989205888705772e-10,
+        "Z_Disp": 3.9349233073304735e-10
+      },
+      "magnitude_vs_vector_norm": {
+        "max_abs": 1.5909402788227833e-09,
+        "max_relative_to_span": 8.817391910173127e-09
+      },
+      "files": 151,
+      "max_exact_nrmse_vs_float64": 5.7550595143904065e-08,
+      "edge_probe_points": 1437459,
+      "volume_only_probe_points": 0,
+      "relative_error_budget": {
+        "limit": 1e-05,
+        "fields": {
+          "direct": {
+            "Stress_XX": {
+              "max_abs_error": 9.916533997511578e-06,
+              "source_max_abs": 271.0157676713566,
+              "relative_error": 3.6590247433635375e-08,
+              "passed": true,
+              "file": "model_cache/kala_final/sections/slice_z_2090.vtp",
+              "vertex": null
+            },
+            "Stress_YY": {
+              "max_abs_error": 9.823359903293749e-06,
+              "source_max_abs": 372.730509090938,
+              "relative_error": 2.635512699846383e-08,
+              "passed": true,
+              "file": "model_cache/kala_final/sections/slice_z_2090.vtp",
+              "vertex": null
+            },
+            "Stress_ZZ": {
+              "max_abs_error": 1.3244016258795455e-05,
+              "source_max_abs": 279.92115582214126,
+              "relative_error": 4.731338086932791e-08,
+              "passed": true,
+              "file": "model_cache/kala_final/sections/slice_z_2090.vtp",
+              "vertex": null
+            },
+            "X_Disp": {
+              "max_abs_error": 3.3707204943889124e-09,
+              "source_max_abs": 0.12549039696178144,
+              "relative_error": 2.6860385941846034e-08,
+              "passed": true,
+              "file": "model_cache/kala_final/exterior_surface.vtp",
+              "vertex": null
+            },
+            "Y_Disp": {
+              "max_abs_error": 6.133357960402819e-09,
+              "source_max_abs": 0.12911800163392254,
+              "relative_error": 4.750195854015937e-08,
+              "passed": true,
+              "file": "model_cache/kala_final/exterior_surface.vtp",
+              "vertex": null
+            },
+            "Z_Disp": {
+              "max_abs_error": 1.7911477856458191e-09,
+              "source_max_abs": 0.06233209192451994,
+              "relative_error": 2.8735563500977653e-08,
+              "passed": true,
+              "file": "model_cache/kala_final/exterior_surface.vtp",
+              "vertex": null
+            }
+          },
+          "derived": {
+            "Stress_Min_Principal": {
+              "max_abs_error": 1.4185374595854228e-05,
+              "source_max_abs": 451.96250808185897,
+              "relative_error": 3.138617549508108e-08,
+              "passed": true,
+              "file": "model_cache/kala_final/sections/slice_z_2090.vtp",
+              "vertex": null
+            },
+            "Stress_Mid_Principal": {
+              "max_abs_error": 1.249662454938516e-05,
+              "source_max_abs": 316.6348086392027,
+              "relative_error": 3.9466995442136455e-08,
+              "passed": true,
+              "file": "model_cache/kala_final/sections/slice_z_2090.vtp",
+              "vertex": null
+            },
+            "Stress_Max_Principal": {
+              "max_abs_error": 1.727631996573109e-06,
+              "source_max_abs": 155.07011586337418,
+              "relative_error": 1.1140973145949369e-08,
+              "passed": true,
+              "file": "model_cache/kala_final/sections/slice_z_2090.vtp",
+              "vertex": null
+            },
+            "TotalDisplacement": {
+              "max_abs_error": 5.736923103238922e-09,
+              "source_max_abs": 0.18043207050683832,
+              "relative_error": 3.1795473427333386e-08,
+              "passed": true,
+              "file": "model_cache/kala_final/exterior_surface.vtp",
+              "vertex": null
+            }
+          },
+          "section_interpolation": {
+            "X_Disp": {
+              "max_abs_error": 1.0055891883076207e-09,
+              "source_max_abs": 0.12549039696178144,
+              "relative_error": 8.013276016760682e-09,
+              "passed": true,
+              "file": "model_cache/kala_final/sections/slice_y_370.vtp",
+              "vertex": 14122
+            },
+            "Y_Disp": {
+              "max_abs_error": 8.183633215530506e-10,
+              "source_max_abs": 0.12911800163392254,
+              "relative_error": 6.338103991674899e-09,
+              "passed": true,
+              "file": "model_cache/kala_final/sections/slice_z_1950.vtp",
+              "vertex": 6281
+            },
+            "Z_Disp": {
+              "max_abs_error": 9.778913789837418e-10,
+              "source_max_abs": 0.06233209192451994,
+              "relative_error": 1.5688409433906116e-08,
+              "passed": true,
+              "file": "model_cache/kala_final/sections/slice_y_370.vtp",
+              "vertex": 14124
+            },
+            "TotalDisplacement": {
+              "max_abs_error": 1.887126697963648e-09,
+              "source_max_abs": 0.18043207050683832,
+              "relative_error": 1.045893167806954e-08,
+              "passed": true,
+              "file": "model_cache/kala_final/sections/slice_y_370.vtp",
+              "vertex": 14122
+            }
+          }
+        }
+      },
+      "failures": []
+    }
+  },
+  "failures": []
+}

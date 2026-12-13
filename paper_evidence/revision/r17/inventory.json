@@ -1,0 +1,169 @@
+{
+  "A": {
+    "file": "IV-2.vtu",
+    "point": [
+      "Displacement"
+    ],
+    "cell": [
+      "Stress",
+      "Group Slot : Default"
+    ],
+    "field": [],
+    "components": {
+      "Displacement": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "Stress": [
+        "XX",
+        "YY",
+        "ZZ",
+        "XY",
+        "XZ",
+        "YZ"
+      ]
+    },
+    "order": "XX,YY,ZZ,XY,XZ,YZ",
+    "void_total": {
+      "0": [
+        227947,
+        1118788
+      ],
+      "1": [
+        0,
+        24820
+      ],
+      "2": [
+        0,
+        36664
+      ],
+      "3": [
+        0,
+        31113
+      ]
+    }
+  },
+  "B": {
+    "file": "exac_23.vtu",
+    "point": [
+      "Displacement"
+    ],
+    "cell": [
+      "Stress",
+      "Group Slot : Default"
+    ],
+    "field": [],
+    "components": {
+      "Displacement": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "Stress": [
+        "XX",
+        "YY",
+        "ZZ",
+        "XY",
+        "XZ",
+        "YZ"
+      ]
+    },
+    "order": "XX,YY,ZZ,XY,XZ,YZ"
+  },
+  "C": {
+    "file": "slopemodel.vtu",
+    "point": [
+      "Displacement"
+    ],
+    "cell": [
+      "Stress"
+    ],
+    "field": [],
+    "components": {
+      "Displacement": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "Stress": [
+        "XX",
+        "YY",
+        "ZZ",
+        "XY",
+        "XZ",
+        "YZ"
+      ]
+    },
+    "order": "XX,YY,ZZ,XY,XZ,YZ"
+  },
+  "D": {
+    "file": "EXC12_dis.vtu",
+    "point": [
+      "Displacement"
+    ],
+    "cell": [
+      "Stress",
+      "Group Slot : Default"
+    ],
+    "field": [],
+    "components": {
+      "Displacement": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "Stress": [
+        "XX",
+        "YY",
+        "ZZ",
+        "XY",
+        "XZ",
+        "YZ"
+      ]
+    },
+    "order": "from_file"
+  },
+  "E": {
+    "file": "slope_result_ts_1_t_1.000000.vtu",
+    "point": [
+      "displacement",
+      "epsilon",
+      "sigma"
+    ],
+    "cell": [
+      "MaterialIDs"
+    ],
+    "field": [
+      "OGS_VERSION"
+    ],
+    "components": {},
+    "order": "XX,YY,ZZ,XY,YZ,XZ"
+  },
+  "F": {
+    "file": "kala_final.vtu",
+    "point": [
+      "Displacement"
+    ],
+    "cell": [
+      "Stress"
+    ],
+    "field": [],
+    "components": {
+      "Displacement": [
+        "X",
+        "Y",
+        "Z"
+      ],
+      "Stress": [
+        "XX",
+        "YY",
+        "ZZ",
+        "XY",
+        "XZ",
+        "YZ"
+      ]
+    },
+    "order": "from_file"
+  }
+}

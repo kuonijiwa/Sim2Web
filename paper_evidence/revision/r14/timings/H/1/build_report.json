@@ -1,0 +1,150 @@
+{
+  "sim2web": "0.2.1",
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "pyvista": "0.46.3",
+  "vtk": "9.5.2",
+  "numpy": "1.26.4",
+  "config_sha256": "bbfee11c962a7463aa69a279d6d492a81c5d18c9193d00439402815c53502c39",
+  "seconds_total": 0.5678248000331223,
+  "stages": [
+    {
+      "stage": "final_t2",
+      "seconds": {
+        "read": 0.005789399845525622,
+        "fields": 0.003179799998179078,
+        "classify": 1.719989813864231e-05,
+        "partition": 0.003841300029307604,
+        "exterior": 0.0018742000684142113,
+        "write": 0.030383899807929993,
+        "sections": 0.36949660000391304
+      },
+      "output_bytes": 83352,
+      "primary_bytes": 6508,
+      "contact_gap_tolerance": 1.7320508075688771e-06,
+      "section_count": 12,
+      "void_diagnostics": {},
+      "stress_unit_check": null,
+      "excavation_boundary": {},
+      "triangle_quality": {
+        "exterior_surface.vtp": {
+          "triangles": 12,
+          "degenerate": 0,
+          "criterion": "area <= 1e-12 * bbox_diagonal^2",
+          "area_limit": 2.9999999999999997e-12,
+          "degenerate_area_fraction": 0.0,
+          "duplicate_triangles": 0,
+          "invalid_indices": 0
+        },
+        "sections/slice_x_0.2.vtp": {
+          "triangles": 14,
+          "degenerate": 0,
+          "criterion": "area <= 1e-12 * bbox_diagonal^2",
+          "area_limit": 2.0000000000000004e-12,
+          "degenerate_area_fraction": 0.0,
+          "duplicate_triangles": 0,
+          "invalid_indices": 0
+        },
+        "sections/slice_x_0.4.vtp": {
+          "triangles": 10,
+          "degenerate": 0,
+          "criterion": "area <= 1e-12 * bbox_diagonal^2",
+          "area_limit": 2.0000000000000004e-12,
+          "degenerate_area_fraction": 0.0,
+          "duplicate_triangles": 0,
+          "invalid_indices": 0
+        },
+        "sections/slice_x_0.6.vtp": {
+          "triangles": 10,
+          "degenerate": 0,
+          "criterion": "area <= 1e-12 * bbox_diagonal^2",
+          "area_limit": 2.0000000000000004e-12,
+          "degenerate_area_fraction": 0.0,
+          "duplicate_triangles": 0,
+          "invalid_indices": 0
+        },
+        "sections/slice_x_0.8.vtp": {
+          "triangles": 14,
+          "degenerate": 0,
+          "criterion": "area <= 1e-12 * bbox_diagonal^2",
+          "area_limit": 2.0000000000000004e-12,
+          "degenerate_area_fraction": 0.0,
+          "duplicate_triangles": 0,
+          "invalid_indices": 0
+        },
+        "sections/slice_y_0.2.vtp": {
+          "triangles": 14,
+          "degenerate": 0,
+          "criterion": "area <= 1e-12 * bbox_diagonal^2",
+          "area_limit": 2.0000000000000004e-12,
+          "degenerate_area_fraction": 0.0,
+          "duplicate_triangles": 0,
+          "invalid_indices": 0
+        },
+        "sections/slice_y_0.4.vtp": {
+          "triangles": 10,
+          "degenerate": 0,
+          "criterion": "area <= 1e-12 * bbox_diagonal^2",
+          "area_limit": 2.0000000000000004e-12,
+          "degenerate_area_fraction": 0.0,
+          "duplicate_triangles": 0,
+          "invalid_indices": 0
+        },
+        "sections/slice_y_0.6.vtp": {
+          "triangles": 10,
+          "degenerate": 0,
+          "criterion": "area <= 1e-12 * bbox_diagonal^2",
+          "area_limit": 2.0000000000000004e-12,
+          "degenerate_area_fraction": 0.0,
+          "duplicate_triangles": 0,
+          "invalid_indices": 0
+        },
+        "sections/slice_y_0.8.vtp": {
+          "triangles": 10,
+          "degenerate": 0,
+          "criterion": "area <= 1e-12 * bbox_diagonal^2",
+          "area_limit": 2.0000000000000004e-12,
+          "degenerate_area_fraction": 0.0,
+          "duplicate_triangles": 0,
+          "invalid_indices": 0
+        },
+        "sections/slice_z_0.2.vtp": {
+          "triangles": 14,
+          "degenerate": 0,
+          "criterion": "area <= 1e-12 * bbox_diagonal^2",
+          "area_limit": 2.0000000000000004e-12,
+          "degenerate_area_fraction": 0.0,
+          "duplicate_triangles": 0,
+          "invalid_indices": 0
+        },
+        "sections/slice_z_0.4.vtp": {
+          "triangles": 10,
+          "degenerate": 0,
+          "criterion": "area <= 1e-12 * bbox_diagonal^2",
+          "area_limit": 2.0000000000000004e-12,
+          "degenerate_area_fraction": 0.0,
+          "duplicate_triangles": 0,
+          "invalid_indices": 0
+        },
+        "sections/slice_z_0.6.vtp": {
+          "triangles": 10,
+          "degenerate": 0,
+          "criterion": "area <= 1e-12 * bbox_diagonal^2",
+          "area_limit": 2.0000000000000004e-12,
+          "degenerate_area_fraction": 0.0,
+          "duplicate_triangles": 0,
+          "invalid_indices": 0
+        },
+        "sections/slice_z_0.8.vtp": {
+          "triangles": 10,
+          "degenerate": 0,
+          "criterion": "area <= 1e-12 * bbox_diagonal^2",
+          "area_limit": 2.0000000000000004e-12,
+          "degenerate_area_fraction": 0.0,
+          "duplicate_triangles": 0,
+          "invalid_indices": 0
+        }
+      }
+    }
+  ]
+}

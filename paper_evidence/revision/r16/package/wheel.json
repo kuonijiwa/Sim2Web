@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "pip",
+    "wheel",
+    ".",
+    "--no-deps",
+    "--no-build-isolation",
+    "-w",
+    "F:\\sim2web_r16_measurements\\release"
+  ],
+  "exit_code": 0,
+  "seconds": 4.015074699884281,
+  "start_utc": "2026-12-08T02:07:48.901167+00:00",
+  "cpu_percent_before": 23.8,
+  "available_bytes_before": 5682462720
+}

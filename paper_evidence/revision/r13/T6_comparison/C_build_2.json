@@ -1,0 +1,18 @@
+{
+  "case": "C",
+  "trial": 2,
+  "host_cpu_busy_percent_before": 19.312169312169313,
+  "host_free_physical_MiB_before": 6310.84765625,
+  "action": "build",
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "F:\\sim2web_r13_measurements\\t6\\C\\sim2web.yaml"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 61.35401530005038,
+  "stdout_tail": "[slopemodel] 599508 points, 495965 cells\n[slopemodel] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)\n[slopemodel] void cells: 0 (stress (no label matched))\n[slopemodel] connected mesh regions (blocks): 70021\n[slopemodel] internal block-contact faces removed from the exterior: 895769\n[slopemodel] layers: ['exterior'], sections: 151\nIndex written to F:\\sim2web_r13_measurements\\t6\\C\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r13_measurements\\t6\\C\\site\n",
+  "stderr_tail": ""
+}

@@ -1,0 +1,32 @@
+{
+  "A": {
+    "files": 133,
+    "differences": [],
+    "bytes": 84506271
+  },
+  "B": {
+    "files": 156,
+    "differences": [],
+    "bytes": 87882566
+  },
+  "C": {
+    "files": 152,
+    "differences": [],
+    "bytes": 133984527
+  },
+  "D": {
+    "files": 114,
+    "differences": [],
+    "bytes": 66183507
+  },
+  "E": {
+    "files": 31,
+    "differences": [],
+    "bytes": 2860019
+  },
+  "F": {
+    "files": 151,
+    "differences": [],
+    "bytes": 112032723
+  }
+}

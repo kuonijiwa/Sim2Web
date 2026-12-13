@@ -1,0 +1,18 @@
+{
+  "case": "B",
+  "trial": 1,
+  "host_cpu_busy_percent_before": 9.256844850065193,
+  "host_free_physical_MiB_before": 6685.42578125,
+  "action": "build",
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "F:\\sim2web_r13_measurements\\t6\\B\\sim2web.yaml"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 65.10811430006288,
+  "stdout_tail": "[exac_23] 316929 points, 613688 cells\n[exac_23] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)\n[exac_23] void cells: 147468 (stress)\n[exac_23] connected mesh regions (blocks): 1\n[exac_23] internal faces: auto -> keep\n[exac_23] layers: ['exterior', 'excavation'], sections: 154\nIndex written to F:\\sim2web_r13_measurements\\t6\\B\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r13_measurements\\t6\\B\\site\n",
+  "stderr_tail": ""
+}

@@ -1,0 +1,30 @@
+
+> sim2web-viewer@0.2.2 build
+> npm run build:viewer && npm run build:workbench
+
+
+> sim2web-viewer@0.2.2 build:viewer
+> vite build --config viewer/vite.config.js
+
+vite v6.4.6 building for production...
+transforming...
+✓ 275 modules transformed.
+rendering chunks...
+computing gzip size...
+../src/sim2web/viewer_dist/index.html                     0.52 kB │ gzip:   0.32 kB
+../src/sim2web/viewer_dist/assets/index-VUJ60OBC.css      5.11 kB │ gzip:   1.58 kB
+../src/sim2web/viewer_dist/assets/index-OX_knwPa.js   1,384.93 kB │ gzip: 378.41 kB
+✓ built in 5.69s
+
+> sim2web-viewer@0.2.2 build:workbench
+> vite build --config workbench/vite.config.js
+
+vite v6.4.6 building for production...
+transforming...
+✓ 22 modules transformed.
+rendering chunks...
+computing gzip size...
+../src/sim2web/workbench_dist/index.html                   0.53 kB │ gzip:  0.32 kB
+../src/sim2web/workbench_dist/assets/index-vXlGCtlH.css    6.48 kB │ gzip:  1.96 kB
+../src/sim2web/workbench_dist/assets/index-BSHP25KJ.js   113.47 kB │ gzip: 41.40 kB
+✓ built in 1.13s

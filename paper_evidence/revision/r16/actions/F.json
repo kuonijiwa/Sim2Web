@@ -1,0 +1,94 @@
+{
+  "settings": [
+    {
+      "setting": "description",
+      "before": "",
+      "after": "Discontinuous (block) slope with a dense retained surface topology."
+    },
+    {
+      "setting": "fields.stress.sign_convention",
+      "before": "tension positive",
+      "after": "3DEC convention: tension positive, compression negative"
+    },
+    {
+      "setting": "geometry.contact_coverage",
+      "before": "full",
+      "after": "sampled"
+    },
+    {
+      "setting": "geometry.excavation.null_threshold",
+      "before": 1e-08,
+      "after": 1e-06
+    },
+    {
+      "setting": "geometry.exterior.internal_faces",
+      "before": "auto",
+      "after": "drop"
+    },
+    {
+      "setting": "input.stages[0].name",
+      "before": "",
+      "after": "kala_final"
+    },
+    {
+      "setting": "sections.min_points",
+      "before": 10,
+      "after": 0
+    },
+    {
+      "setting": "sections.placement",
+      "before": "integer_grid",
+      "after": "interior"
+    },
+    {
+      "setting": "sections.preserve_discontinuities",
+      "before": false,
+      "after": true
+    },
+    {
+      "setting": "solver",
+      "before": "",
+      "after": "3DEC"
+    },
+    {
+      "setting": "title",
+      "before": "kala_final",
+      "after": "Case F: 3DEC Kala slope"
+    },
+    {
+      "setting": "viewer.default_axis",
+      "before": "",
+      "after": "y"
+    },
+    {
+      "setting": "viewer.default_field",
+      "before": "",
+      "after": "TotalDisplacement"
+    },
+    {
+      "setting": "viewer.subtitle",
+      "before": "",
+      "after": "Exterior surface and sections"
+    }
+  ],
+  "actions": [
+    "Open VTU in inspect",
+    "Save draft",
+    "Set description",
+    "Set fields.stress.sign_convention",
+    "Set geometry.contact_coverage",
+    "Set geometry.excavation.null_threshold",
+    "Set geometry.exterior.internal_faces",
+    "Set input.stages[0].name",
+    "Set sections.min_points",
+    "Set sections.placement",
+    "Set sections.preserve_discontinuities",
+    "Set solver",
+    "Set title",
+    "Set viewer.default_axis",
+    "Set viewer.default_field",
+    "Set viewer.subtitle",
+    "Run build",
+    "Run full validate"
+  ]
+}

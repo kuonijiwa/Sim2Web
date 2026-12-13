@@ -1,0 +1,9 @@
+file:///F:/sim2web_r16/paper_evidence/revision/r17/network.mjs:133
+      if (child.exitCode!==null)throw Error('Edge exited '+child.exitCode);
+                                      ^
+
+Error: Edge exited 0
+    at launchEdge (file:///F:/sim2web_r16/paper_evidence/revision/r17/network.mjs:133:39)
+    at async file:///F:/sim2web_r16/paper_evidence/revision/r17/network.mjs:14:29
+
+Node.js v24.19.0

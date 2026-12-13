@@ -1,0 +1,54 @@
+.......F..........................................ssssssss.............. [ 85%]
+............                                                             [100%]
+================================== FAILURES ===================================
+_________________________ test_quadratic[C3D15-26-18] _________________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000194F555F800>
+tmp_path = WindowsPath('C:/Users/yjche/AppData/Local/Temp/pytest-of-yjche/pytest-42/test_quadratic_C3D15_26_18_0')
+kind = 'C3D15', cell = 26, count = 18
+
+    @pytest.mark.parametrize("kind,cell,count", [("C3D10M",24,10), ("C3D15",26,18), ("C3D20R",25,27)])
+    def test_quadratic(monkeypatch,tmp_path,kind,cell,count):
+        import vtk
+        high=vtk.vtkGenericCell()
+        high.SetCellType(cell)
+        nodes=np.asarray(high.GetParametricCoords()).reshape(-1,3)
+        field=nodes[:,0]**2 + nodes[:,1]*nodes[:,2]
+        u=_Field({None:[_Obj(nodeLabel=i+1,data=(v,0.,0.)) for i,v in enumerate(field)]})
+        s=_Field({"NODAL":[_Obj(nodeLabel=i+1,data=(v,)*6) for i,v in enumerate(field)]},LABELS)
+        mod=_load(monkeypatch,nodes,[(kind,list(range(1,len(nodes)+1)))],{"U":u,"S":s})
+        for mode in ("subdivide","corner"):
+            path=tmp_path/(mode+".vtu")
+            assert mod.main(["x","test.odb",str(path),"--quadratic",mode])==0
+            m=pv.read(path)
+            assert m.n_cells==(8 if mode=="subdivide" else 1)
+            assert m.n_points==(count if mode=="subdivide" else len(nodes))
+            assert np.all(m.cell_data["Source_Cell_ID"]==1)
+            assert m.point_data["Interpolated_Node"].sum()==m.n_points-len(nodes)
+            x,y,z=m.points.T
+            for key in ("S","U"):
+                np.testing.assert_allclose(m.point_data[key][:,0],x*x+y*z,atol=1e-12)
+>           assert m.volume==pytest.approx({24:1/6,26:.5,25:1}[cell])
+E           assert -0.5 == 0.5 ± 5.0e-07
+E             
+E             comparison failed
+E             Obtained: -0.5
+E             Expected: 0.5 ± 5.0e-07
+
+tests\test_abaqus_export.py:164: AssertionError
+---------------------------- Captured stdout call -----------------------------
+Wrote C:\Users\yjche\AppData\Local\Temp\pytest-of-yjche\pytest-42\test_quadratic_C3D15_26_18_0\subdivide.vtu: 18 nodes, 8 cells; step Step-1, frame -1
+Stress components: S11,S22,S33,S12,S13,S23 -> XX,YY,ZZ,XY,XZ,YZ; position: nodal
+Instance codes: 0=PART-1-1
+============================== warnings summary ===============================
+tests/test_convert.py: 1 warning
+tests/test_pipeline.py: 15 warnings
+tests/test_release_contract.py: 2 warnings
+tests/test_workbench.py: 3 warnings
+  F:\sim2web_r16\src\sim2web\geometry.py:389: DeprecationWarning: Call to deprecated class vtkIdFilter. (Please use `vtkGenerateIds` instead.) -- Deprecated since version 9.4.0.
+    ids = vtk.vtkIdFilter()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_abaqus_export.py::test_quadratic[C3D15-26-18] - assert -0.5...
+1 failed, 75 passed, 8 skipped, 21 warnings in 17.83s

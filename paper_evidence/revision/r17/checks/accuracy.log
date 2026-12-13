@@ -1,0 +1,6 @@
+F:\sim2web_r16\paper_evidence\revision\r17\accuracy.py:8: UserWarning: Reading `.npy` or `.npz` file required additional header parsing as it was created on Python 2. Save the file again to speed up loading and avoid this warning.
+  pt=raw["points"]
+F:\sim2web_r16\paper_evidence\revision\r17\accuracy.py:14: UserWarning: Reading `.npy` or `.npz` file required additional header parsing as it was created on Python 2. Save the file again to speed up loading and avoid this warning.
+  idx,offs=raw["connectivity"],raw["offsets"]
+F:\sim2web_r16\paper_evidence\revision\r17\accuracy.py:21: UserWarning: Reading `.npy` or `.npz` file required additional header parsing as it was created on Python 2. Save the file again to speed up loading and avoid this warning.
+  res={'elements':dict(Counter(x.decode() for x in raw["types"])),'geometry':{},'original_nodes':len(pt),'extra_nodes':b.n_points-len(pt)}

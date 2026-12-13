@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-u",
+    "-c",
+    "import faulthandler,sys;faulthandler.dump_traceback_later(2,repeat=True);from sim2web.cli import main;sys.exit(main())",
+    "build",
+    "F:\\sim2web_r13_measurements\\scale\\10M\\case.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r13_measurements\\scale\\10M_diagnostic_site"
+  ],
+  "exit_code": 1,
+  "seconds": 40.25432219984941,
+  "reason": "same 768 MiB remaining commit threshold reached",
+  "last_headroom_bytes": 766402560,
+  "completed_files": []
+}

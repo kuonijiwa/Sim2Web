@@ -1,0 +1,456 @@
+{
+  "network": "4G",
+  "window": [
+    1600,
+    900
+  ],
+  "profile": {
+    "downloadMbit": 20,
+    "uploadMbit": 5,
+    "latencyMs": 50
+  },
+  "stageIds": [
+    "I-1",
+    "I-3",
+    "II-2",
+    "III-3",
+    "IV-2"
+  ],
+  "runs": [
+    {
+      "run": 1,
+      "chrome": "161.0.8198.0",
+      "firstFrameMs": 2007.8999998569489,
+      "firstFrameBytes": 2589423,
+      "switches": [
+        {
+          "direction": "forward",
+          "from": "I-1",
+          "to": "I-3",
+          "latencyMs": 1330.0999999046326,
+          "encodedHttpBytes": 2613590,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "forward",
+          "from": "I-3",
+          "to": "II-2",
+          "latencyMs": 1386.6999998092651,
+          "encodedHttpBytes": 2736030,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "forward",
+          "from": "II-2",
+          "to": "III-3",
+          "latencyMs": 1492.4000000953674,
+          "encodedHttpBytes": 2928769,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "forward",
+          "from": "III-3",
+          "to": "IV-2",
+          "latencyMs": 2295.7000000476837,
+          "encodedHttpBytes": 4337889,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "backward",
+          "from": "IV-2",
+          "to": "III-3",
+          "latencyMs": 72,
+          "encodedHttpBytes": 0,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "backward",
+          "from": "III-3",
+          "to": "II-2",
+          "latencyMs": 61.09999990463257,
+          "encodedHttpBytes": 0,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "backward",
+          "from": "II-2",
+          "to": "I-3",
+          "latencyMs": 47.69999980926514,
+          "encodedHttpBytes": 0,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "backward",
+          "from": "I-3",
+          "to": "I-1",
+          "latencyMs": 40.299999952316284,
+          "encodedHttpBytes": 0,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "run": 2,
+      "chrome": "161.0.8198.0",
+      "firstFrameMs": 2187.899999856949,
+      "firstFrameBytes": 2589423,
+      "switches": [
+        {
+          "direction": "forward",
+          "from": "I-1",
+          "to": "I-3",
+          "latencyMs": 1330.5999999046326,
+          "encodedHttpBytes": 2613590,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "forward",
+          "from": "I-3",
+          "to": "II-2",
+          "latencyMs": 1396.5,
+          "encodedHttpBytes": 2736030,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "forward",
+          "from": "II-2",
+          "to": "III-3",
+          "latencyMs": 1504.5999999046326,
+          "encodedHttpBytes": 2928769,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "forward",
+          "from": "III-3",
+          "to": "IV-2",
+          "latencyMs": 2172.2000000476837,
+          "encodedHttpBytes": 4337889,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "backward",
+          "from": "IV-2",
+          "to": "III-3",
+          "latencyMs": 46.700000047683716,
+          "encodedHttpBytes": 0,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "backward",
+          "from": "III-3",
+          "to": "II-2",
+          "latencyMs": 44.799999952316284,
+          "encodedHttpBytes": 0,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "backward",
+          "from": "II-2",
+          "to": "I-3",
+          "latencyMs": 48.69999980926514,
+          "encodedHttpBytes": 0,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "backward",
+          "from": "I-3",
+          "to": "I-1",
+          "latencyMs": 42.80000019073486,
+          "encodedHttpBytes": 0,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "run": 3,
+      "chrome": "161.0.8198.0",
+      "firstFrameMs": 2269.2999999523163,
+      "firstFrameBytes": 2589423,
+      "switches": [
+        {
+          "direction": "forward",
+          "from": "I-1",
+          "to": "I-3",
+          "latencyMs": 1346.1000001430511,
+          "encodedHttpBytes": 2613590,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "forward",
+          "from": "I-3",
+          "to": "II-2",
+          "latencyMs": 1390.2999999523163,
+          "encodedHttpBytes": 2736030,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "forward",
+          "from": "II-2",
+          "to": "III-3",
+          "latencyMs": 1462.7999999523163,
+          "encodedHttpBytes": 2928769,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "forward",
+          "from": "III-3",
+          "to": "IV-2",
+          "latencyMs": 2183.0999999046326,
+          "encodedHttpBytes": 4337889,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "backward",
+          "from": "IV-2",
+          "to": "III-3",
+          "latencyMs": 49.10000014305115,
+          "encodedHttpBytes": 0,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "backward",
+          "from": "III-3",
+          "to": "II-2",
+          "latencyMs": 62.40000009536743,
+          "encodedHttpBytes": 0,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "backward",
+          "from": "II-2",
+          "to": "I-3",
+          "latencyMs": 52.200000047683716,
+          "encodedHttpBytes": 0,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        },
+        {
+          "direction": "backward",
+          "from": "I-3",
+          "to": "I-1",
+          "latencyMs": 40,
+          "encodedHttpBytes": 0,
+          "before": {
+            "axis": "x",
+            "value": 38
+          },
+          "after": {
+            "axis": "x",
+            "value": 38
+          },
+          "axisKept": true,
+          "positionKept": true
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

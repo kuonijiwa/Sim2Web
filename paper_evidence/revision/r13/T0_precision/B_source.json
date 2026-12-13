@@ -1,0 +1,25 @@
+{
+  "source": "exac_23.vtu",
+  "sha256": "12123fb04aeca69d047e97657b2c6b20d4b42cee2752ceaac3262b1840b99032",
+  "coordinates": "float64",
+  "displacement": "float64",
+  "stress": "float64",
+  "order": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "names": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "method": "configuration, matches file",
+  "stress_association": "cell"
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "node",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\network.mjs",
+    "F:\\sim2web_r17_measurements",
+    "A",
+    "jitter",
+    "1",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\web\\A_jitter_1"
+  ],
+  "cpu": 18.3,
+  "free": 6716116992,
+  "start": "2026-12-13T14:01:42.471093+00:00",
+  "seconds": 31.79010019999987,
+  "exit_code": 1,
+  "peak_wset": 80416768
+}

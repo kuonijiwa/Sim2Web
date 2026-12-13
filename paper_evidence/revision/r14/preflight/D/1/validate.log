@@ -1,0 +1,8 @@
+[EXC12_dis] files=114 exact arrays=806 (mismatches 0), interpolated arrays=448, max interpolation nRMSE=3.346e-07, failures=4
+Summary: G:\成果\papers\02\SimWebView\paper_evidence\r14\preflight\D\1\validate\validation_summary.json
+Pairs:   G:\成果\papers\02\SimWebView\paper_evidence\r14\preflight\D\1\validate\validation_pairs.csv
+FAILED:
+  EXC12_dis: section_interpolation: X_Disp relative error 0.9199575668912898 exceeds budget 1e-05
+  EXC12_dis: section_interpolation: Y_Disp relative error 0.010881224818866195 exceeds budget 1e-05
+  EXC12_dis: section_interpolation: Z_Disp relative error 0.056034094082870065 exceeds budget 1e-05
+  EXC12_dis: section_interpolation: TotalDisplacement relative error 0.6053294798875286 exceeds budget 1e-05

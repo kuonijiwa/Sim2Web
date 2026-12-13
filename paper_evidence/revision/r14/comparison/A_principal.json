@@ -1,0 +1,9 @@
+{
+  "max_MPa": [
+    1.7413957706935435e-06,
+    4.4782505526086425e-07,
+    4.337732182335685e-07
+  ],
+  "cell_occurrences": 885688,
+  "reference": "ParaView 5.13.3 archived reordered source-cell arrays, case A"
+}

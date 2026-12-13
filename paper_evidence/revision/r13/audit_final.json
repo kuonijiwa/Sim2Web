@@ -1,0 +1,14 @@
+{
+  "missing": [],
+  "counts": {
+    "geometry_fixtures": 25,
+    "interpolation_combinations": 135,
+    "unit_combinations": 81,
+    "timing_records": 75,
+    "successful_timing_records": 75,
+    "source_values": 61033540,
+    "source_bit_mismatches": 0,
+    "serialization_values": 185896408,
+    "serialization_bit_mismatches": 0
+  }
+}

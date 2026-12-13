@@ -1,0 +1,46 @@
+{
+  "case": "C",
+  "trial": 1,
+  "host_cpu_busy_percent_before": 15.104166666666663,
+  "host_free_physical_MiB_before": 5460.74609375,
+  "action": "check",
+  "command": [
+    "C:\\swv_r4_20261121\\pv_portable\\ParaView-5.13.3-Windows-Python3.10-msvc2017-AMD64\\bin\\pvpython.exe",
+    "F:\\sim2web_r13_measurements\\t6\\C\\pv_workflow.py",
+    "F:\\sim2web_r13_measurements\\t6\\C\\job.json",
+    "check",
+    "F:\\sim2web_r13_measurements\\t6\\C\\check"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 4.6156186000443995,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "cells": 495965,
+  "order": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "max_abs_native": [
+    8.526512829121202e-14,
+    5.684341886080802e-14,
+    1.7763568394002505e-14
+  ],
+  "max_abs_mpa": [
+    8.526512829121202e-14,
+    5.684341886080802e-14,
+    1.7763568394002505e-14
+  ],
+  "unit": "MPa",
+  "reorder_seconds": 0.07415329990908504,
+  "operations": [
+    "Open source VTU",
+    "Apply Programmable Filter",
+    "Enter permutation script",
+    "Apply Tensor Principal Invariants",
+    "Choose Stress"
+  ]
+}

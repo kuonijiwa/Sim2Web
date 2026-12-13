@@ -1,0 +1,20 @@
+{
+  "reference_owners": [
+    463972
+  ],
+  "candidate_matches": [
+    {
+      "source_cell": 463972,
+      "vertices": 3,
+      "area": 6.759826514581602e-06,
+      "centroid": [
+        13.742297172546387,
+        0.4599055349826813,
+        -55.49897766113281
+      ],
+      "offset": 5.199933274410972e-05,
+      "removed_by_coincident": false,
+      "two_sides_inside": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "source": "slopemodel.vtu",
+  "sha256": "8b5302c4113a398b97b88a782a3d4e0f410bcdf1f43f70e42cef8f7afff4ef45",
+  "coordinates": "float64",
+  "displacement": "float64",
+  "stress": "float64",
+  "order": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "names": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "method": "configuration, matches file",
+  "stress_association": "cell"
+}

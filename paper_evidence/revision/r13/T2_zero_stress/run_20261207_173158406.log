@@ -1,0 +1,30 @@
+[fixture] 53 points, 17 cells
+[fixture] stress order XX,YY,ZZ,XY,XZ,YZ (configuration (file names no components))
+[fixture] void cells: 3 (stress)
+[fixture] layers: ['exterior', 'excavation'], sections: 0
+Index written to F:\sim2web_r13_measurements\zero_fixture\1e-08\site\model_cache\index.json
+[fixture] 53 points, 17 cells
+[fixture] stress order XX,YY,ZZ,XY,XZ,YZ (configuration (file names no components))
+[fixture] void cells: 3 (stress)
+[fixture] layers: ['exterior', 'excavation'], sections: 0
+Index written to F:\sim2web_r13_measurements\zero_fixture\1e-06\site\model_cache\index.json
+[fixture] 53 points, 17 cells
+[fixture] stress order XX,YY,ZZ,XY,XZ,YZ (configuration (file names no components))
+[fixture] void cells: 3 (stress)
+[fixture] layers: ['exterior', 'excavation'], sections: 0
+Index written to F:\sim2web_r13_measurements\zero_fixture\0.0001\site\model_cache\index.json
+[fixture] 53 points, 17 cells
+[fixture] stress order XX,YY,ZZ,XY,XZ,YZ (configuration (file names no components))
+[fixture] void cells: 3 (stress)
+[fixture] layers: ['exterior', 'excavation'], sections: 0
+Index written to F:\sim2web_r13_measurements\zero_fixture\0.001\site\model_cache\index.json
+[fixture] 53 points, 17 cells
+[fixture] stress order XX,YY,ZZ,XY,XZ,YZ (configuration (file names no components))
+[fixture] void cells: 4 (stress)
+[fixture] layers: ['exterior', 'excavation'], sections: 0
+Index written to F:\sim2web_r13_measurements\zero_fixture\0.002\site\model_cache\index.json
+[fixture] 53 points, 17 cells
+[fixture] stress order XX,YY,ZZ,XY,XZ,YZ (configuration (file names no components))
+[fixture] void cells: 4 (stress)
+[fixture] layers: ['exterior', 'excavation'], sections: 0
+Index written to F:\sim2web_r13_measurements\zero_fixture\0.01\site\model_cache\index.json

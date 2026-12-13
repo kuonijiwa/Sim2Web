@@ -1,0 +1,18 @@
+{
+  "case": "A",
+  "trial": 1,
+  "host_cpu_busy_percent_before": 21.06631989596879,
+  "host_free_physical_MiB_before": 5980.78125,
+  "action": "corrected",
+  "command": [
+    "C:\\swv_r4_20261121\\pv_portable\\ParaView-5.13.3-Windows-Python3.10-msvc2017-AMD64\\bin\\pvpython.exe",
+    "F:\\sim2web_r13_measurements\\t6\\A\\pv_workflow.py",
+    "F:\\sim2web_r13_measurements\\t6\\A\\job.json",
+    "corrected",
+    "F:\\sim2web_r13_measurements\\t6\\A\\corrected"
+  ],
+  "exit_code": 1,
+  "wall_seconds": 52.3159421000164,
+  "stdout_tail": "VisRTX 0.1.6, using devices:\n 0: Quadro P620 (Total: 4.3 GB, Available: 3.5 GB)\n",
+  "stderr_tail": "ColorMapEditorHelp:706   WARN| Could not determine array range.\n(  30.958s) [paraview        ]vtkSMColorMapEditorHelp:706   WARN| Could not determine array range.\n(  31.245s) [paraview        ]vtkSMColorMapEditorHelp:706   WARN| Could not determine array range.\n(  31.493s) [paraview        ]vtkSMColorMapEditorHelp:706   WARN| Could not determine array range.\nTraceback (most recent call last):\n  File \"F:\\sim2web_r13_measurements\\t6\\A\\pv_workflow.py\", line 74, in <module>\n    write(\"pack.json\",dict(seconds_open_to_html=elapsed,reorder_seconds=reorder_seconds,html_bytes=html.stat().st_size,actors=len(actors),actors_with_principals=sum(all(\"Stress - Sigma \"+str(i) in f for i in (1,2,3)) for f in fields),operations=ops))\n  File \"C:\\swv_r4_20261121\\pv_portable\\ParaView-5.13.3-Windows-Python3.10-msvc2017-AMD64\\bin\\Lib\\site-packages\\vtkmodules\\numpy_interface\\algorithms.py\", line 317, in sum\n    return _global_func(SumImpl(), array, axis, controller)\n  File \"C:\\swv_r4_20261121\\pv_portable\\ParaView-5.13.3-Windows-Python3.10-msvc2017-AMD64\\bin\\Lib\\site-packages\\vtkmodules\\numpy_interface\\algorithms.py\", line 183, in _global_func\n    res = impl.op()(array, axis)\n  File \"C:\\swv_r4_20261121\\pv_portable\\ParaView-5.13.3-Windows-Python3.10-msvc2017-AMD64\\bin\\Lib\\site-packages\\vtkmodules\\numpy_interface\\internal_algorithms.py\", line 472, in sum\n    return numpy.sum(narray, axis)\n  File \"C:\\swv_r4_20261121\\pv_portable\\ParaView-5.13.3-Windows-Python3.10-msvc2017-AMD64\\bin\\Lib\\site-packages\\numpy\\core\\fromnumeric.py\", line 2307, in sum\n    res = _sum_(a)\n  File \"F:\\sim2web_r13_measurements\\t6\\A\\pv_workflow.py\", line 74, in <genexpr>\n    write(\"pack.json\",dict(seconds_open_to_html=elapsed,reorder_seconds=reorder_seconds,html_bytes=html.stat().st_size,actors=len(actors),actors_with_principals=sum(all(\"Stress - Sigma \"+str(i) in f for i in (1,2,3)) for f in fields),operations=ops))\n  File \"C:\\swv_r4_20261121\\pv_portable\\ParaView-5.13.3-Windows-Python3.10-msvc2017-AMD64\\bin\\Lib\\site-packages\\vtkmodules\\numpy_interface\\algorithms.py\", line 708, in all\n    return _global_func(MinImpl(), array, axis, controller)\n  File \"C:\\swv_r4_20261121\\pv_portable\\ParaView-5.13.3-Windows-Python3.10-msvc2017-AMD64\\bin\\Lib\\site-packages\\vtkmodules\\numpy_interface\\algorithms.py\", line 185, in _global_func\n    res = res.astype(numpy.float64)\nAttributeError: 'generator' object has no attribute 'astype'\n"
+}

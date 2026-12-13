@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "G:\成果\papers\02\SimWebView\paper_evidence\r13\report.py", line 51, in <module>
+    ("T9","更大模型","失败（全流程）",scale_summary,"按实际完成的步骤限定可支持的规模和工作站内存。"),
+                                      ^^^^^^^^^^^^^
+NameError: name 'scale_summary' is not defined

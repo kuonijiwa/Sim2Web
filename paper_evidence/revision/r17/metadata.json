@@ -1,0 +1,149 @@
+{
+  "A": {
+    "sim2web_r16_measurements": {
+      "path": "F:\\sim2web_r16_measurements\\A\\site",
+      "verified_hash": "81e9791552e515b4dc386de8aa5b282101829411cbd55db76b353a29dd2b7af6"
+    },
+    "sim2web_r17_measurements": {
+      "path": "F:\\sim2web_r17_measurements\\A\\site",
+      "verified_hash": "bb610b3a159d6ef87d20e61efaccf813f8de4ac1d63c280011c83f7bf3dff153"
+    },
+    "index.json": [
+      "/config_sha256"
+    ],
+    "build_report.json": [
+      "/config_sha256",
+      "/seconds_total",
+      "/stages/0/seconds/classify",
+      "/stages/0/seconds/excavation",
+      "/stages/0/seconds/fields",
+      "/stages/0/seconds/partition",
+      "/stages/0/seconds/read",
+      "/stages/0/seconds/sections",
+      "/stages/0/seconds/write"
+    ]
+  },
+  "B": {
+    "sim2web_r16_measurements": {
+      "path": "F:\\sim2web_r16_measurements\\B\\site",
+      "verified_hash": "a45dd44a6f45122d96b1bbe9d09827bf1c9a6209d47aa76adfe44dc8d18e7f13"
+    },
+    "sim2web_r17_measurements": {
+      "path": "F:\\sim2web_r17_measurements\\B\\site",
+      "verified_hash": "daa1bda7dc2c65a167842d367ce09d3e627a8086df018b8bed49df9b8e282627"
+    },
+    "index.json": [
+      "/config_sha256"
+    ],
+    "build_report.json": [
+      "/config_sha256",
+      "/seconds_total",
+      "/stages/0/seconds/classify",
+      "/stages/0/seconds/excavation",
+      "/stages/0/seconds/exterior",
+      "/stages/0/seconds/fields",
+      "/stages/0/seconds/partition",
+      "/stages/0/seconds/read",
+      "/stages/0/seconds/sections",
+      "/stages/0/seconds/write"
+    ]
+  },
+  "C": {
+    "sim2web_r16_measurements": {
+      "path": "F:\\sim2web_r16_measurements\\C\\site",
+      "verified_hash": "a73a10b85a81c81c1ae78088b63b8c0f385d9f7e8e91eea36f5e1a2ead023118"
+    },
+    "sim2web_r17_measurements": {
+      "path": "F:\\sim2web_r17_measurements\\C\\site",
+      "verified_hash": "2f8e0da3b745be51ed1bdc04f50f0beb7212ebc803f28e4b8e4a562ebacee87d"
+    },
+    "index.json": [
+      "/config_sha256"
+    ],
+    "build_report.json": [
+      "/config_sha256",
+      "/seconds_total",
+      "/stages/0/seconds/classify",
+      "/stages/0/seconds/excavation",
+      "/stages/0/seconds/exterior",
+      "/stages/0/seconds/fields",
+      "/stages/0/seconds/partition",
+      "/stages/0/seconds/read",
+      "/stages/0/seconds/sections",
+      "/stages/0/seconds/write"
+    ]
+  },
+  "D": {
+    "sim2web_r16_measurements": {
+      "path": "F:\\sim2web_r16_measurements\\D\\site",
+      "verified_hash": "716e9935f9b28b5fff8c046951bd718c27d505234e552f6971efa587bf8f2dc1"
+    },
+    "sim2web_r17_measurements": {
+      "path": "F:\\sim2web_r17_measurements\\D\\site",
+      "verified_hash": "781d6f811ee7583908b92b1d9ddf27ef80248d126125c8c197678041cd979b7f"
+    },
+    "index.json": [
+      "/config_sha256"
+    ],
+    "build_report.json": [
+      "/config_sha256",
+      "/seconds_total",
+      "/stages/0/seconds/classify",
+      "/stages/0/seconds/excavation",
+      "/stages/0/seconds/exterior",
+      "/stages/0/seconds/fields",
+      "/stages/0/seconds/partition",
+      "/stages/0/seconds/read",
+      "/stages/0/seconds/sections",
+      "/stages/0/seconds/write"
+    ]
+  },
+  "E": {
+    "sim2web_r16_measurements": {
+      "path": "F:\\sim2web_r16_measurements\\E\\site",
+      "verified_hash": "142e544d6df93f18659baf9f12496b5a270e079bf23827b3d8624325d1c5e44f"
+    },
+    "sim2web_r17_measurements": {
+      "path": "F:\\sim2web_r17_measurements\\E\\site",
+      "verified_hash": "3629d1372f460053aa0323804a025bfdd8f563920708524a694ad26604e104f5"
+    },
+    "index.json": [
+      "/config_sha256"
+    ],
+    "build_report.json": [
+      "/config_sha256",
+      "/seconds_total",
+      "/stages/0/seconds/classify",
+      "/stages/0/seconds/exterior",
+      "/stages/0/seconds/fields",
+      "/stages/0/seconds/partition",
+      "/stages/0/seconds/read",
+      "/stages/0/seconds/sections",
+      "/stages/0/seconds/write"
+    ]
+  },
+  "F": {
+    "sim2web_r16_measurements": {
+      "path": "F:\\sim2web_r16_measurements\\F\\site",
+      "verified_hash": "091d0d9836cd4da598d7c872743aa3388888d789a6dd89a4744949d12d9ee616"
+    },
+    "sim2web_r17_measurements": {
+      "path": "F:\\sim2web_r17_measurements\\F\\site",
+      "verified_hash": "f81c73b419a96615f74a85c86705fbd3b5ffa541e92ceac333a1963e30db09d0"
+    },
+    "index.json": [
+      "/config_sha256"
+    ],
+    "build_report.json": [
+      "/config_sha256",
+      "/seconds_total",
+      "/stages/0/seconds/classify",
+      "/stages/0/seconds/exterior",
+      "/stages/0/seconds/fields",
+      "/stages/0/seconds/partition",
+      "/stages/0/seconds/read",
+      "/stages/0/seconds/sections",
+      "/stages/0/seconds/write"
+    ]
+  }
+}

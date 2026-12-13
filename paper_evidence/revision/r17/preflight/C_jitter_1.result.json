@@ -1,0 +1,16 @@
+{
+  "k": "C",
+  "mode": "jitter",
+  "trial": "1",
+  "errors": [],
+  "requests": [],
+  "switches": [],
+  "retry": [],
+  "browser": "161.0.8198.0",
+  "latencies": [
+    30
+  ],
+  "path": "/index.html?prefetch=0#field=TotalDisplacement&axis=x&pos=810&section=1&parallel=1&range=full&layers=exterior%3A0%3A1%2Cr6_camera_bounds%3A1%3A0&cam=3672.5553477727626%2C369.99879913599165%2C2104.0694184715953%2C840%2C369.99879913599165%2C2104.0694184715953%2C0%2C0%2C1%2C410.7205254270506",
+  "failure": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:64547/index.html?prefetch=0#field=TotalDisplacement&axis=x&pos=810&section=1&parallel=1&range=full&layers=exterior%3A0%3A1%2Cr6_camera_bounds%3A1%3A0&cam=3672.5553477727626%2C369.99879913599165%2C2104.0694184715953%2C840%2C369.99879913599165%2C2104.0694184715953%2C0%2C0%2C1%2C410.7205254270506\", waiting until \"load\"\u001b[22m\n",
+  "ok": false
+}

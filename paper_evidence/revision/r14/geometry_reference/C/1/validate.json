@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "validate",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\examples\\3dec_slope\\sim2web.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\C\\site",
+    "--out",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\paper_evidence\\r14\\geometry_reference\\C\\1\\validate"
+  ],
+  "exit_code": 1,
+  "seconds": 315.07094700005837
+}

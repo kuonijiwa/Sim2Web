@@ -134,6 +134,10 @@ def _locate(mesh, name):
 def attach_source_ids(mesh) -> None:
     """Number source nodes and cells; call before any selection or filter."""
     mesh.point_data[POINT_ID] = np.arange(mesh.n_points, dtype=np.int64)
+    if "Abaqus_Element_Label" in mesh.cell_data:
+        mesh.cell_data["VTU_Cell_ID"] = np.arange(mesh.n_cells, dtype=np.int64)
+        mesh.cell_data[CELL_ID] = np.asarray(mesh.cell_data["Abaqus_Element_Label"]).copy()
+        return
     mesh.cell_data[CELL_ID] = np.arange(mesh.n_cells, dtype=np.int64)
 
 
@@ -166,6 +170,8 @@ class OutputContract:
     def prune(self, mesh) -> None:
         """Remove arrays that are not part of the published contract."""
         keep = self.quantitative | self.categories | self.category_codes | {POINT_ID, CELL_ID}
+        if "VTU_Cell_ID" in mesh.cell_data and "Abaqus_Element_Label" in mesh.cell_data:
+            keep.update(("VTU_Cell_ID", "Abaqus_Element_Label", "Interpolated_Node"))
         for container in (mesh.point_data, mesh.cell_data):
             for name in list(container.keys()):
                 if name not in keep and not name.endswith(DISPLAY_SUFFIX):
@@ -188,7 +194,9 @@ class OutputContract:
         * every remaining array must be finite.
         """
         for name in list(mesh.point_data):
-            if self.is_category(name) or name == CELL_ID or (name == POINT_ID and is_section):
+            if name in ("VTU_Cell_ID", "Abaqus_Element_Label") or (name == "Interpolated_Node" and is_section):
+                del mesh.point_data[name]
+            elif self.is_category(name) or name == CELL_ID or (name == POINT_ID and is_section):
                 del mesh.point_data[name]
             elif self.is_cell_authoritative(name) and not name.endswith(DISPLAY_SUFFIX):
                 mesh.point_data[name + DISPLAY_SUFFIX] = mesh.point_data[name].copy()
@@ -200,7 +208,7 @@ class OutputContract:
                 if name.startswith("vtkOriginal"):
                     del container[name]
         for name in sorted(set(mesh.point_data) | set(mesh.cell_data)):
-            if name in (POINT_ID, CELL_ID) or name.endswith(DISPLAY_SUFFIX):
+            if name in (POINT_ID, CELL_ID, "VTU_Cell_ID", "Abaqus_Element_Label", "Interpolated_Node") or name.endswith(DISPLAY_SUFFIX):
                 continue
             in_cell = name in mesh.cell_data and (self.is_category(name) or self.is_cell_authoritative(name))
             container = mesh.cell_data if in_cell else mesh.point_data

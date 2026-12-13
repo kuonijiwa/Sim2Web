@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\profile_build.py",
+    "F:\\sim2web_r16\\examples\\flac3d_pit_case4\\sim2web.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r17_measurements\\D\\site"
+  ],
+  "cpu": 4.4,
+  "free": 7321640960,
+  "start": "2026-12-13T13:29:43.265355+00:00",
+  "seconds": 59.64393560000008,
+  "exit_code": 0,
+  "peak_wset": 709582848
+}

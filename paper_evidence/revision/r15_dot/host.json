@@ -1,0 +1,68 @@
+{
+  "utc": "2026-12-07T12:27:50.622158+00:00",
+  "os": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.7\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+  "kernel": "6.18.64",
+  "machine": "x86_64",
+  "available_logical_cpu": 9,
+  "processor": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "meminfo": [
+    "MemTotal:       10206444 kB",
+    "MemFree:         4657912 kB",
+    "MemAvailable:    8287740 kB"
+  ],
+  "permissions": [
+    "Uid:\t1000\t1000\t1000\t1000",
+    "CapInh:\t0000000000000000",
+    "CapPrm:\t0000000000000000",
+    "CapEff:\t0000000000000000",
+    "CapBnd:\t0000000000000000",
+    "CapAmb:\t0000000000000000",
+    "Seccomp:\t2",
+    "Seccomp_filters:\t1"
+  ],
+  "visible_gpu_devices": [],
+  "loopback_socket": "OK",
+  "unix_socket": "1: Operation not permitted",
+  "tools": {
+    "ip": "/usr/sbin/ip",
+    "tc": "/usr/sbin/tc",
+    "sudo": null,
+    "nginx": null,
+    "node": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+    "npm": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm",
+    "git": "/usr/local/bin/git",
+    "git-lfs": "/usr/bin/git-lfs",
+    "chromium": "/usr/bin/chromium",
+    "firefox": null
+  },
+  "qdisc_note": "No private veth; no qdisc installed. Initial preflight tc adds also returned Operation not permitted before reaching any qdisc.",
+  "testedCommit": "16dc5bbffd931bc3af94828d54438336e181a3cb",
+  "testedRef": "refs/heads/main",
+  "versions": {
+    "python": "3.12.16",
+    "playwright": "1.62.0",
+    "chromium": "151.0.7922.34",
+    "firefox": "153.0",
+    "xvfb": "21.1.16",
+    "nginxExtracted": "1.26.3",
+    "node": "24.22.3",
+    "npm": "11.19.1",
+    "pyvista": "0.46.3",
+    "vtk": "9.5.2",
+    "psutil": "7.2.2",
+    "numpyPixelAnalysis": "2.3.5",
+    "pillow": "13.0.0"
+  },
+  "inputs": {
+    "A": {
+      "path": "examples/flac3d_cavern_iv2/input/IV-2.vtu",
+      "bytes": 225499841,
+      "sha256": "199507997ddcc2e6d1a43c581d42d12abe87915a10e6261fe236ce4b2f87c9b6"
+    },
+    "C": {
+      "path": "examples/3dec_slope/input/slopemodel.vtu",
+      "bytes": 97224531,
+      "sha256": "8b5302c4113a398b97b88a782a3d4e0f410bcdf1f43f70e42cef8f7afff4ef45"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "generator": {
+    "name": "sim2web",
+    "version": "0.2.2"
+  },
+  "source": {
+    "file": "slopemodel.vtu",
+    "sha256": "8b5302c4113a398b97b88a782a3d4e0f410bcdf1f43f70e42cef8f7afff4ef45",
+    "bytes": 97224531,
+    "points": 599508,
+    "cells": 495965
+  },
+  "layers": [
+    {
+      "id": "exterior",
+      "label": "Exterior surface",
+      "kind": "exterior",
+      "role": "primary",
+      "file": "model_cache/slopemodel/exterior_surface.vtp",
+      "bytes": 2749433,
+      "sha256": "285e3434fcfc3b1f088d160be0e9cfbdda36447541772c4519c0e57fd3b2bd74",
+      "points": 37091,
+      "cells": 22219,
+      "point_arrays": [
+        "Source_Point_ID",
+        "Stress_Max_Principal_DisplayOnly",
+        "Stress_Mid_Principal_DisplayOnly",
+        "Stress_Min_Principal_DisplayOnly",
+        "Stress_XX_DisplayOnly",
+        "Stress_YY_DisplayOnly",
+        "Stress_ZZ_DisplayOnly",
+        "TotalDisplacement",
+        "X_Disp",
+        "Y_Disp",
+        "Z_Disp"
+      ],
+      "cell_arrays": [
+        "Material_ID",
+        "Source_Cell_ID",
+        "Stress_Max_Principal",
+        "Stress_Mid_Principal",
+        "Stress_Min_Principal",
+        "Stress_XX",
+        "Stress_YY",
+        "Stress_ZZ"
+      ]
+    }
+  ],
+  "sections": 151,
+  "bytes": 133981038
+}

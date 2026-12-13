@@ -1,0 +1,12 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\parallel.py"
+  ],
+  "cpu": 15.3,
+  "free": 5278814208,
+  "start": "2026-12-13T14:10:56.120609+00:00",
+  "seconds": 50.211567899999864,
+  "exit_code": 0,
+  "peak_wset": 26320896
+}

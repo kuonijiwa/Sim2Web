@@ -1,0 +1,69 @@
+{
+  "command": [
+    "F:\\sim2web_r17_measurements\\caddy\\caddy.exe",
+    "file-server",
+    "--root",
+    "F:\\sim2web_r17_measurements\\concurrent",
+    "--listen",
+    "127.0.0.1:59408"
+  ],
+  "server": "Caddy 2.10.2",
+  "clients": [
+    {
+      "client": 0,
+      "ms": 157.60099999988597
+    },
+    {
+      "client": 1,
+      "ms": 136.34339999953227
+    },
+    {
+      "client": 2,
+      "ms": 152.09369999956834
+    },
+    {
+      "client": 3,
+      "ms": 149.38710000024003
+    },
+    {
+      "client": 4,
+      "ms": 151.9040999992285
+    },
+    {
+      "client": 5,
+      "ms": 156.32300000015675
+    },
+    {
+      "client": 6,
+      "ms": 150.16089999971882
+    },
+    {
+      "client": 7,
+      "ms": 150.66550000028656
+    },
+    {
+      "client": 8,
+      "ms": 158.1638000006933
+    },
+    {
+      "client": 9,
+      "ms": 131.56309999976656
+    }
+  ],
+  "files": {
+    "/index.html": 516,
+    "/assets/index-D4fCgDM4.css": 5448,
+    "/assets/index-EbDDj-50.js": 1385114,
+    "/model_cache/index.json": 148613,
+    "/model_cache/IV-2/excavation_surface.vtp": 5099246,
+    "/model_cache/r6_camera_bounds.vtp": 603,
+    "/model_cache/IV-2/sections/slice_x_48.vtp": 826917
+  },
+  "median_ms": 151.28479999975752,
+  "p95_ms": 158.1638000006933,
+  "failures": 0,
+  "seconds": 0.1592415000004621,
+  "cpu_seconds": 0.28125,
+  "cpu_percent_one_core": 176.6185322288372,
+  "server_peak": 35860480
+}

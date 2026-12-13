@@ -1,0 +1,84 @@
+{
+  "steps": {
+    "pixels": 842720,
+    "different": 0,
+    "delta_gt16": 0,
+    "fraction_gt16": 0.0
+  },
+  "diagnostics": {
+    "old_size": [
+      1200,
+      1744
+    ],
+    "new_size": [
+      1200,
+      1808
+    ]
+  },
+  "pit": {
+    "pixels": 15300000,
+    "different": 1639,
+    "delta_gt16": 1637,
+    "fraction_gt16": 0.00010699346405228759
+  },
+  "case_A": {
+    "pixels": 7056000,
+    "different": 0,
+    "delta_gt16": 0,
+    "fraction_gt16": 0.0
+  },
+  "case_B": {
+    "pixels": 7056000,
+    "different": 0,
+    "delta_gt16": 0,
+    "fraction_gt16": 0.0
+  },
+  "case_C": {
+    "pixels": 7056000,
+    "different": 824,
+    "delta_gt16": 824,
+    "fraction_gt16": 0.00011678004535147392
+  },
+  "case_D": {
+    "pixels": 7056000,
+    "different": 3688,
+    "delta_gt16": 3673,
+    "fraction_gt16": 0.0005205498866213152
+  },
+  "case_E": {
+    "pixels": 7056000,
+    "different": 0,
+    "delta_gt16": 0,
+    "fraction_gt16": 0.0
+  },
+  "case_F": {
+    "pixels": 7056000,
+    "different": 3464,
+    "delta_gt16": 2993,
+    "fraction_gt16": 0.00042417800453514737
+  },
+  "surface_a": {
+    "pixels": 4455000,
+    "different": 570,
+    "delta_gt16": 553,
+    "fraction_gt16": 0.00012413019079685747
+  },
+  "surface_b": {
+    "pixels": 4455000,
+    "different": 570,
+    "delta_gt16": 553,
+    "fraction_gt16": 0.00012413019079685747
+  },
+  "detail_a": {
+    "pixels": 4455000,
+    "different": 0,
+    "delta_gt16": 0,
+    "fraction_gt16": 0.0
+  },
+  "detail_b": {
+    "pixels": 4455000,
+    "different": 0,
+    "delta_gt16": 0,
+    "fraction_gt16": 0.0
+  }
+}

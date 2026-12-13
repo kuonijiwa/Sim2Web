@@ -139,3 +139,32 @@ def test_no_continuum_elements_is_an_error(tmp_path, monkeypatch, elements):
     out = tmp_path / "job.vtu"
     assert module.main(["x", "job.odb", str(out)]) == 2
     assert not out.exists()
+
+@pytest.mark.parametrize("kind,cell,count", [("C3D10M",24,10), ("C3D15",26,18), ("C3D20R",25,27)])
+def test_quadratic(monkeypatch,tmp_path,kind,cell,count):
+    import vtk
+    high=vtk.vtkGenericCell()
+    high.SetCellType(cell)
+    nodes=np.asarray(high.GetParametricCoords()).reshape(-1,3)
+    field=nodes[:,0]**2 + nodes[:,1]*nodes[:,2]
+    u=_Field({None:[_Obj(nodeLabel=i+1,data=(v,0.,0.)) for i,v in enumerate(field)]})
+    s=_Field({"NODAL":[_Obj(nodeLabel=i+1,data=(v,)*6) for i,v in enumerate(field)]},LABELS)
+    mod=_load(monkeypatch,nodes,[(kind,list(range(1,len(nodes)+1)))],{"U":u,"S":s})
+    for mode in ("subdivide","corner"):
+        path=tmp_path/(mode+".vtu")
+        assert mod.main(["x","test.odb",str(path),"--quadratic",mode])==0
+        m=pv.read(path)
+        assert m.n_cells==(8 if mode=="subdivide" else 1)
+        assert m.n_points==(count if mode=="subdivide" else len(nodes))
+        assert np.all(m.cell_data["Source_Cell_ID"]==1)
+        assert m.point_data["Interpolated_Node"].sum()==m.n_points-len(nodes)
+        x,y,z=m.points.T
+        for key in ("S","U"):
+            np.testing.assert_allclose(m.point_data[key][:,0],x*x+y*z,atol=1e-12)
+        # VTK's signed volume is negative even for its canonical wedge.
+        # Check each affine child against the reference Jacobian instead.
+        axes = {24: [1, 2, 3], 26: [1, 2, 3], 25: [1, 3, 4]}[cell]
+        for i in range(m.n_cells):
+            corners = m.get_cell(i).points
+            det = np.linalg.det(corners[axes] - corners[0])
+            assert det == pytest.approx(1 / m.n_cells)

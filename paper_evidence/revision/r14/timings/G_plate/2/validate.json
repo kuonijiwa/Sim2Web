@@ -1,0 +1,20 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "validate",
+    "C:\\swv_r4_20261121\\abaqus\\plate.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\G_plate\\site",
+    "--out",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\paper_evidence\\r14\\timings\\G_plate\\2\\validate"
+  ],
+  "exit_code": 0,
+  "seconds": 2.43454400007613,
+  "version": "0.2.1",
+  "runtime_package": "F:\\sim2web_r14_measurements\\release\\install\\sim2web\\__init__.py",
+  "start_utc": "2026-12-07T16:27:17.703676+00:00",
+  "cpu_busy_percent_before": 8.4,
+  "available_ram_bytes_before": 5178540032
+}

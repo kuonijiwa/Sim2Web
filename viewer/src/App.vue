@@ -2,6 +2,8 @@
   <div class="shell">
     <div ref="viewport" class="viewport" @pointerdown="onPointerDown" @pointerup="onPointerUp"></div>
 
+    <span v-if="probe && centered" class="location-ring" aria-hidden="true"></span>
+
     <!-- Control panel -->
     <aside class="panel" :class="{ collapsed }">
       <header>
@@ -109,6 +111,16 @@
             <button @click="saveScreenshot">Save image</button>
             <button @click="copyLink">{{ copied ? 'Link copied' : 'Copy view link' }}</button>
           </div>
+          <template v-if="fieldMeta?.kind !== 'categorical'">
+            <select v-model="searchScope" aria-label="Search in" v-if="visibleObjects.length > 1">
+              <option value="">All visible objects</option>
+              <option v-for="obj in visibleObjects" :key="obj.id" :value="obj.id">{{ obj.label }}</option>
+            </select>
+            <div class="row">
+              <button @click="locate('min')">Locate minimum</button>
+              <button @click="locate('max')">Locate maximum</button>
+            </div>
+          </template>
           <p class="hint">Click a surface or section to read exact values and source identifiers.</p>
         </section>
 
@@ -138,8 +150,8 @@
         <table class="kv">
           <tr v-if="probe.position"><td>x, y, z</td><td>{{ probe.position.map(fmtPos).join(', ') }}</td></tr>
           <tr><td>Source_Cell_ID</td><td>{{ probe.sourceCell }}</td></tr>
-          <tr v-if="probe.sourcePoint !== null"><td>Source_Point_ID</td><td>{{ probe.sourcePoint }} <span class="muted">(nearest node)</span></td></tr>
-          <tr v-else-if="probe.isSection"><td>Vertex</td><td class="muted">interpolated (no source node)</td></tr>
+          <tr v-if="probe.sourcePoint !== null"><td>Source_Point_ID</td><td>{{ probe.sourcePoint }} <span class="muted">{{ probe.interpolated ? '(interpolated node)' : '(nearest node)' }}</span></td></tr>
+          <tr v-else-if="probe.isSection"><td>Vertex</td><td class="muted">{{ probe.vertex }} (interpolated)</td></tr>
           <tr v-for="row in probe.rows" :key="row.name" :class="{ active: row.name === fieldName }">
             <td>{{ row.label }}</td><td>{{ row.text }}</td>
           </tr>
@@ -155,6 +167,8 @@ import { computed, nextTick, onMounted, reactive, ref, watch } from 'vue';
 import LegendCard from './components/LegendCard.vue';
 import { COLORMAPS, formatValue } from './lib/colormaps.js';
 import { checkIndex, displayRange, groupedFields, nearestSectionIndex, sectionAxes } from './lib/indexModel.js';
+import { extremum } from './lib/extremum.js';
+import { request } from './lib/request.js';
 import { ProductLoader } from './lib/loader.js';
 import { Metrics, afterPaint } from './lib/metrics.js';
 import { Scene } from './lib/scene.js';
@@ -186,12 +200,14 @@ const axis = ref('x');
 const sectionIndex = ref(0);
 const legend = ref([]);
 const probe = ref(null);
+const centered = ref(false);
 const copied = ref(false);
 const perf = reactive({ startupBytes: 0, startupFiles: 0, firstRender: null, lastSwitch: null, lastSwitchCached: false, fps: null, heap: null });
 const colormaps = Object.keys(COLORMAPS);
 
 const metrics = new Metrics();
-const loader = new ProductLoader({ metrics });
+function onRetry(n) { status.value = 'Connection interrupted. Retrying ' + n + '/2…'; }
+const loader = new ProductLoader({ metrics, onRetry });
 let scene = null;
 let sectionToken = 0;
 
@@ -221,9 +237,8 @@ const ms = (v) => (Number.isFinite(v) ? `${v.toFixed(0)} ms` : '—');
 onMounted(async () => {
   metrics.mark('start');
   try {
-    const response = await fetch(url(INDEX_URL.replace(/^.*model_cache\//, 'model_cache/')));
-    if (!response.ok) throw new Error(`Cannot read ${INDEX_URL} (HTTP ${response.status})`);
-    index.value = checkIndex(await response.json());
+    const indexUrl = url(INDEX_URL.replace(/^.*model_cache\//, 'model_cache/'));
+    index.value = checkIndex(await request(indexUrl, r => r.json(), onRetry));
     metrics.mark('index');
     document.title = index.value.viewer?.title || 'Sim2Web';
     const v = index.value.viewer || {};
@@ -249,6 +264,7 @@ onMounted(async () => {
     await nextTick();
     scene = new Scene(viewport.value, { background: v.background || [1, 1, 1] });
     await loadStage();
+    scene.renderer.getActiveCamera().onModified(() => { centered.value = false; });
     if (saved.cam) scene.setCamera(saved.cam); else scene.resetCamera();
     scene.setParallel(parallel.value);
     await afterPaint();
@@ -322,8 +338,20 @@ async function loadSection({ silent = false } = {}) {
   const target = url(entry.file);
   const cached = loader.has(target);
   const t0 = performance.now();
-  const data = await loader.load(target, { role: 'section' });
+  let data;
+  if (!silent) error.value = '';
+  try {
+    data = await loader.load(target, { role: 'section' });
+  } catch (e) {
+    if (token !== sectionToken) return;
+    if (silent) throw e;
+    scene.setVisible('section', false);
+    scene.render();
+    error.value = e.message;
+    return;
+  }
   if (token !== sectionToken) return; // a newer request superseded this one
+  if (lastHit?.id === 'section') clearProbe();
   scene.setData('section', data);
   scene.setVisible('section', true);
   scene.setOpacity('section', 1);
@@ -332,6 +360,7 @@ async function loadSection({ silent = false } = {}) {
     await afterPaint();
     const dt = performance.now() - t0;
     metrics.sectionSwitches.push({ axis: axis.value, value: entry.value, ms: dt, cached, bytes: entry.bytes });
+    status.value = 'Ready';
     perf.lastSwitch = dt;
     perf.lastSwitchCached = cached;
   }
@@ -399,7 +428,8 @@ function recolor() {
     name: meta.name, association: meta.association, kind: meta.kind, min: r.min, max: r.max,
     bands: bands.value, colormap: colormap.value, categories: meta.categories || [],
   });
-  if (probe.value) refreshProbe();
+  if (lastHit?.value !== undefined) clearProbe();
+  else if (probe.value) refreshProbe();
   scene.render();
 }
 
@@ -418,8 +448,40 @@ async function onPointerUp(e) {
   refreshProbe();
 }
 
+const searchScope = ref('');
+const visibleObjects = computed(() => {
+  const visible = (stage.value?.layers || []).filter(l => layerState[l.id]?.visible && layerState[l.id].opacity > 0)
+    .map(l => ({ id: 'layer:' + l.id, label: l.label }));
+  if (sectionOn.value && sections.value.length) visible.push({ id: 'section', label: 'Current section' });
+  return visible;
+});
+watch(visibleObjects, list => {
+  if (!list.some(o => o.id === searchScope.value)) searchScope.value = '';
+  if (lastHit && !list.some(o => o.id === lastHit.id)) clearProbe();
+});
+
+function locate(direction) {
+  const hit = extremum(scene.actors, fieldMeta.value, direction, searchScope.value);
+  if (!hit) {
+    clearProbe();
+    status.value = 'No finite values in the selected objects';
+    return;
+  }
+  lastHit = hit;
+  const camera = scene.getCamera();
+  for (let j = 0; j < 3; j++) {
+    camera[j] += hit.position[j] - camera[j + 3];
+    camera[j + 3] = hit.position[j];
+  }
+  scene.setCamera(camera);
+  refreshProbe();
+  centered.value = true;
+  status.value = direction === 'min' ? 'Minimum located' : 'Maximum located';
+}
+
 let lastHit = null;
 function refreshProbe() {
+  centered.value = false;
   const hit = lastHit;
   if (!hit) return;
   const data = hit.data;
@@ -438,13 +500,14 @@ function refreshProbe() {
       if (d < best) { best = d; nearest = pid; }
     }
   } catch (err) { nearest = null; }
+  if (hit.pointId != null) nearest = hit.pointId;
   const rows = [];
   for (const [name, meta] of Object.entries(index.value.fields)) {
     let value = null;
     if (meta.association === 'cell') value = cd.getArrayByName(name)?.getData()[hit.cellId];
     else if (nearest !== null) value = pd.getArrayByName(name)?.getData()[nearest];
     if (value === undefined || value === null) continue;
-    let text = formatValue(Number(value));
+    let text = hit.value !== undefined && name === fieldName.value ? String(value) : formatValue(Number(value));
     if (meta.kind === 'categorical') text = meta.categories?.find((c) => c.code === Number(value))?.label ?? String(value);
     else if (meta.unit) text += ` ${meta.unit}`;
     rows.push({ name, label: meta.label, text });
@@ -454,8 +517,9 @@ function refreshProbe() {
   const layer = isSection ? `Section ${axis.value.toUpperCase()} = ${fmtPos(sections.value[sectionIndex.value]?.value)} ${lengthUnit.value}`
     : st.layers.find((l) => `layer:${l.id}` === hit.id)?.label || hit.id;
   probe.value = {
-    layer, isSection, position: hit.position ? Array.from(hit.position) : null,
+    layer, isSection, vertex: nearest, position: hit.position ? Array.from(hit.position) : null,
     sourceCell: cellIds ? cellIds.getData()[hit.cellId] : '—',
+    interpolated: nearest !== null && pd.getArrayByName('Interpolated_Node')?.getData()[nearest] === 1,
     sourcePoint: spid && nearest !== null ? spid.getData()[nearest] : null,
     rows,
   };
@@ -593,12 +657,18 @@ button.link { border: none; background: none; color: #2f66c8; padding: 0 4px; }
 .status { padding: 8px 14px; font-size: 11px; color: #7b8794; border-top: 1px solid #eef1f5; }
 .status.error { color: #b42318; background: #fff4f2; }
 details summary { font-size: 10.5px; text-transform: uppercase; letter-spacing: .06em; color: #6b7785; cursor: pointer; }
+/* Keep the focal point visible even when another surface occludes the 3D marker. */
+.location-ring { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  pointer-events: none; width: 19px; height: 19px; border: 3px solid #ffde25;
+  border-radius: 50%; box-shadow: 0 0 0 2px #172033, inset 0 0 0 1px #172033; }
+.probe .kv { table-layout: fixed; }
+.probe .kv td { white-space: normal; overflow-wrap: anywhere; }
 .kv { width: 100%; border-collapse: collapse; font-size: 11.5px; margin-top: 6px; }
 .kv td { padding: 3px 4px; vertical-align: top; border-bottom: 1px solid #f2f4f7; }
-.kv td:first-child { color: #6b7785; white-space: nowrap; }
+.kv td:first-child { color: #6b7785; }
 .kv tr.active td { font-weight: 700; color: #1f2d3d; }
 .right { position: absolute; right: 12px; bottom: 12px; display: flex; flex-direction: column; gap: 10px; align-items: flex-end; z-index: 5; }
-.probe { background: rgba(255,255,255,.97); border: 1px solid #dfe3ea; border-radius: 10px; padding: 8px 10px; width: 330px;
+.probe { background: rgba(255,255,255,.97); border: 1px solid #dfe3ea; border-radius: 10px; padding: 8px 10px; width: 454px;
   max-height: 50vh; overflow: auto; box-shadow: 0 6px 20px rgba(0,0,0,.08); }
 .probe-head { display: flex; justify-content: space-between; font-size: 12px; }
 @media (max-width: 720px) {

@@ -1,0 +1,151 @@
+[test] 16 points, 2 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 2
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\gap_0\site\model_cache\index.json
+[test] 16 points, 2 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 0
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\gap_1e-05\site\model_cache\index.json
+[test] 16 points, 2 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 0
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\gap_0.0001\site\model_cache\index.json
+[test] 16 points, 2 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 0
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\gap_0.001\site\model_cache\index.json
+[test] 16 points, 2 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 0
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\gap_0.01\site\model_cache\index.json
+[test] 16 points, 2 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 0
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\gap_0.01999\site\model_cache\index.json
+[test] 16 points, 2 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 0
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\gap_0.02\site\model_cache\index.json
+[test] 16 points, 2 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 0
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\gap_0.02001\site\model_cache\index.json
+[test] 16 points, 2 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 0
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\gap_0.1\site\model_cache\index.json
+[test] 24 points, 3 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 3
+[test] internal block-contact faces removed from the exterior: 4
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\thin_0.01\site\model_cache\index.json
+[test] 24 points, 3 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 3
+[test] internal block-contact faces removed from the exterior: 4
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\thin_0.05\site\model_cache\index.json
+[test] 24 points, 3 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 3
+[test] internal block-contact faces removed from the exterior: 4
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\thin_0.1\site\model_cache\index.json
+[test] 24 points, 3 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 3
+[test] internal block-contact faces removed from the exterior: 4
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\thin_0.5\site\model_cache\index.json
+[test] 24 points, 3 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 3
+[test] internal block-contact faces removed from the exterior: 4
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\thin_1\site\model_cache\index.json
+[test] 26 points, 5 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 5
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\nonconforming_2\site\model_cache\index.json
+[test] 90 points, 29 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 29
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\shifted_2\site\model_cache\index.json
+[test] 40 points, 10 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 10
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\nonconforming_3\site\model_cache\index.json
+[test] 146 points, 53 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 53
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\shifted_3\site\model_cache\index.json
+[test] 32 points, 4 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 4
+[test] internal block-contact faces removed from the exterior: 6
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\parallel_1\site\model_cache\index.json
+[test] 48 points, 8 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 4
+[test] internal block-contact faces removed from the exterior: 6
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\parallel_2\site\model_cache\index.json
+[test] 96 points, 20 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 4
+[test] internal block-contact faces removed from the exterior: 6
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\parallel_5\site\model_cache\index.json
+[test] 32 points, 4 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 4
+[test] internal block-contact faces removed from the exterior: 8
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\crossing\site\model_cache\index.json
+[test] 200 points, 96 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 24
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\sine\site\model_cache\index.json
+[test] 16 points, 3 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 1
+[test] internal block-contact faces removed from the exterior: 0
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\step\site\model_cache\index.json
+[test] 32 points, 6 cells
+[test] void cells: 0 (disabled)
+[test] connected mesh regions (blocks): 2
+[test] internal block-contact faces removed from the exterior: 6
+[test] layers: ['exterior'], sections: 0
+Index written to F:\sim2web_r16_measurements\contacts\step_with_contact\site\model_cache\index.json
+Models: 25 face-multiset differences: []

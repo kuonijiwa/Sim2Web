@@ -1,0 +1,19 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "pip",
+    "wheel",
+    "F:\\sim2web_r17_measurements\\package-2zbeeyqn",
+    "--no-deps",
+    "--no-build-isolation",
+    "-w",
+    "F:\\sim2web_r17_measurements\\candidate"
+  ],
+  "cpu": 9.6,
+  "free": 6989049856,
+  "start": "2026-12-13T14:16:18.269046+00:00",
+  "seconds": 3.3407501000001503,
+  "exit_code": 0,
+  "peak_wset": 58327040
+}

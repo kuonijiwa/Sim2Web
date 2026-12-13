@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\paper_evidence\\r14\\figure_check\\render_case_c.py",
+    "C:\\swv_r4_20261121\\pv_baselines_corrected\\C\\surface.vtp",
+    "F:\\sim2web_r14_measurements\\C\\site\\model_cache\\slopemodel\\exterior_surface.vtp",
+    "F:\\sim2web_r14_measurements\\figures\\plots"
+  ],
+  "seconds": 7.412170299794525,
+  "exit_code": 0
+}

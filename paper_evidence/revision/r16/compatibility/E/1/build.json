@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "F:\\sim2web_r16\\examples\\ogs_slope\\sim2web.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r16_measurements\\E\\site"
+  ],
+  "exit_code": 0,
+  "seconds": 3.8850459000095725,
+  "start_utc": "2026-12-08T02:11:35.883617+00:00",
+  "cpu_percent_before": 8.8,
+  "available_bytes_before": 5669707776
+}

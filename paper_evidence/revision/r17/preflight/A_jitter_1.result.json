@@ -1,0 +1,16 @@
+{
+  "k": "A",
+  "mode": "jitter",
+  "trial": "1",
+  "errors": [],
+  "requests": [],
+  "switches": [],
+  "retry": [],
+  "browser": "161.0.8198.0",
+  "latencies": [
+    30
+  ],
+  "path": "/index.html?prefetch=0#field=TotalDisplacement&axis=x&pos=48&section=1&parallel=1&range=full&layers=excavation%3A0%3A1%2Cr6_camera_bounds%3A1%3A0&cam=1484.4499778747545%2C21.699996948242102%2C10.912275314331051%2C65.2499961853025%2C21.699996948242102%2C10.912275314331051%2C0%2C0%2C1%2C65.44719999999992",
+  "failure": "TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:61573/index.html?prefetch=0#field=TotalDisplacement&axis=x&pos=48&section=1&parallel=1&range=full&layers=excavation%3A0%3A1%2Cr6_camera_bounds%3A1%3A0&cam=1484.4499778747545%2C21.699996948242102%2C10.912275314331051%2C65.2499961853025%2C21.699996948242102%2C10.912275314331051%2C0%2C0%2C1%2C65.44719999999992\", waiting until \"load\"\u001b[22m\n",
+  "ok": false
+}

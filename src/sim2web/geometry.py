@@ -304,7 +304,9 @@ def enclosed_faces(surface, solid, gap_tolerance=None, candidates=None, *, cover
     if not faces.size or gap <= 0:
         return mask
     shell = solid.extract_surface(pass_pointid=False, pass_cellid=True)
-    if "Source_Cell_ID" in surface.cell_data and "Source_Cell_ID" in shell.cell_data:
+    if "VTU_Cell_ID" in surface.cell_data and "VTU_Cell_ID" in shell.cell_data:
+        owner_key = "VTU_Cell_ID"
+    elif "Source_Cell_ID" in surface.cell_data and "Source_Cell_ID" in shell.cell_data:
         owner_key = "Source_Cell_ID"
     elif "vtkOriginalCellIds" in surface.cell_data:
         owner_key = "vtkOriginalCellIds"

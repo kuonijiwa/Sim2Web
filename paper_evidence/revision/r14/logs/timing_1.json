@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "G:\\成果\\papers\\02\\SimWebView\\paper_evidence\\r14\\run_cases.py",
+    "A",
+    "B",
+    "C",
+    "D",
+    "F",
+    "--trials",
+    "3"
+  ],
+  "exit_code": 0,
+  "seconds": 7107.039889700012
+}

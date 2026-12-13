@@ -1,0 +1,8 @@
+[final] 729 points, 512 cells
+[final] stress order XX,YY,ZZ,XY,YZ,XZ (file ComponentName attributes)
+[final] void cells: 12 (field:void)
+[final] connected mesh regions (blocks): 1
+[final] internal faces: auto -> keep
+[final] layers: ['exterior', 'excavation'], sections: 9
+Index written to F:\sim2web_r13_measurements\scale\smoke\site\model_cache\index.json
+[final] files=11 exact arrays=74 (mismatches 2), interpolated arrays=36, max interpolation nRMSE=2.459e-08, failures=2

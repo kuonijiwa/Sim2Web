@@ -1,0 +1,4 @@
+G:\成果\papers\02\SimWebView\paper_evidence\r13\T5_sections\abaqus_check.py:11: UserWarning: Reading `.npy` or `.npz` file required additional header parsing as it was created on Python 2. Save the file again to speed up loading and avoid this warning.
+  types=[k.decode() for k in raw["types"]];pt=raw["points"]
+G:\成果\papers\02\SimWebView\paper_evidence\r13\T5_sections\abaqus_check.py:15: UserWarning: Reading `.npy` or `.npz` file required additional header parsing as it was created on Python 2. Save the file again to speed up loading and avoid this warning.
+  cells=[];vt=[];dev=[];frac=[];idx=raw["connectivity"];offs=raw["offsets"]

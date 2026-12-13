@@ -1,0 +1,189 @@
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\core\filters\__init__.py", line 45 in _update_alg
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\core\utilities\reader.py", line 427 in read
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\core\utilities\fileio.py", line 306 in read
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\_deprecate_positional_args.py", line 245 in inner_f
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 114 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\writer.py", line 28 in sha256_file
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 115 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+[final] 10124352 points, 9984600 cells
+[final] stress order XX,YY,ZZ,XY,YZ,XZ (file ComponentName attributes)
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\core\filters\__init__.py", line 45 in _update_alg
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\core\filters\data_object.py", line 2407 in cell_centers
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\_deprecate_positional_args.py", line 245 in inner_f
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\checks.py", line 28 in stress_unit_check
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 126 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\fields.py", line 52 in symmetric_tensor
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\fields.py", line 63 in principal_values
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\fields.py", line 111 in derive_fields
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 133 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\numpy\linalg\linalg.py", line 1181 in eigvalsh
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\fields.py", line 63 in principal_values
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\fields.py", line 111 in derive_fields
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 133 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\numpy\linalg\linalg.py", line 1181 in eigvalsh
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\fields.py", line 63 in principal_values
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\fields.py", line 111 in derive_fields
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 133 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\numpy\linalg\linalg.py", line 1181 in eigvalsh
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\fields.py", line 63 in principal_values
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\fields.py", line 111 in derive_fields
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 133 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+[final] void cells: 197843 (field:void)
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\core\filters\__init__.py", line 45 in _update_alg
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\core\filters\data_set.py", line 4219 in extract_cells
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\_deprecate_positional_args.py", line 245 in inner_f
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 31 in partition
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 152 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\core\filters\__init__.py", line 45 in _update_alg
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\core\filters\data_set.py", line 4219 in extract_cells
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\_deprecate_positional_args.py", line 245 in inner_f
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 31 in partition
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 152 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 251 in _regions_in_input_order
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 231 in count_regions
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 158 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 251 in _regions_in_input_order
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 231 in count_regions
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 158 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 251 in _regions_in_input_order
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 231 in count_regions
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 158 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 251 in _regions_in_input_order
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 231 in count_regions
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 158 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 251 in _regions_in_input_order
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 231 in count_regions
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 158 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 251 in _regions_in_input_order
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 231 in count_regions
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 158 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 251 in _regions_in_input_order
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 231 in count_regions
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 158 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 251 in _regions_in_input_order
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 231 in count_regions
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 158 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 251 in _regions_in_input_order
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 231 in count_regions
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 158 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+[final] connected mesh regions (blocks): 1
+Timeout (0:00:02)!
+Thread 0x00008b3c (most recent call first):
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\core\filters\__init__.py", line 45 in _update_alg
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\core\filters\data_object.py", line 2472 in cell_data_to_point_data
+  File "C:\swv_r4_20261121\venv\Lib\site-packages\pyvista\_deprecate_positional_args.py", line 245 in inner_f
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\geometry.py", line 53 in with_display_points
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 161 in build_stage
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\pipeline.py", line 287 in build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 18 in _cmd_build
+  File "G:\\u6210\u679c\papers\02\SimWebView\src\sim2web\cli.py", line 192 in main
+  File "<string>", line 1 in <module>
+[final] internal faces: auto -> keep

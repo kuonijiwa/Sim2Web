@@ -1,0 +1,25 @@
+{
+  "source": "I-1.vtu",
+  "sha256": "bd50ef42bdca1453daa52cf41ac79bf8c7481be02dfe6cd120943f0c202857e8",
+  "coordinates": "float64",
+  "displacement": "float64",
+  "stress": "float64",
+  "order": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "names": [
+    "XX",
+    "YY",
+    "ZZ",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "method": "configuration, matches file",
+  "stress_association": "cell"
+}

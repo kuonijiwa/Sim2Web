@@ -1,0 +1,18 @@
+{
+  "case": "F",
+  "trial": 1,
+  "host_cpu_busy_percent_before": 23.629242819843345,
+  "host_free_physical_MiB_before": 6406.39453125,
+  "action": "build",
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "F:\\sim2web_r13_measurements\\t6\\F\\sim2web.yaml"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 52.24671079986729,
+  "stdout_tail": "[kala_final] 442373 points, 393228 cells\n[kala_final] stress order XX,YY,ZZ,XY,XZ,YZ (file ComponentName attributes)\n[kala_final] void cells: 0 (disabled)\n[kala_final] connected mesh regions (blocks): 47384\n[kala_final] internal block-contact faces removed from the exterior: 673628\n[kala_final] layers: ['exterior'], sections: 150\nIndex written to F:\\sim2web_r13_measurements\\t6\\F\\site\\model_cache\\index.json\nPackage: F:\\sim2web_r13_measurements\\t6\\F\\site\n",
+  "stderr_tail": ""
+}

@@ -1,11 +1,14 @@
 // Fetching and parsing VTP products with timing, transfer accounting and an LRU cache.
 import vtkXMLPolyDataReader from '@kitware/vtk.js/IO/XML/XMLPolyDataReader';
 
+import { request } from './request.js';
+
 export class ProductLoader {
-  constructor({ capacity = 24, metrics }) {
+  constructor({ capacity = 24, metrics, onRetry }) {
     this.capacity = capacity;
     this.cache = new Map(); // url -> Promise<polydata>
     this.metrics = metrics;
+    this.onRetry = onRetry;
   }
 
   has(url) {
@@ -29,9 +32,7 @@ export class ProductLoader {
 
   async #fetchAndParse(url, role, prefetch) {
     const t0 = performance.now();
-    const response = await fetch(url);
-    if (!response.ok) throw new Error(`HTTP ${response.status} for ${url}`);
-    const buffer = await response.arrayBuffer();
+    const buffer = await request(url, r => r.arrayBuffer(), prefetch ? null : this.onRetry);
     const t1 = performance.now();
     const reader = vtkXMLPolyDataReader.newInstance();
     reader.parseAsArrayBuffer(buffer);

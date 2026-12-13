@@ -253,7 +253,7 @@ def cell_restricted_check(mesh, source, arrays, flagged, tolerance_by_field):
     (vertices on a displacement discontinuity, e.g. a block contact).
     """
     poly_of_vertex, starts = _vertex_cells(mesh)
-    src_cell = np.asarray(mesh.cell_data["Source_Cell_ID"])
+    src_cell = np.asarray(mesh.cell_data["VTU_Cell_ID" if "VTU_Cell_ID" in mesh.cell_data else "Source_Cell_ID"])
     names = list(arrays)
     worst = {n: 0.0 for n in names}
     on_discontinuity = 0
@@ -332,10 +332,14 @@ def validate_package(cfg: CaseConfig, sections: str | int = "all", log=print) ->
             if path.stat().st_size != product["bytes"] or sha256_file(path) != product["sha256"]:
                 failures.append(f"{product['file']}: size/hash differs from index")
             mesh = pv.read(path)
-            ids = np.asarray(mesh.cell_data["Source_Cell_ID"])
+            ids = np.asarray(mesh.cell_data["VTU_Cell_ID" if "VTU_Cell_ID" in mesh.cell_data else "Source_Cell_ID"])
             if not np.issubdtype(ids.dtype, np.integer) or ids.min() < 0 or ids.max() >= source.n_cells:
                 failures.append(f"{product['file']}: invalid Source_Cell_ID")
                 continue
+            if "Abaqus_Element_Label" in source.cell_data:
+                expected = np.asarray(source.cell_data["Abaqus_Element_Label"])[ids]
+                if not np.array_equal(mesh.cell_data["Source_Cell_ID"], expected):
+                    failures.append(f"{product['file']}: invalid Abaqus parent ID")
             for name, ref in cell_ref.items():
                 if name not in mesh.cell_data:
                     failures.append(f"{product['file']}: missing CellData {name}")

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "--disable-warnings"
+  ],
+  "exit_code": 0,
+  "seconds": 26.26050960016437,
+  "start_utc": "2026-12-08T01:54:17.845852+00:00",
+  "cpu_percent_before": 34.7,
+  "available_bytes_before": 1150816256
+}

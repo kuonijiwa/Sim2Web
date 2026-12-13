@@ -1,0 +1,66 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\examples\\3dec_slope_case_f\\sim2web.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\F\\site"
+  ],
+  "exit_code": 0,
+  "seconds": 157.07116360007785,
+  "version": "0.2.1",
+  "start_utc": "2026-12-07T12:39:51.924133+00:00",
+  "cpu_busy_percent_before": 34.1,
+  "available_ram_bytes_before": 3064909824,
+  "stages": [
+    {
+      "id": "kala_final",
+      "source": {
+        "file": "kala_final.vtu",
+        "sha256": "2e02f30a8040c38a522bfd5b57370eb26dd904293c505de4e324ea6977e4bd3f",
+        "bytes": 74976421,
+        "points": 442373,
+        "cells": 393228
+      },
+      "layers": [
+        {
+          "id": "exterior",
+          "label": "Exterior surface",
+          "kind": "exterior",
+          "role": "primary",
+          "file": "model_cache/kala_final/exterior_surface.vtp",
+          "bytes": 2443356,
+          "sha256": "217b350779eeb6a940bd480b21f591e4e34e6c313ab0d446d0787ab5c1022e46",
+          "points": 31892,
+          "cells": 20083,
+          "point_arrays": [
+            "Source_Point_ID",
+            "Stress_Max_Principal_DisplayOnly",
+            "Stress_Mid_Principal_DisplayOnly",
+            "Stress_Min_Principal_DisplayOnly",
+            "Stress_XX_DisplayOnly",
+            "Stress_YY_DisplayOnly",
+            "Stress_ZZ_DisplayOnly",
+            "TotalDisplacement",
+            "X_Disp",
+            "Y_Disp",
+            "Z_Disp"
+          ],
+          "cell_arrays": [
+            "Source_Cell_ID",
+            "Stress_Max_Principal",
+            "Stress_Mid_Principal",
+            "Stress_Min_Principal",
+            "Stress_XX",
+            "Stress_YY",
+            "Stress_ZZ"
+          ]
+        }
+      ],
+      "sections": 150
+    }
+  ],
+  "package_bytes": 123596591
+}

@@ -1,0 +1,17 @@
+{
+  "a": {
+    "faces": 10395,
+    "area": 103749.65381173904,
+    "uncovered_area": 3.20942203098072e-07
+  },
+  "b": {
+    "faces": 0,
+    "area": 0,
+    "uncovered_area": 0
+  },
+  "c": {
+    "faces": 0,
+    "area": 0,
+    "uncovered_area": 0
+  }
+}

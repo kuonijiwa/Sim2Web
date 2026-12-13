@@ -1,0 +1,318 @@
+[
+  {
+    "threshold_MPa": 1e-08,
+    "actual_void": 0,
+    "unloaded": 1,
+    "detached": 16,
+    "residual": 2,
+    "classified_void": [
+      0,
+      1,
+      16
+    ],
+    "diagnostics": {
+      "void_cells": 3,
+      "retained_cells": 14,
+      "strategy": "stress",
+      "null_threshold": 1e-08,
+      "contact_tolerance": 0.001,
+      "max_abs_stress_log10_bins": [
+        -4.0,
+        -3.0,
+        -2.0,
+        -1.0,
+        0.0
+      ],
+      "histogram_retained": [
+        0,
+        1,
+        0,
+        13
+      ],
+      "histogram_void": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "zero_stress_cells": 3,
+      "retained_min_max_abs_stress": 0.001,
+      "void_max_max_abs_stress": 0.0,
+      "near_null_retained_cells": 0,
+      "near_null_limit": 1e-06,
+      "label_agreement": {
+        "label_fields": [
+          "label"
+        ],
+        "label_void_cells": 1,
+        "jaccard": 0.3333333333333333,
+        "label_only": 0,
+        "criterion_only": 2
+      }
+    }
+  },
+  {
+    "threshold_MPa": 1e-06,
+    "actual_void": 0,
+    "unloaded": 1,
+    "detached": 16,
+    "residual": 2,
+    "classified_void": [
+      0,
+      1,
+      16
+    ],
+    "diagnostics": {
+      "void_cells": 3,
+      "retained_cells": 14,
+      "strategy": "stress",
+      "null_threshold": 1e-06,
+      "contact_tolerance": 0.001,
+      "max_abs_stress_log10_bins": [
+        -4.0,
+        -3.0,
+        -2.0,
+        -1.0,
+        0.0
+      ],
+      "histogram_retained": [
+        0,
+        1,
+        0,
+        13
+      ],
+      "histogram_void": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "zero_stress_cells": 3,
+      "retained_min_max_abs_stress": 0.001,
+      "void_max_max_abs_stress": 0.0,
+      "near_null_retained_cells": 0,
+      "near_null_limit": 9.999999999999999e-05,
+      "label_agreement": {
+        "label_fields": [
+          "label"
+        ],
+        "label_void_cells": 1,
+        "jaccard": 0.3333333333333333,
+        "label_only": 0,
+        "criterion_only": 2
+      }
+    }
+  },
+  {
+    "threshold_MPa": 0.0001,
+    "actual_void": 0,
+    "unloaded": 1,
+    "detached": 16,
+    "residual": 2,
+    "classified_void": [
+      0,
+      1,
+      16
+    ],
+    "diagnostics": {
+      "void_cells": 3,
+      "retained_cells": 14,
+      "strategy": "stress",
+      "null_threshold": 0.0001,
+      "contact_tolerance": 0.001,
+      "max_abs_stress_log10_bins": [
+        -4.0,
+        -3.0,
+        -2.0,
+        -1.0,
+        0.0
+      ],
+      "histogram_retained": [
+        0,
+        1,
+        0,
+        13
+      ],
+      "histogram_void": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "zero_stress_cells": 3,
+      "retained_min_max_abs_stress": 0.001,
+      "void_max_max_abs_stress": 0.0,
+      "near_null_retained_cells": 1,
+      "near_null_limit": 0.01,
+      "label_agreement": {
+        "label_fields": [
+          "label"
+        ],
+        "label_void_cells": 1,
+        "jaccard": 0.3333333333333333,
+        "label_only": 0,
+        "criterion_only": 2
+      }
+    }
+  },
+  {
+    "threshold_MPa": 0.001,
+    "actual_void": 0,
+    "unloaded": 1,
+    "detached": 16,
+    "residual": 2,
+    "classified_void": [
+      0,
+      1,
+      16
+    ],
+    "diagnostics": {
+      "void_cells": 3,
+      "retained_cells": 14,
+      "strategy": "stress",
+      "null_threshold": 0.001,
+      "contact_tolerance": 0.001,
+      "max_abs_stress_log10_bins": [
+        -4.0,
+        -3.0,
+        -2.0,
+        -1.0,
+        0.0
+      ],
+      "histogram_retained": [
+        0,
+        1,
+        0,
+        13
+      ],
+      "histogram_void": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "zero_stress_cells": 3,
+      "retained_min_max_abs_stress": 0.001,
+      "void_max_max_abs_stress": 0.0,
+      "near_null_retained_cells": 1,
+      "near_null_limit": 0.1,
+      "label_agreement": {
+        "label_fields": [
+          "label"
+        ],
+        "label_void_cells": 1,
+        "jaccard": 0.3333333333333333,
+        "label_only": 0,
+        "criterion_only": 2
+      }
+    }
+  },
+  {
+    "threshold_MPa": 0.002,
+    "actual_void": 0,
+    "unloaded": 1,
+    "detached": 16,
+    "residual": 2,
+    "classified_void": [
+      0,
+      1,
+      2,
+      16
+    ],
+    "diagnostics": {
+      "void_cells": 4,
+      "retained_cells": 13,
+      "strategy": "stress",
+      "null_threshold": 0.002,
+      "contact_tolerance": 0.001,
+      "max_abs_stress_log10_bins": [
+        -4.0,
+        -3.0,
+        -2.0,
+        -1.0,
+        0.0
+      ],
+      "histogram_retained": [
+        0,
+        0,
+        0,
+        13
+      ],
+      "histogram_void": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "zero_stress_cells": 3,
+      "retained_min_max_abs_stress": 1.0,
+      "void_max_max_abs_stress": 0.001,
+      "near_null_retained_cells": 0,
+      "near_null_limit": 0.2,
+      "separation_decades": 3.0,
+      "label_agreement": {
+        "label_fields": [
+          "label"
+        ],
+        "label_void_cells": 1,
+        "jaccard": 0.25,
+        "label_only": 0,
+        "criterion_only": 3
+      }
+    }
+  },
+  {
+    "threshold_MPa": 0.01,
+    "actual_void": 0,
+    "unloaded": 1,
+    "detached": 16,
+    "residual": 2,
+    "classified_void": [
+      0,
+      1,
+      2,
+      16
+    ],
+    "diagnostics": {
+      "void_cells": 4,
+      "retained_cells": 13,
+      "strategy": "stress",
+      "null_threshold": 0.01,
+      "contact_tolerance": 0.001,
+      "max_abs_stress_log10_bins": [
+        -4.0,
+        -3.0,
+        -2.0,
+        -1.0,
+        0.0
+      ],
+      "histogram_retained": [
+        0,
+        0,
+        0,
+        13
+      ],
+      "histogram_void": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "zero_stress_cells": 3,
+      "retained_min_max_abs_stress": 1.0,
+      "void_max_max_abs_stress": 0.001,
+      "near_null_retained_cells": 0,
+      "near_null_limit": 1.0,
+      "separation_decades": 3.0,
+      "label_agreement": {
+        "label_fields": [
+          "label"
+        ],
+        "label_void_cells": 1,
+        "jaccard": 0.25,
+        "label_only": 0,
+        "criterion_only": 3
+      }
+    }
+  }
+]

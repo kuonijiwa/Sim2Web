@@ -1,0 +1,62 @@
+[
+  {
+    "ms": 2107.100000000559,
+    "requests": [
+      "http://127.0.0.1:55076/assets/index-EbDDj-50.js",
+      "http://127.0.0.1:55076/assets/index-D4fCgDM4.css",
+      "http://127.0.0.1:55076/model_cache/index.json",
+      "http://127.0.0.1:55076/model_cache/IV-2/excavation_surface.vtp",
+      "http://127.0.0.1:55076/model_cache/r6_camera_bounds.vtp",
+      "http://127.0.0.1:55076/model_cache/IV-2/sections/slice_x_48.vtp",
+      "http://127.0.0.1:55076/favicon.ico"
+    ]
+  },
+  {
+    "ms": 2025.7000000001863,
+    "requests": [
+      "http://127.0.0.1:55076/assets/index-EbDDj-50.js",
+      "http://127.0.0.1:55076/assets/index-D4fCgDM4.css",
+      "http://127.0.0.1:55076/model_cache/index.json",
+      "http://127.0.0.1:55076/model_cache/IV-2/excavation_surface.vtp",
+      "http://127.0.0.1:55076/model_cache/r6_camera_bounds.vtp",
+      "http://127.0.0.1:55076/model_cache/IV-2/sections/slice_x_48.vtp",
+      "http://127.0.0.1:55076/favicon.ico"
+    ]
+  },
+  {
+    "ms": 2255.7999999998137,
+    "requests": [
+      "http://127.0.0.1:55076/assets/index-EbDDj-50.js",
+      "http://127.0.0.1:55076/assets/index-D4fCgDM4.css",
+      "http://127.0.0.1:55076/model_cache/index.json",
+      "http://127.0.0.1:55076/favicon.ico",
+      "http://127.0.0.1:55076/model_cache/IV-2/excavation_surface.vtp",
+      "http://127.0.0.1:55076/model_cache/r6_camera_bounds.vtp",
+      "http://127.0.0.1:55076/model_cache/IV-2/sections/slice_x_48.vtp"
+    ]
+  },
+  {
+    "ms": 2024.5999999996275,
+    "requests": [
+      "http://127.0.0.1:55076/assets/index-EbDDj-50.js",
+      "http://127.0.0.1:55076/assets/index-D4fCgDM4.css",
+      "http://127.0.0.1:55076/model_cache/index.json",
+      "http://127.0.0.1:55076/model_cache/IV-2/excavation_surface.vtp",
+      "http://127.0.0.1:55076/model_cache/r6_camera_bounds.vtp",
+      "http://127.0.0.1:55076/model_cache/IV-2/sections/slice_x_48.vtp",
+      "http://127.0.0.1:55076/favicon.ico"
+    ]
+  },
+  {
+    "ms": 1939.6000000005588,
+    "requests": [
+      "http://127.0.0.1:55076/assets/index-EbDDj-50.js",
+      "http://127.0.0.1:55076/assets/index-D4fCgDM4.css",
+      "http://127.0.0.1:55076/model_cache/index.json",
+      "http://127.0.0.1:55076/model_cache/IV-2/excavation_surface.vtp",
+      "http://127.0.0.1:55076/model_cache/r6_camera_bounds.vtp",
+      "http://127.0.0.1:55076/model_cache/IV-2/sections/slice_x_48.vtp",
+      "http://127.0.0.1:55076/favicon.ico"
+    ]
+  }
+]

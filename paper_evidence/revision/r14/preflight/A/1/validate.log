@@ -1,0 +1,8 @@
+[IV-2] files=133 exact arrays=935 (mismatches 0), interpolated arrays=528, max interpolation nRMSE=5.744e-08, failures=4
+Summary: G:\成果\papers\02\SimWebView\paper_evidence\r14\preflight\A\1\validate\validation_summary.json
+Pairs:   G:\成果\papers\02\SimWebView\paper_evidence\r14\preflight\A\1\validate\validation_pairs.csv
+FAILED:
+  IV-2: section_interpolation: X_Disp relative error 1.1815237620722257e-05 exceeds budget 1e-05
+  IV-2: section_interpolation: Y_Disp relative error 0.00013426302091949983 exceeds budget 1e-05
+  IV-2: section_interpolation: Z_Disp relative error 4.8257315765096825e-05 exceeds budget 1e-05
+  IV-2: section_interpolation: TotalDisplacement relative error 9.436966706216895e-05 exceeds budget 1e-05

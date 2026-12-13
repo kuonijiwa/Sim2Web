@@ -1,0 +1,12 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\probe.py"
+  ],
+  "cpu": 69.5,
+  "free": 6841741312,
+  "start": "2026-12-13T14:11:54.813905+00:00",
+  "seconds": 1.680874099999528,
+  "exit_code": 0,
+  "peak_wset": 116154368
+}

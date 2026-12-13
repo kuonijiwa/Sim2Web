@@ -1,0 +1,22 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "validate",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\examples\\flac3d_pit_case4\\sim2web.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\D\\site",
+    "--out",
+    "G:\\\u6210\u679c\\papers\\02\\SimWebView\\paper_evidence\\r14\\timings\\D\\2\\sample",
+    "--sections",
+    "10"
+  ],
+  "exit_code": 0,
+  "seconds": 10.646957899909467,
+  "version": "0.2.1",
+  "runtime_package": "F:\\sim2web_r14_measurements\\release\\install\\sim2web\\__init__.py",
+  "start_utc": "2026-12-07T15:22:29.169682+00:00",
+  "cpu_busy_percent_before": 16.0,
+  "available_ram_bytes_before": 4276985856
+}

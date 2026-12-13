@@ -1,0 +1,187 @@
+{
+  "k": "C",
+  "mode": "jitter",
+  "trial": "1",
+  "errors": [],
+  "requests": [
+    [
+      "/index.html",
+      200
+    ],
+    [
+      "/assets/index-D4fCgDM4.css",
+      200
+    ],
+    [
+      "/assets/index-EbDDj-50.js",
+      200
+    ],
+    [
+      "/model_cache/index.json",
+      200
+    ],
+    [
+      "/model_cache/r6_camera_bounds.vtp",
+      200
+    ],
+    [
+      "/model_cache/slopemodel/sections/slice_x_810.vtp",
+      200
+    ],
+    [
+      "/model_cache/slopemodel/exterior_surface.vtp",
+      200
+    ],
+    [
+      "/model_cache/slopemodel/sections/slice_x_570.vtp",
+      200
+    ],
+    [
+      "/model_cache/slopemodel/sections/slice_x_630.vtp",
+      200
+    ],
+    [
+      "/model_cache/slopemodel/sections/slice_x_690.vtp",
+      200
+    ],
+    [
+      "/model_cache/slopemodel/sections/slice_x_750.vtp",
+      200
+    ],
+    [
+      "/model_cache/slopemodel/sections/slice_x_870.vtp",
+      200
+    ],
+    [
+      "/model_cache/slopemodel/sections/slice_x_930.vtp",
+      200
+    ],
+    [
+      "/model_cache/slopemodel/sections/slice_x_990.vtp",
+      200
+    ],
+    [
+      "/model_cache/slopemodel/sections/slice_x_1050.vtp",
+      200
+    ],
+    [
+      "/model_cache/slopemodel/sections/slice_x_1110.vtp",
+      200
+    ],
+    [
+      "/model_cache/slopemodel/sections/slice_x_580.vtp",
+      200
+    ]
+  ],
+  "switches": [
+    {
+      "axis": "x",
+      "value": 570,
+      "ms": 295,
+      "cached": false,
+      "bytes": 472264
+    },
+    {
+      "axis": "x",
+      "value": 630,
+      "ms": 340,
+      "cached": false,
+      "bytes": 609924
+    },
+    {
+      "axis": "x",
+      "value": 690,
+      "ms": 339.69999999925494,
+      "cached": false,
+      "bytes": 741756
+    },
+    {
+      "axis": "x",
+      "value": 750,
+      "ms": 427.70000000018626,
+      "cached": false,
+      "bytes": 997512
+    },
+    {
+      "axis": "x",
+      "value": 870,
+      "ms": 411.29999999981374,
+      "cached": false,
+      "bytes": 866360
+    },
+    {
+      "axis": "x",
+      "value": 930,
+      "ms": 378.6000000005588,
+      "cached": false,
+      "bytes": 771148
+    },
+    {
+      "axis": "x",
+      "value": 990,
+      "ms": 312.5,
+      "cached": false,
+      "bytes": 697252
+    },
+    {
+      "axis": "x",
+      "value": 1050,
+      "ms": 309.69999999925494,
+      "cached": false,
+      "bytes": 608432
+    },
+    {
+      "axis": "x",
+      "value": 1110,
+      "ms": 279.19999999925494,
+      "cached": false,
+      "bytes": 506604
+    },
+    {
+      "axis": "x",
+      "value": 580,
+      "ms": 274.3999999994412,
+      "cached": false,
+      "bytes": 480240
+    }
+  ],
+  "retry": [],
+  "browser": "161.0.8198.0",
+  "latencies": [
+    59,
+    49,
+    31,
+    44,
+    70,
+    30,
+    59,
+    66,
+    69,
+    35,
+    31,
+    60,
+    31,
+    30,
+    44,
+    42,
+    61
+  ],
+  "path": "/index.html?prefetch=0#field=TotalDisplacement&axis=x&pos=810&section=1&parallel=1&range=full&layers=exterior%3A0%3A1%2Cr6_camera_bounds%3A1%3A0&cam=3672.5553477727626%2C369.99879913599165%2C2104.0694184715953%2C840%2C369.99879913599165%2C2104.0694184715953%2C0%2C0%2C1%2C410.7205254270506",
+  "status": "Ready",
+  "first": 2469.7999999998137,
+  "firstFiles": [
+    "/index.html",
+    "/assets/index-D4fCgDM4.css",
+    "/assets/index-EbDDj-50.js",
+    "/model_cache/index.json",
+    "/model_cache/r6_camera_bounds.vtp",
+    "/model_cache/slopemodel/sections/slice_x_810.vtp",
+    "/model_cache/slopemodel/exterior_surface.vtp"
+  ],
+  "bytes": {
+    "httpBytes": 3315610,
+    "incomingWsBytes": 0,
+    "outgoingWsBytes": 0
+  },
+  "ok": true
+}

@@ -1,0 +1,9 @@
+[gravity] 17493 points, 15360 cells
+[gravity] stress order XX,YY,ZZ,XY,YZ,XZ (configuration (file names no components))
+[gravity] stress unit Pa: consistent, equivalent unit weight 16.542 kN/m3
+[gravity] void cells: 0 (disabled)
+[gravity] connected mesh regions (blocks): 1
+[gravity] internal faces: auto -> keep
+[gravity] layers: ['exterior'], sections: 30
+Index written to F:\sim2web_r16_measurements\E\site\model_cache\index.json
+Package: F:\sim2web_r16_measurements\E\site

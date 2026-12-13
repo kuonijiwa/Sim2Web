@@ -1,0 +1,200 @@
+{
+  "A": {
+    "source": {
+      "file": "IV-2.vtu",
+      "sha256": "199507997ddcc2e6d1a43c581d42d12abe87915a10e6261fe236ce4b2f87c9b6",
+      "bytes": 225499841,
+      "points": 764381,
+      "cells": 1211385
+    },
+    "generator": {
+      "name": "sim2web",
+      "version": "0.2.0"
+    },
+    "stress": {
+      "label": "Normal stress σxx",
+      "unit": "MPa",
+      "association": "cell",
+      "kind": "continuous",
+      "source": "Stress",
+      "component_order": "XX,YY,ZZ,XY,XZ,YZ",
+      "sign_convention": "FLAC3D convention: tension positive, compression negative"
+    }
+  },
+  "B": {
+    "source": {
+      "file": "exac_23.vtu",
+      "sha256": "12123fb04aeca69d047e97657b2c6b20d4b42cee2752ceaac3262b1840b99032",
+      "bytes": 107876873,
+      "points": 316929,
+      "cells": 613688
+    },
+    "generator": {
+      "name": "sim2web",
+      "version": "0.2.0"
+    },
+    "stress": {
+      "label": "Normal stress σxx",
+      "unit": "Pa",
+      "association": "cell",
+      "kind": "continuous",
+      "source": "Stress",
+      "component_order": "XX,YY,ZZ,XY,XZ,YZ",
+      "sign_convention": "FLAC3D convention: tension positive, compression negative"
+    }
+  },
+  "C": {
+    "source": {
+      "file": "slopemodel.vtu",
+      "sha256": "8b5302c4113a398b97b88a782a3d4e0f410bcdf1f43f70e42cef8f7afff4ef45",
+      "bytes": 97224531,
+      "points": 599508,
+      "cells": 495965
+    },
+    "generator": {
+      "name": "sim2web",
+      "version": "0.2.0"
+    },
+    "stress": {
+      "label": "Normal stress σxx",
+      "unit": "MPa",
+      "association": "cell",
+      "kind": "continuous",
+      "source": "Stress",
+      "component_order": "XX,YY,ZZ,XY,XZ,YZ",
+      "sign_convention": "3DEC convention: tension positive, compression negative"
+    }
+  },
+  "D": {
+    "source": {
+      "file": "EXC12_dis.vtu",
+      "sha256": "5accc289db001aef9f82b2da766200fae75f406d564bf1084598d8e5962a1585",
+      "bytes": 102899853,
+      "points": 332510,
+      "cells": 548417
+    },
+    "generator": {
+      "name": "sim2web",
+      "version": "0.2.0"
+    },
+    "stress": {
+      "label": "Normal stress σxx",
+      "unit": "MPa",
+      "association": "cell",
+      "kind": "continuous",
+      "source": "Stress",
+      "component_order": "XX,YY,ZZ,XY,XZ,YZ",
+      "sign_convention": "FLAC3D convention: tension positive, compression negative"
+    }
+  },
+  "E": {
+    "source": {
+      "file": "slope_result_ts_1_t_1.000000.vtu",
+      "sha256": "be14eda4aedd992bd24b0ca453c05d8b01c898966d9ddf59b8e797d66d4925fa",
+      "bytes": 2737668,
+      "points": 17493,
+      "cells": 15360
+    },
+    "generator": {
+      "name": "sim2web",
+      "version": "0.2.0"
+    },
+    "stress": {
+      "label": "Normal stress σxx",
+      "unit": "Pa",
+      "association": "point",
+      "kind": "continuous",
+      "source": "sigma",
+      "component_order": "XX,YY,ZZ,XY,YZ,XZ",
+      "sign_convention": "OpenGeoSys convention: tension positive"
+    }
+  },
+  "F": {
+    "source": {
+      "file": "kala_final.vtu",
+      "sha256": "2e02f30a8040c38a522bfd5b57370eb26dd904293c505de4e324ea6977e4bd3f",
+      "bytes": 74976421,
+      "points": 442373,
+      "cells": 393228
+    },
+    "generator": {
+      "name": "sim2web",
+      "version": "0.2.0"
+    },
+    "stress": {
+      "label": "Normal stress σxx",
+      "unit": "MPa",
+      "association": "cell",
+      "kind": "continuous",
+      "source": "Stress",
+      "component_order": "XX,YY,ZZ,XY,XZ,YZ",
+      "sign_convention": "3DEC convention: tension positive, compression negative"
+    }
+  },
+  "G": {
+    "source": {
+      "file": "crankshaft.vtu",
+      "sha256": "415c0d5232f5a76d9506fe24f43958d9d12d62948c99c2ec9f0e77857a9a421e",
+      "bytes": 23219703,
+      "points": 138490,
+      "cells": 88226
+    },
+    "generator": {
+      "name": "sim2web",
+      "version": "0.2.0"
+    },
+    "stress": {
+      "label": "Normal stress σxx",
+      "unit": "",
+      "association": "point",
+      "kind": "continuous",
+      "source": "S",
+      "component_order": "XX,YY,ZZ,XY,XZ,YZ",
+      "sign_convention": ""
+    }
+  },
+  "G_plate": {
+    "source": {
+      "file": "plate.vtu",
+      "sha256": "7d7a72798017dd002fe8572e530f402b83ef00499d706393a776a021bcba6102",
+      "bytes": 965023,
+      "points": 6788,
+      "cells": 925
+    },
+    "generator": {
+      "name": "sim2web",
+      "version": "0.2.0"
+    },
+    "stress": {
+      "label": "Normal stress σxx",
+      "unit": "",
+      "association": "point",
+      "kind": "continuous",
+      "source": "S",
+      "component_order": "XX,YY,ZZ,XY,XZ,YZ",
+      "sign_convention": ""
+    }
+  },
+  "H": {
+    "source": {
+      "file": "moose.vtu",
+      "sha256": "ebe99d1de7548973cdf4761362f37e718c8c4f5b3e3ad140c83372cfb218d8e1",
+      "bytes": 6420,
+      "points": 16,
+      "cells": 7
+    },
+    "generator": {
+      "name": "sim2web",
+      "version": "0.2.0"
+    },
+    "stress": {
+      "label": "Normal stress σxx",
+      "unit": "",
+      "association": "cell",
+      "kind": "continuous",
+      "source": "stress",
+      "component_order": "XX,YY,ZZ,XY,YZ,ZX",
+      "sign_convention": ""
+    }
+  }
+}

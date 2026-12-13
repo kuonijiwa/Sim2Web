@@ -1,0 +1,3 @@
+Wrote F:\sim2web_r17_measurements\crankshaft_subdivide\crankshaft.vtu: 152538 nodes, 705808 cells; step Step-1, frame -1
+Stress components: S11,S22,S33,S12,S13,S23 -> XX,YY,ZZ,XY,XZ,YZ; position: nodal
+Instance codes: 0=PART-2-1

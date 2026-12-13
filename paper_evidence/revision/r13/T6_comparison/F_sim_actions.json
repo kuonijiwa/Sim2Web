@@ -1,0 +1,101 @@
+{
+  "actions": [
+    "Open source in inspect",
+    "Save generated configuration",
+    "Set description",
+    "Set fields.stress.sign_convention",
+    "Set geometry.excavation.null_threshold",
+    "Set geometry.exterior.internal_faces",
+    "Set input.stages",
+    "Set sections.min_points",
+    "Set sections.placement",
+    "Set sections.preserve_discontinuities",
+    "Set solver",
+    "Set title",
+    "Set viewer.default_axis",
+    "Set viewer.default_field",
+    "Set viewer.subtitle",
+    "Build package",
+    "Validate package"
+  ],
+  "settings": [
+    {
+      "setting": "description",
+      "from_draft": "",
+      "to_final": "Discontinuous (block) slope with a dense retained surface topology."
+    },
+    {
+      "setting": "fields.stress.sign_convention",
+      "from_draft": "tension positive",
+      "to_final": "3DEC convention: tension positive, compression negative"
+    },
+    {
+      "setting": "geometry.excavation.null_threshold",
+      "from_draft": 1e-08,
+      "to_final": 1e-06
+    },
+    {
+      "setting": "geometry.exterior.internal_faces",
+      "from_draft": "auto",
+      "to_final": "drop"
+    },
+    {
+      "setting": "input.stages",
+      "from_draft": [
+        {
+          "file": "input/kala_final.vtu",
+          "name": "",
+          "label": ""
+        }
+      ],
+      "to_final": [
+        {
+          "file": "input/kala_final.vtu",
+          "name": "kala_final",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "setting": "sections.min_points",
+      "from_draft": 10,
+      "to_final": 0
+    },
+    {
+      "setting": "sections.placement",
+      "from_draft": "integer_grid",
+      "to_final": "interior"
+    },
+    {
+      "setting": "sections.preserve_discontinuities",
+      "from_draft": false,
+      "to_final": true
+    },
+    {
+      "setting": "solver",
+      "from_draft": "",
+      "to_final": "3DEC"
+    },
+    {
+      "setting": "title",
+      "from_draft": "kala_final",
+      "to_final": "Case F: 3DEC Kala slope"
+    },
+    {
+      "setting": "viewer.default_axis",
+      "from_draft": "",
+      "to_final": "y"
+    },
+    {
+      "setting": "viewer.default_field",
+      "from_draft": "",
+      "to_final": "TotalDisplacement"
+    },
+    {
+      "setting": "viewer.subtitle",
+      "from_draft": "",
+      "to_final": "Exterior surface and sections"
+    }
+  ],
+  "scope": "One logical list-valued setting counts once; CLI authoring path. Per-stage filename edits are grouped."
+}

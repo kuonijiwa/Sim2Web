@@ -1,0 +1,37 @@
+[I-1] 764381 points, 1211385 cells
+[I-1] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[I-1] stress unit MPa: consistent, equivalent unit weight 24.381 kN/m3
+[I-1] void cells: 49229 (stress)
+[I-1] connected mesh regions (blocks): 1
+[I-1] internal faces: auto -> keep
+[I-1] layers: ['excavation'], sections: 133
+[I-3] 764381 points, 1211385 cells
+[I-3] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[I-3] stress unit MPa: consistent, equivalent unit weight 21.004 kN/m3
+[I-3] void cells: 84723 (stress)
+[I-3] connected mesh regions (blocks): 1
+[I-3] internal faces: auto -> keep
+[I-3] layers: ['excavation'], sections: 133
+[II-2] 764381 points, 1211385 cells
+[II-2] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[II-2] stress unit MPa: consistent, equivalent unit weight 20.372 kN/m3
+[II-2] void cells: 113208 (stress)
+[II-2] connected mesh regions (blocks): 1
+[II-2] internal faces: auto -> keep
+[II-2] layers: ['excavation'], sections: 133
+[III-3] 764381 points, 1211385 cells
+[III-3] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[III-3] stress unit MPa: indeterminate, equivalent unit weight 19.972 kN/m3: no supported gravity-like vertical stress gradient
+[III-3] void cells: 150636 (stress)
+[III-3] connected mesh regions (blocks): 1
+[III-3] internal faces: auto -> keep
+[III-3] layers: ['excavation'], sections: 133
+[IV-2] 764381 points, 1211385 cells
+[IV-2] stress order XX,YY,ZZ,XY,XZ,YZ (configuration, matches file)
+[IV-2] stress unit MPa: indeterminate, equivalent unit weight 21.681 kN/m3: no supported gravity-like vertical stress gradient
+[IV-2] void cells: 227947 (stress)
+[IV-2] connected mesh regions (blocks): 1
+[IV-2] internal faces: auto -> keep
+[IV-2] layers: ['excavation'], sections: 133
+Index written to F:\sim2web_r14_measurements\stages\site\model_cache\index.json
+Package: F:\sim2web_r14_measurements\stages\site

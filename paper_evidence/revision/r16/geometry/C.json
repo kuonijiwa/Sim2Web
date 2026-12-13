@@ -1,0 +1,21 @@
+{
+  "merge_tolerance": 1e-07,
+  "key_quantum": 1e-08,
+  "reference_faces": 32702,
+  "published_faces": 22219,
+  "reference_area": 1129127.6290273787,
+  "published_area": 1024819.3864860836,
+  "relative_area": -0.09237949710888342,
+  "missing": 10573,
+  "extra": 90,
+  "missing_area": 104352.89776795318,
+  "extra_area": 44.65522665799847,
+  "reference_edges": {
+    "open_edges": 137,
+    "nonmanifold_edges": 765
+  },
+  "product_edges": {
+    "open_edges": 340,
+    "nonmanifold_edges": 56
+  }
+}

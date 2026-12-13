@@ -1,0 +1,62 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "build",
+    "C:\\swv_r4_20261121\\abaqus\\crankshaft.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r14_measurements\\G\\site"
+  ],
+  "exit_code": 0,
+  "seconds": 16.413968000095338,
+  "version": "0.2.1",
+  "start_utc": "2026-12-07T12:49:35.114094+00:00",
+  "cpu_busy_percent_before": 42.5,
+  "available_ram_bytes_before": 3403788288,
+  "stages": [
+    {
+      "id": "Step_1",
+      "source": {
+        "file": "crankshaft.vtu",
+        "sha256": "415c0d5232f5a76d9506fe24f43958d9d12d62948c99c2ec9f0e77857a9a421e",
+        "bytes": 23219703,
+        "points": 138490,
+        "cells": 88226
+      },
+      "layers": [
+        {
+          "id": "exterior",
+          "label": "Exterior surface",
+          "kind": "exterior",
+          "role": "primary",
+          "file": "model_cache/Step_1/exterior_surface.vtp",
+          "bytes": 417042,
+          "sha256": "1fbdb5630e3bed7272e1fd2b950b12f290752a1a8a22393a4947d9ebbaba2243",
+          "points": 5125,
+          "cells": 10026,
+          "point_arrays": [
+            "Source_Point_ID",
+            "Stress_Max_Principal",
+            "Stress_Mid_Principal",
+            "Stress_Min_Principal",
+            "Stress_XX",
+            "Stress_YY",
+            "Stress_ZZ",
+            "TotalDisplacement",
+            "X_Disp",
+            "Y_Disp",
+            "Z_Disp"
+          ],
+          "cell_arrays": [
+            "Instance",
+            "Instance_ID",
+            "Source_Cell_ID"
+          ]
+        }
+      ],
+      "sections": 54
+    }
+  ],
+  "package_bytes": 10215363
+}

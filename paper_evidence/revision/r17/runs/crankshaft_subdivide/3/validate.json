@@ -1,0 +1,19 @@
+{
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "validate",
+    "F:\\sim2web_r17_measurements\\crankshaft_subdivide\\crankshaft.yaml",
+    "--set",
+    "output.dir=F:\\sim2web_r17_measurements\\crankshaft_subdivide\\site",
+    "--out",
+    "F:\\sim2web_r16\\paper_evidence\\revision\\r17\\runs\\crankshaft_subdivide\\3\\validation"
+  ],
+  "cpu": 7.7,
+  "free": 6348095488,
+  "start": "2026-12-13T13:58:42.792214+00:00",
+  "seconds": 8.398153299999649,
+  "exit_code": 0,
+  "peak_wset": 392826880
+}

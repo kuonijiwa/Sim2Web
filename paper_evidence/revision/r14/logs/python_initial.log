@@ -1,0 +1,28 @@
+........................F......................ssssssss......            [100%]
+================================== FAILURES ===================================
+______________ test_converted_exodus_result_builds_and_validates ______________
+
+tmp_path = WindowsPath('C:/Users/yjche/AppData/Local/Temp/pytest-of-yjche/pytest-28/test_converted_exodus_result_b0')
+
+    def test_converted_exodus_result_builds_and_validates(tmp_path):
+        vtu = tmp_path / "patch.vtu"
+        convert(EXODUS, vtu, rename={"disp": "Displacement", "stress": "Stress"})
+        data = base_config(vtu.name, **{
+            "fields.stress.order": "from_file", "fields.stress.unit": "Pa",
+            "fields.stress.unit_check": False,
+            "fields.categories": [{"name": "ElementBlock", "label": "Block"}],
+            "geometry.excavation.enabled": False, "geometry.groups.field": "ElementBlock",
+        })
+        data["sections"].update({"spacing": 0.5})
+        cfg = config_from_dict(data, tmp_path)
+        build(cfg, log=lambda *_: None)
+>       assert validate_package(cfg, log=lambda *_: None)["failures"] == []
+E       AssertionError: assert ['s1: model_c...erence value'] == []
+E         
+E         Left contains 6 more items, first extra item: 's1: model_cache/s1/sections/slice_x_0.5.vtp: 15 vertices without a reference value'
+E         Use -v to get more diff
+
+tests\test_convert.py:101: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_convert.py::test_converted_exodus_result_builds_and_validates
+1 failed, 52 passed, 8 skipped, 19 warnings in 21.38s

@@ -1,0 +1,6 @@
+[final_t2] 16 points, 7 cells
+[final_t2] stress order XX,YY,ZZ,XY,YZ,ZX (file ComponentName attributes)
+[final_t2] void cells: 0 (disabled)
+[final_t2] layers: ['exterior'], sections: 12
+Index written to F:\sim2web_r14_measurements\H\site\model_cache\index.json
+Package: F:\sim2web_r14_measurements\H\site

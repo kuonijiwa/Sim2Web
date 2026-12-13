@@ -1,0 +1,18 @@
+{
+  "case": "D",
+  "trial": 3,
+  "host_cpu_busy_percent_before": 9.857328145265887,
+  "host_free_physical_MiB_before": 6172.546875,
+  "action": "validate",
+  "command": [
+    "C:\\Users\\yjche\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-m",
+    "sim2web",
+    "validate",
+    "F:\\sim2web_r13_measurements\\t6\\D\\sim2web.yaml"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 19.8290858999826,
+  "stdout_tail": "[EXC12_dis] files=114 exact arrays=806 (mismatches 0), interpolated arrays=448, max interpolation nRMSE=3.346e-07, failures=0\nSummary: F:\\sim2web_r13_measurements\\t6\\D\\site\\validation\\validation_summary.json\nPairs:   F:\\sim2web_r13_measurements\\t6\\D\\site\\validation\\validation_pairs.csv\nAll checks passed.\n",
+  "stderr_tail": ""
+}
