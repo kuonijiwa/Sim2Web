@@ -1,0 +1,17 @@
+{
+  "case": "F",
+  "mode": "sim",
+  "trial": 1,
+  "argv": [
+    "node",
+    "paper_evidence\\revision\\r19\\sim.mjs",
+    "F:\\sim2web_r17_measurements\\F\\site",
+    "paper_evidence\\revision\\r19\\raw\\F_sim_1.json"
+  ],
+  "utc": "2026-12-14T14:15:50.246604+00:00",
+  "availableBytes": 6471782400,
+  "cpuPct": 12.6,
+  "seconds": 6.562000000005355,
+  "exit": 0,
+  "peakSummedChromeWorkingSetBytes": 962404352
+}

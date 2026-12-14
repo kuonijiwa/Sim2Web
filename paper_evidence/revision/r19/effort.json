@@ -1,0 +1,226 @@
+{
+  "A": {
+    "source": "r14/comparison/A_sim_actions_detail.json",
+    "groups": {
+      "basic": [
+        "Open VTU in inspect",
+        "Save draft",
+        "Set fields.categories[0].label",
+        "Set fields.stress.order",
+        "Set fields.stress.sign_convention",
+        "Set fields.stress.unit",
+        "Set geometry.display_averaging",
+        "Set geometry.excavation.contact_tolerance",
+        "Set geometry.excavation.enabled",
+        "Set geometry.excavation.required",
+        "Set geometry.excavation.strategy",
+        "Set geometry.exterior.enabled",
+        "Set geometry.groups.field",
+        "Set geometry.primary",
+        "Set solver",
+        "Set viewer.default_field"
+      ],
+      "sections": [
+        "Set sections.positions.x",
+        "Set sections.spacing",
+        "Set viewer.default_axis"
+      ],
+      "export": [
+        "Set description",
+        "Set input.stages[0].name",
+        "Set title",
+        "Set viewer.subtitle",
+        "Run build",
+        "Run full validate"
+      ]
+    },
+    "sim": {
+      "basic": 16,
+      "sections": 3,
+      "export": 6,
+      "total": 25
+    },
+    "pv": {
+      "basic": 16,
+      "sections": 320,
+      "export": 2,
+      "total": 338
+    },
+    "r13": 24
+  },
+  "B": {
+    "source": "r14/comparison/B_sim_actions_detail.json",
+    "groups": {
+      "basic": [
+        "Open VTU in inspect",
+        "Save draft",
+        "Set fields.categories[0].label",
+        "Set fields.stress.order",
+        "Set fields.stress.sign_convention",
+        "Set geometry.excavation.enabled",
+        "Set geometry.excavation.strategy",
+        "Set solver",
+        "Set viewer.default_field",
+        "Set viewer.range_mode"
+      ],
+      "sections": [
+        "Set viewer.default_axis"
+      ],
+      "export": [
+        "Set description",
+        "Set input.stages[0].name",
+        "Set title",
+        "Set viewer.subtitle",
+        "Run build",
+        "Run full validate"
+      ]
+    },
+    "sim": {
+      "basic": 10,
+      "sections": 1,
+      "export": 6,
+      "total": 17
+    },
+    "pv": {
+      "basic": 16,
+      "sections": 408,
+      "export": 2,
+      "total": 426
+    },
+    "r13": 17
+  },
+  "C": {
+    "source": "r16/actions/C.json",
+    "groups": {
+      "basic": [
+        "Open VTU in inspect",
+        "Save draft",
+        "Set fields.stress.order",
+        "Set fields.stress.sign_convention",
+        "Set geometry.contact_coverage",
+        "Set geometry.excavation.enabled",
+        "Set geometry.excavation.null_threshold",
+        "Set geometry.exterior.internal_faces",
+        "Set geometry.groups.constant_fallback",
+        "Set solver",
+        "Set viewer.default_field"
+      ],
+      "sections": [
+        "Set sections.min_points",
+        "Set sections.placement",
+        "Set sections.preserve_discontinuities",
+        "Set viewer.default_axis"
+      ],
+      "export": [
+        "Set description",
+        "Set input.stages[0].name",
+        "Set title",
+        "Set viewer.subtitle",
+        "Run build",
+        "Run full validate"
+      ]
+    },
+    "sim": {
+      "basic": 11,
+      "sections": 4,
+      "export": 6,
+      "total": 21
+    },
+    "pv": {
+      "basic": 7,
+      "sections": 398,
+      "export": 2,
+      "total": 407
+    },
+    "r13": 20
+  },
+  "D": {
+    "source": "r14/comparison/D_sim_actions_detail.json",
+    "groups": {
+      "basic": [
+        "Open VTU in inspect",
+        "Save draft",
+        "Set fields.categories[0].label",
+        "Set fields.categories[0].labels.Boundary1",
+        "Set fields.categories[0].labels.None",
+        "Set fields.stress.sign_convention",
+        "Set geometry.excavation.enabled",
+        "Set geometry.excavation.strategy",
+        "Set solver",
+        "Set viewer.default_field",
+        "Set viewer.range_mode"
+      ],
+      "sections": [
+        "Set sections.positions.x",
+        "Set sections.positions.y",
+        "Set sections.positions.z",
+        "Set sections.preserve_discontinuities",
+        "Set sections.spacing",
+        "Set viewer.default_axis"
+      ],
+      "export": [
+        "Set description",
+        "Set input.stages[0].name",
+        "Set title",
+        "Set viewer.subtitle",
+        "Run build",
+        "Run full validate"
+      ]
+    },
+    "sim": {
+      "basic": 11,
+      "sections": 6,
+      "export": 6,
+      "total": 23
+    },
+    "pv": {
+      "basic": 7,
+      "sections": 294,
+      "export": 2,
+      "total": 303
+    },
+    "r13": 22
+  },
+  "F": {
+    "source": "r16/actions/F.json",
+    "groups": {
+      "basic": [
+        "Open VTU in inspect",
+        "Save draft",
+        "Set fields.stress.sign_convention",
+        "Set geometry.contact_coverage",
+        "Set geometry.excavation.null_threshold",
+        "Set geometry.exterior.internal_faces",
+        "Set solver",
+        "Set viewer.default_field"
+      ],
+      "sections": [
+        "Set sections.min_points",
+        "Set sections.placement",
+        "Set sections.preserve_discontinuities",
+        "Set viewer.default_axis"
+      ],
+      "export": [
+        "Set description",
+        "Set input.stages[0].name",
+        "Set title",
+        "Set viewer.subtitle",
+        "Run build",
+        "Run full validate"
+      ]
+    },
+    "sim": {
+      "basic": 8,
+      "sections": 4,
+      "export": 6,
+      "total": 18
+    },
+    "pv": {
+      "basic": 7,
+      "sections": 395,
+      "export": 2,
+      "total": 404
+    },
+    "r13": 17
+  }
+}

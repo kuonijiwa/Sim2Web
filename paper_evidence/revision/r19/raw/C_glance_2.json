@@ -1,0 +1,80 @@
+{
+  "exportBytes": 306348441,
+  "viewerBytes": 16081381,
+  "mode": "separate-vtkjs",
+  "runs": [
+    {
+      "run": 1,
+      "browser": "161.0.8198.0",
+      "errors": [],
+      "failedRequests": [
+        [
+          "http://127.0.0.1:64290/glance-external-ITKReader.c320fe727f1960de6a12.js",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "http://127.0.0.1:64290/glance-external-Workbox.90844adf6eef162f4191.js",
+          "net::ERR_ABORTED"
+        ]
+      ],
+      "firstModelDraw": {
+        "timeOrigin": 1797257528591.2,
+        "count": 2751186,
+        "drawMethod": "drawArrays",
+        "firstDrawMs": 15411.70000000298,
+        "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "timeOrigin": 1797257528591.2,
+      "count": 2751186,
+      "drawMethod": "drawArrays",
+      "firstDrawMs": 15411.70000000298,
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstImageMs": 21150.09999999404,
+      "network": {
+        "origin": 1797257528591.2,
+        "ms": 21150.09999999404,
+        "encodedBytes": 322430727,
+        "rows": [
+          {
+            "path": "/scene.html",
+            "host": "127.0.0.1",
+            "start": 5.0361328125,
+            "status": 200,
+            "diskCache": false,
+            "end": 478.233154296875,
+            "encoded": 16081560
+          },
+          {
+            "path": "/api/v1/user/me",
+            "host": "data.kitware.com",
+            "start": 887.1220703125,
+            "status": 200,
+            "diskCache": false,
+            "end": 1795.834228515625,
+            "encoded": 0
+          },
+          {
+            "path": "/api/v1/user/me",
+            "host": "data.kitware.com",
+            "start": 884.547119140625,
+            "status": 200,
+            "diskCache": false,
+            "end": 2100.38623046875,
+            "encoded": 531
+          },
+          {
+            "path": "/scene.vtkjs",
+            "host": "127.0.0.1",
+            "start": 1462.4052734375,
+            "status": 200,
+            "diskCache": false,
+            "end": 2676.438232421875,
+            "encoded": 306348636
+          }
+        ],
+        "spanning": []
+      }
+    }
+  ],
+  "method": "Fresh headful Chromium; on localhost with HTTP cache disabled; first WebGL triangles draw on a visible canvas with at least 10,000 indices on the large main canvas (excluding the 3,186-index orientation widget), followed by two requestAnimationFrame callbacks."
+}

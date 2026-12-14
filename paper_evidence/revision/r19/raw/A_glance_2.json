@@ -1,0 +1,80 @@
+{
+  "exportBytes": 180145513,
+  "viewerBytes": 16081381,
+  "mode": "separate-vtkjs",
+  "runs": [
+    {
+      "run": 1,
+      "browser": "161.0.8198.0",
+      "errors": [],
+      "failedRequests": [
+        [
+          "http://127.0.0.1:59116/glance-external-ITKReader.c320fe727f1960de6a12.js",
+          "net::ERR_ABORTED"
+        ],
+        [
+          "http://127.0.0.1:59116/glance-external-Workbox.90844adf6eef162f4191.js",
+          "net::ERR_ABORTED"
+        ]
+      ],
+      "firstModelDraw": {
+        "timeOrigin": 1797257491602.9,
+        "count": 308196,
+        "drawMethod": "drawArrays",
+        "firstDrawMs": 10459.5,
+        "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "timeOrigin": 1797257491602.9,
+      "count": 308196,
+      "drawMethod": "drawArrays",
+      "firstDrawMs": 10459.5,
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "firstImageMs": 15355.90000000596,
+      "network": {
+        "origin": 1797257491602.9,
+        "ms": 15355.90000000596,
+        "encodedBytes": 196227799,
+        "rows": [
+          {
+            "path": "/scene.html",
+            "host": "127.0.0.1",
+            "start": 1.373291015625,
+            "status": 200,
+            "diskCache": false,
+            "end": 430.62109375,
+            "encoded": 16081560
+          },
+          {
+            "path": "/scene.vtkjs",
+            "host": "127.0.0.1",
+            "start": 1328.53125,
+            "status": 200,
+            "diskCache": false,
+            "end": 2129.34423828125,
+            "encoded": 180145708
+          },
+          {
+            "path": "/api/v1/user/me",
+            "host": "data.kitware.com",
+            "start": 773.587158203125,
+            "status": 200,
+            "diskCache": false,
+            "end": 2423.8310546875,
+            "encoded": 0
+          },
+          {
+            "path": "/api/v1/user/me",
+            "host": "data.kitware.com",
+            "start": 767.440185546875,
+            "status": 200,
+            "diskCache": false,
+            "end": 2843.080078125,
+            "encoded": 531
+          }
+        ],
+        "spanning": []
+      }
+    }
+  ],
+  "method": "Fresh headful Chromium; on localhost with HTTP cache disabled; first WebGL triangles draw on a visible canvas with at least 10,000 indices on the large main canvas (excluding the 3,186-index orientation widget), followed by two requestAnimationFrame callbacks."
+}

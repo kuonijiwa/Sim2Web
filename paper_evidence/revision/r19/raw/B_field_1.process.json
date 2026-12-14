@@ -1,0 +1,17 @@
+{
+  "case": "B",
+  "mode": "field",
+  "trial": 1,
+  "argv": [
+    "node",
+    "paper_evidence\\revision\\r19\\field.mjs",
+    "F:\\sim2web_r17_measurements\\B\\site",
+    "paper_evidence\\revision\\r19\\raw\\B_field_1.json"
+  ],
+  "utc": "2026-12-14T14:17:16.557504+00:00",
+  "availableBytes": 6439014400,
+  "cpuPct": 10.2,
+  "seconds": 2.625,
+  "exit": 0,
+  "peakSummedChromeWorkingSetBytes": 785719296
+}

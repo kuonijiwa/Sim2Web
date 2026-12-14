@@ -1,0 +1,1863 @@
+{
+  "site": "..\\sim2web_r17_measurements\\C\\site",
+  "gzip": false,
+  "host": {
+    "platform": "win32 10.0.26300",
+    "cpus": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+    "cores": 12,
+    "memoryGiB": 15.8
+  },
+  "runs": [
+    {
+      "run": 1,
+      "browser": "161.0.8198.0",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "navigationToFirstImageMs": 1060.9000000059605,
+      "indexToFirstImageMs": 798.6000000089407,
+      "wallClockMs": 1076,
+      "startupBytes": 3748149,
+      "startupFiles": [
+        {
+          "file": "model_cache/slopemodel/sections/slice_x_840.vtp",
+          "bytes": 998716,
+          "fetchMs": 37.9,
+          "parseMs": 157.7
+        },
+        {
+          "file": "model_cache/slopemodel/exterior_surface.vtp",
+          "bytes": 2749433,
+          "fetchMs": 197.1,
+          "parseMs": 205.9
+        }
+      ],
+      "serverBytesAtStartup": 5306545,
+      "heapAfterStartupMiB": 10.8,
+      "sectionSwitches": [
+        {
+          "axis": "x",
+          "value": 570,
+          "ms": 61.4,
+          "cached": false,
+          "bytes": 472264
+        },
+        {
+          "axis": "x",
+          "value": 630,
+          "ms": 44.5,
+          "cached": false,
+          "bytes": 609924
+        },
+        {
+          "axis": "x",
+          "value": 690,
+          "ms": 55.7,
+          "cached": false,
+          "bytes": 741756
+        },
+        {
+          "axis": "x",
+          "value": 750,
+          "ms": 67.4,
+          "cached": false,
+          "bytes": 997512
+        },
+        {
+          "axis": "x",
+          "value": 810,
+          "ms": 101.4,
+          "cached": false,
+          "bytes": 1188816
+        },
+        {
+          "axis": "x",
+          "value": 870,
+          "ms": 69.6,
+          "cached": false,
+          "bytes": 866360
+        },
+        {
+          "axis": "x",
+          "value": 930,
+          "ms": 49.1,
+          "cached": false,
+          "bytes": 771148
+        },
+        {
+          "axis": "x",
+          "value": 990,
+          "ms": 73.6,
+          "cached": false,
+          "bytes": 697252
+        },
+        {
+          "axis": "x",
+          "value": 1050,
+          "ms": 36,
+          "cached": false,
+          "bytes": 608432
+        },
+        {
+          "axis": "x",
+          "value": 1110,
+          "ms": 40.5,
+          "cached": false,
+          "bytes": 506604
+        },
+        {
+          "axis": "y",
+          "value": 249.99759827198326,
+          "ms": 95.2,
+          "cached": false,
+          "bytes": 1260604
+        },
+        {
+          "axis": "y",
+          "value": 279.99759827198335,
+          "ms": 92.2,
+          "cached": false,
+          "bytes": 1360808
+        },
+        {
+          "axis": "y",
+          "value": 309.9975982719834,
+          "ms": 97.1,
+          "cached": false,
+          "bytes": 1571716
+        },
+        {
+          "axis": "y",
+          "value": 329.9975982719835,
+          "ms": 109.2,
+          "cached": false,
+          "bytes": 1796304
+        },
+        {
+          "axis": "y",
+          "value": 359.9975982719836,
+          "ms": 110.4,
+          "cached": false,
+          "bytes": 2088088
+        },
+        {
+          "axis": "y",
+          "value": 389.99759827198363,
+          "ms": 196.5,
+          "cached": false,
+          "bytes": 2160236
+        },
+        {
+          "axis": "y",
+          "value": 419.99759827198375,
+          "ms": 125.2,
+          "cached": false,
+          "bytes": 1988444
+        },
+        {
+          "axis": "y",
+          "value": 439.9975982719838,
+          "ms": 93.5,
+          "cached": false,
+          "bytes": 1701728
+        },
+        {
+          "axis": "y",
+          "value": 469.99759827198386,
+          "ms": 79.4,
+          "cached": false,
+          "bytes": 1426148
+        },
+        {
+          "axis": "y",
+          "value": 499.997598271984,
+          "ms": 87.9,
+          "cached": false,
+          "bytes": 1193384
+        },
+        {
+          "axis": "z",
+          "value": 1760,
+          "ms": 69.1,
+          "cached": false,
+          "bytes": 322712
+        },
+        {
+          "axis": "z",
+          "value": 1840,
+          "ms": 42.6,
+          "cached": false,
+          "bytes": 600648
+        },
+        {
+          "axis": "z",
+          "value": 1910,
+          "ms": 100.5,
+          "cached": false,
+          "bytes": 1270400
+        },
+        {
+          "axis": "z",
+          "value": 1990,
+          "ms": 59.5,
+          "cached": false,
+          "bytes": 1042568
+        },
+        {
+          "axis": "z",
+          "value": 2070,
+          "ms": 78.5,
+          "cached": false,
+          "bytes": 816888
+        },
+        {
+          "axis": "z",
+          "value": 2140,
+          "ms": 34.7,
+          "cached": false,
+          "bytes": 609852
+        },
+        {
+          "axis": "z",
+          "value": 2220,
+          "ms": 39.3,
+          "cached": false,
+          "bytes": 428628
+        },
+        {
+          "axis": "z",
+          "value": 2300,
+          "ms": 78.6,
+          "cached": false,
+          "bytes": 351820
+        },
+        {
+          "axis": "z",
+          "value": 2370,
+          "ms": 30.4,
+          "cached": false,
+          "bytes": 142904
+        },
+        {
+          "axis": "z",
+          "value": 2450,
+          "ms": 29.4,
+          "cached": false,
+          "bytes": 10812
+        }
+      ],
+      "verification": [
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.00011878273653564975
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 5990,
+          "cells": 5478,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 6,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.0031037284061312675
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 8005,
+          "cells": 6709,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 6,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 12,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.007167622912675142
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 9844,
+          "cells": 7735,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 12,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.001147079630754888
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 13260,
+          "cells": 10418,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 18,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 24,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.002226299373432994
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 15683,
+          "cells": 12588,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 24,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 30,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.009345855563879013
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 12105,
+          "cells": 8639,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 30,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 36,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.0020802211947739124
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 10940,
+          "cells": 7738,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 36,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 42,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.0014568835031241179
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 10140,
+          "cells": 6911,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 42,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 48,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.002789464546367526
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 8833,
+          "cells": 6002,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 48,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 54,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.0007840899052098393
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 8093,
+          "cells": 5189,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "x",
+          "index": 54,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.010029585100710392
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 17960,
+          "cells": 12846,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 3,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.004723613150417805
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 18926,
+          "cells": 13683,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 3,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 6,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.00666408333927393
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 21334,
+          "cells": 15895,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 6,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 8,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.009967650286853313
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 24139,
+          "cells": 18397,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 8,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 11,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.012832621112465858
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 27638,
+          "cells": 21471,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 11,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 14,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.011110499501228333
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 28884,
+          "cells": 22279,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 14,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 17,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.005375667009502649
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 26486,
+          "cells": 20723,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 17,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 19,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.003502019215375185
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 23389,
+          "cells": 17139,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 19,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 22,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.0010313031962141395
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 19997,
+          "cells": 14178,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 22,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 25,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.0007425567018799484
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 18900,
+          "cells": 13138,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "y",
+          "index": 25,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.000030037299438845366
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 5529,
+          "cells": 3456,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 0,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 8,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.00036101986188441515
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 8811,
+          "cells": 6079,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 8,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 15,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.0018997243605554104
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 16608,
+          "cells": 13648,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 15,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 23,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.004536280874162912
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 14031,
+          "cells": 10817,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 23,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.001233571907505393
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 11307,
+          "cells": 8233,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 31,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 38,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.004167736973613501
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 8786,
+          "cells": 6056,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 38,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 46,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.004436428193002939
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 5822,
+          "cells": 4377,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 46,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 54,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.00114316341932863
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 4764,
+          "cells": 3652,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 54,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 61,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.002753392094746232
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 1884,
+          "cells": 1484,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 61,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 69,
+          "actor": "section",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.00002216459506598767
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 57,
+          "cells": 42,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        },
+        {
+          "axis": "z",
+          "index": 69,
+          "actor": "layer:exterior",
+          "scalarVisibility": true,
+          "array": "TotalDisplacement",
+          "association": "point",
+          "arrayFound": true,
+          "dataRange": [
+            0,
+            0.014239802025258541
+          ],
+          "lutRange": [
+            0,
+            0.014239802011018739
+          ],
+          "points": 37091,
+          "cells": 22219,
+          "matchesIndex": true,
+          "dataWithinIndexedRange": true
+        }
+      ],
+      "errors": [],
+      "network": {
+        "origin": 1797257812378.2,
+        "ms": 1060.9000000059605,
+        "encodedBytes": 5307789,
+        "rows": [
+          {
+            "path": "/index.html",
+            "host": "127.0.0.1",
+            "start": 1.158447265625,
+            "status": 200,
+            "diskCache": false,
+            "end": 9.725341796875,
+            "encoded": 690
+          },
+          {
+            "path": "/assets/index-D4fCgDM4.css",
+            "host": "127.0.0.1",
+            "start": 18.25341796875,
+            "status": 200,
+            "diskCache": false,
+            "end": 25.91845703125,
+            "encoded": 5622
+          },
+          {
+            "path": "/assets/index-EbDDj-50.js",
+            "host": "127.0.0.1",
+            "start": 17.7734375,
+            "status": 200,
+            "diskCache": false,
+            "end": 28.32421875,
+            "encoded": 1385298
+          },
+          {
+            "path": "/model_cache/index.json",
+            "host": "127.0.0.1",
+            "start": 230.09130859375,
+            "status": 200,
+            "diskCache": false,
+            "end": 235.870361328125,
+            "encoded": 167502
+          },
+          {
+            "path": "/favicon.ico",
+            "host": "127.0.0.1",
+            "start": 519.92041015625,
+            "status": 404,
+            "diskCache": false,
+            "end": 521.865234375,
+            "encoded": 143
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_x_840.vtp",
+            "host": "127.0.0.1",
+            "start": 509.59228515625,
+            "status": 200,
+            "diskCache": false,
+            "end": 518.292236328125,
+            "encoded": 998908
+          },
+          {
+            "path": "/model_cache/slopemodel/exterior_surface.vtp",
+            "host": "127.0.0.1",
+            "start": 509.21630859375,
+            "status": 200,
+            "diskCache": false,
+            "end": 530.2373046875,
+            "encoded": 2749626
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_x_570.vtp",
+            "host": "127.0.0.1",
+            "start": 1082.17236328125,
+            "status": 200,
+            "diskCache": false,
+            "end": 1087.102294921875,
+            "encoded": 472456
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_x_630.vtp",
+            "host": "127.0.0.1",
+            "start": 1148.935302734375,
+            "status": 200,
+            "diskCache": false,
+            "end": 1152.7373046875,
+            "encoded": 610116
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_x_690.vtp",
+            "host": "127.0.0.1",
+            "start": 1198.729248046875,
+            "status": 200,
+            "diskCache": false,
+            "end": 1204.220458984375,
+            "encoded": 741948
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_x_750.vtp",
+            "host": "127.0.0.1",
+            "start": 1260.706298828125,
+            "status": 200,
+            "diskCache": false,
+            "end": 1268.812255859375,
+            "encoded": 997704
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_x_810.vtp",
+            "host": "127.0.0.1",
+            "start": 1333.914306640625,
+            "status": 200,
+            "diskCache": false,
+            "end": 1341.658447265625,
+            "encoded": 1189009
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_x_870.vtp",
+            "host": "127.0.0.1",
+            "start": 1440.3193359375,
+            "status": 200,
+            "diskCache": false,
+            "end": 1446.471435546875,
+            "encoded": 866552
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_x_930.vtp",
+            "host": "127.0.0.1",
+            "start": 1516.017333984375,
+            "status": 200,
+            "diskCache": false,
+            "end": 1520.05224609375,
+            "encoded": 771340
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_x_990.vtp",
+            "host": "127.0.0.1",
+            "start": 1569.6494140625,
+            "status": 200,
+            "diskCache": false,
+            "end": 1574.146240234375,
+            "encoded": 697444
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_x_1050.vtp",
+            "host": "127.0.0.1",
+            "start": 1645.765380859375,
+            "status": 200,
+            "diskCache": false,
+            "end": 1648.604248046875,
+            "encoded": 608624
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_x_1110.vtp",
+            "host": "127.0.0.1",
+            "start": 1686.435302734375,
+            "status": 200,
+            "diskCache": false,
+            "end": 1691.07421875,
+            "encoded": 506796
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_y_249.998.vtp",
+            "host": "127.0.0.1",
+            "start": 1734.4833984375,
+            "status": 200,
+            "diskCache": false,
+            "end": 1751.490234375,
+            "encoded": 1260797
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_y_279.998.vtp",
+            "host": "127.0.0.1",
+            "start": 1835.018310546875,
+            "status": 200,
+            "diskCache": false,
+            "end": 1841.13232421875,
+            "encoded": 1361001
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_y_309.998.vtp",
+            "host": "127.0.0.1",
+            "start": 1932.34033203125,
+            "status": 200,
+            "diskCache": false,
+            "end": 1937.17333984375,
+            "encoded": 1571909
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_y_329.998.vtp",
+            "host": "127.0.0.1",
+            "start": 2034.000244140625,
+            "status": 200,
+            "diskCache": false,
+            "end": 2042.703369140625,
+            "encoded": 1796497
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_y_359.998.vtp",
+            "host": "127.0.0.1",
+            "start": 2148.500244140625,
+            "status": 200,
+            "diskCache": false,
+            "end": 2155.595458984375,
+            "encoded": 2088281
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_y_389.998.vtp",
+            "host": "127.0.0.1",
+            "start": 2263.851318359375,
+            "status": 200,
+            "diskCache": false,
+            "end": 2294.267333984375,
+            "encoded": 2160429
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_y_419.998.vtp",
+            "host": "127.0.0.1",
+            "start": 2468.354248046875,
+            "status": 200,
+            "diskCache": false,
+            "end": 2476.305419921875,
+            "encoded": 1988637
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_y_439.998.vtp",
+            "host": "127.0.0.1",
+            "start": 2598.07421875,
+            "status": 200,
+            "diskCache": false,
+            "end": 2604.596435546875,
+            "encoded": 1701921
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_y_469.998.vtp",
+            "host": "127.0.0.1",
+            "start": 2697.626220703125,
+            "status": 200,
+            "diskCache": false,
+            "end": 2707.4814453125,
+            "encoded": 1426341
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_y_499.998.vtp",
+            "host": "127.0.0.1",
+            "start": 2781.21435546875,
+            "status": 200,
+            "diskCache": false,
+            "end": 2786.518310546875,
+            "encoded": 1193577
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_z_1760.vtp",
+            "host": "127.0.0.1",
+            "start": 2873.605224609375,
+            "status": 200,
+            "diskCache": false,
+            "end": 2899.30322265625,
+            "encoded": 322904
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_z_1840.vtp",
+            "host": "127.0.0.1",
+            "start": 2946.162353515625,
+            "status": 200,
+            "diskCache": false,
+            "end": 2949.50439453125,
+            "encoded": 600840
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_z_1910.vtp",
+            "host": "127.0.0.1",
+            "start": 2994.408447265625,
+            "status": 200,
+            "diskCache": false,
+            "end": 3024.0244140625,
+            "encoded": 1270593
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_z_1990.vtp",
+            "host": "127.0.0.1",
+            "start": 3098.998291015625,
+            "status": 200,
+            "diskCache": false,
+            "end": 3104.697265625,
+            "encoded": 1042761
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_z_2070.vtp",
+            "host": "127.0.0.1",
+            "start": 3163.8232421875,
+            "status": 200,
+            "diskCache": false,
+            "end": 3169.207275390625,
+            "encoded": 817080
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_z_2140.vtp",
+            "host": "127.0.0.1",
+            "start": 3245.433349609375,
+            "status": 200,
+            "diskCache": false,
+            "end": 3248.3642578125,
+            "encoded": 610044
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_z_2220.vtp",
+            "host": "127.0.0.1",
+            "start": 3286.55224609375,
+            "status": 200,
+            "diskCache": false,
+            "end": 3291.662353515625,
+            "encoded": 428820
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_z_2300.vtp",
+            "host": "127.0.0.1",
+            "start": 3330.459228515625,
+            "status": 200,
+            "diskCache": false,
+            "end": 3350.1533203125,
+            "encoded": 352012
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_z_2370.vtp",
+            "host": "127.0.0.1",
+            "start": 3412.068359375,
+            "status": 200,
+            "diskCache": false,
+            "end": 3414.724365234375,
+            "encoded": 143096
+          },
+          {
+            "path": "/model_cache/slopemodel/sections/slice_z_2450.vtp",
+            "host": "127.0.0.1",
+            "start": 3446.125244140625,
+            "status": 200,
+            "diskCache": false,
+            "end": 3447.994384765625,
+            "encoded": 11003
+          }
+        ],
+        "spanning": []
+      },
+      "heapAfterSweepMiB": 14.1,
+      "frameRate": {
+        "frames": 120,
+        "seconds": 1.9932000000029801,
+        "fps": 60.20469596619535
+      },
+      "upperMiddleR4Ms": 73.6,
+      "sectionSwitchMedianMs": 71.6,
+      "sectionSwitchMaxMs": 196.5,
+      "verificationPassed": true
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "browser": "161.0.8198.0",
+  "initial": {
+    "section": {
+      "scalarVisibility": true,
+      "array": "TotalDisplacement",
+      "association": "point",
+      "arrayFound": true,
+      "dataRange": [
+        0,
+        0.012246562168002129
+      ],
+      "lutRange": [
+        0.000008322637768287677,
+        0.013169878149282083
+      ],
+      "points": 4711,
+      "cells": 5268
+    },
+    "layer:excavation": {
+      "scalarVisibility": true,
+      "array": "TotalDisplacement",
+      "association": "point",
+      "arrayFound": true,
+      "dataRange": [
+        0.0010903894435614347,
+        0.022407596930861473
+      ],
+      "lutRange": [
+        0.000008322637768287677,
+        0.013169878149282083
+      ],
+      "points": 11036,
+      "cells": 11131
+    },
+    "layer:exterior": {
+      "scalarVisibility": true,
+      "array": "TotalDisplacement",
+      "association": "point",
+      "arrayFound": true,
+      "dataRange": [
+        0,
+        0.022407596930861473
+      ],
+      "lutRange": [
+        0.000008322637768287677,
+        0.013169878149282083
+      ],
+      "points": 37898,
+      "cells": 38789
+    }
+  },
+  "samples": [
+    {
+      "field": "Stress_Min_Principal",
+      "ms": 91.90000000596046,
+      "verified": true
+    },
+    {
+      "field": "Stress_Mid_Principal",
+      "ms": 83,
+      "verified": true
+    },
+    {
+      "field": "Stress_Max_Principal",
+      "ms": 83.29999999701977,
+      "verified": true
+    },
+    {
+      "field": "TotalDisplacement",
+      "ms": 66.29999999701977,
+      "verified": true
+    }
+  ],
+  "median_ms": 83.14999999850988,
+  "note": "4 field transitions; application API then two animation frames."
+}

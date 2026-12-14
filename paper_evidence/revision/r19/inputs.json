@@ -1,0 +1,367 @@
+{
+  "wheel": {
+    "bytes": 493763,
+    "sha256": "81bb199140cd91fe6072c0154b22dfabe5ab69f1fb78fab254e78339a97c4dc5"
+  },
+  "template": {
+    "bytes": 16081381,
+    "sha256": "66e227b9ba025d138c9101941b71f8f00b519dcc224a4c77e017b45154ef065b"
+  },
+  "cases": {
+    "A": {
+      "sim": {
+        "bytes": 84506271,
+        "vtpCompared": 133,
+        "mismatches": 0,
+        "hashList": "paper_evidence/revision/r17/runs/A/3/hashes.json",
+        "otherFiles": {
+          "index.html": {
+            "bytes": 516,
+            "sha256": "294a4d1d18da553f2cc1456b41f4c8b5578ab7b2ed248f9e1a6e8f09efda2cc5"
+          },
+          "assets/index-D4fCgDM4.css": {
+            "bytes": 5448,
+            "sha256": "93dd7aaecd5c0fc0c1bd97ebd9c99529d1688a0cd7dd3e34d5742e234a333b78"
+          },
+          "assets/index-EbDDj-50.js": {
+            "bytes": 1385114,
+            "sha256": "6286010bc56ac2da3f1edeb310e857011ac0bfc447d3b452bf0165137cef476e"
+          },
+          "model_cache/build_report.json": {
+            "bytes": 48923,
+            "sha256": "532c33e1bdb85556469735703feca81fdf4b574efa030947c4bb1829803f0014"
+          },
+          "model_cache/index.json": {
+            "bytes": 153032,
+            "sha256": "55a4a00753587d16e0ec0db26c7b9728b34a2fc9303a3104a24f786ac6112278"
+          }
+        },
+        "version": "0.2.2",
+        "sections": {
+          "x": 76,
+          "y": 37,
+          "z": 19
+        },
+        "defaultField": "TotalDisplacement",
+        "measuredField": "TotalDisplacement"
+      },
+      "glance": {
+        "html": {
+          "bytes": 256301950,
+          "sha256": "d53887555d595e33f0b51a580e22cfd55e73d2205fd2bead8ad5881299af3163"
+        },
+        "vtkjs": {
+          "bytes": 180145513,
+          "sha256": "cbf2cba7c18fdc2bbeee6af4f560cdeef17541ca864303bb62c9343a13d79a3a"
+        },
+        "objects": 133,
+        "slices": 132,
+        "camera": {
+          "focalPoint": [
+            65.25,
+            21.7,
+            10.9123
+          ],
+          "position": [
+            65.25,
+            21.7,
+            803.272
+          ],
+          "viewUp": [
+            0,
+            1,
+            0
+          ]
+        },
+        "color": "Displacement_Magnitude",
+        "base64Offset": 16107777,
+        "embeddedMatches": true,
+        "templateMatches": true
+      }
+    },
+    "B": {
+      "sim": {
+        "bytes": 87882566,
+        "vtpCompared": 156,
+        "mismatches": 0,
+        "hashList": "paper_evidence/revision/r17/runs/B/3/hashes.json",
+        "otherFiles": {
+          "index.html": {
+            "bytes": 516,
+            "sha256": "294a4d1d18da553f2cc1456b41f4c8b5578ab7b2ed248f9e1a6e8f09efda2cc5"
+          },
+          "assets/index-D4fCgDM4.css": {
+            "bytes": 5448,
+            "sha256": "93dd7aaecd5c0fc0c1bd97ebd9c99529d1688a0cd7dd3e34d5742e234a333b78"
+          },
+          "assets/index-EbDDj-50.js": {
+            "bytes": 1385114,
+            "sha256": "6286010bc56ac2da3f1edeb310e857011ac0bfc447d3b452bf0165137cef476e"
+          },
+          "model_cache/build_report.json": {
+            "bytes": 56417,
+            "sha256": "231a18b66a93b05673591d5d227c44a33486e6d4794910da9b74bfb0151a85f4"
+          },
+          "model_cache/index.json": {
+            "bytes": 178365,
+            "sha256": "c2f6f76d96421f572b70f17a9eaaaf8249d255c4af3184103af8dd01e571039c"
+          }
+        },
+        "version": "0.2.2",
+        "sections": {
+          "x": 54,
+          "y": 68,
+          "z": 32
+        },
+        "defaultField": "Stress_Max_Principal",
+        "measuredField": "TotalDisplacement"
+      },
+      "glance": {
+        "html": {
+          "bytes": 253357050,
+          "sha256": "69feb0e5ff99104f98c06b444a688d6f86756cd5f7c330d579e4b5524e5131df"
+        },
+        "vtkjs": {
+          "bytes": 177936838,
+          "sha256": "dd430b23c5d47c3b2e112da6bd42df0b31d9b614abb2a4afa66647694da94c2a"
+        },
+        "objects": 155,
+        "slices": 154,
+        "camera": {
+          "focalPoint": [
+            436.226,
+            -175.167,
+            540.121
+          ],
+          "position": [
+            436.226,
+            -175.167,
+            2336.1
+          ],
+          "viewUp": [
+            0,
+            1,
+            0
+          ]
+        },
+        "color": "Displacement_Magnitude",
+        "base64Offset": 16107777,
+        "embeddedMatches": true,
+        "templateMatches": true
+      }
+    },
+    "C": {
+      "sim": {
+        "bytes": 133984527,
+        "vtpCompared": 152,
+        "mismatches": 0,
+        "hashList": "paper_evidence/revision/r17/runs/C/3/hashes.json",
+        "otherFiles": {
+          "index.html": {
+            "bytes": 516,
+            "sha256": "294a4d1d18da553f2cc1456b41f4c8b5578ab7b2ed248f9e1a6e8f09efda2cc5"
+          },
+          "assets/index-D4fCgDM4.css": {
+            "bytes": 5448,
+            "sha256": "93dd7aaecd5c0fc0c1bd97ebd9c99529d1688a0cd7dd3e34d5742e234a333b78"
+          },
+          "assets/index-EbDDj-50.js": {
+            "bytes": 1385114,
+            "sha256": "6286010bc56ac2da3f1edeb310e857011ac0bfc447d3b452bf0165137cef476e"
+          },
+          "model_cache/build_report.json": {
+            "bytes": 55678,
+            "sha256": "632df18c74d0491a0cfb201f07d4770caffa8e411190e322243a0574a197e7fe"
+          },
+          "model_cache/index.json": {
+            "bytes": 167318,
+            "sha256": "b0bcaea341a05c5a9c656ac8f94e46debd57905aa2d08e58a5798011b118748d"
+          }
+        },
+        "version": "0.2.2",
+        "sections": {
+          "x": 55,
+          "y": 26,
+          "z": 70
+        },
+        "defaultField": "TotalDisplacement",
+        "measuredField": "TotalDisplacement"
+      },
+      "glance": {
+        "html": {
+          "bytes": 424572518,
+          "sha256": "f299ace0c8d5d384e05803ef1ebc71a7bc057eef769b467a13dd2770e384f5c5"
+        },
+        "vtkjs": {
+          "bytes": 306348441,
+          "sha256": "4f1a8bffa3ef467749a49ba12b759c3f0349ccd084d4f020f2d63b86bcc18a1f"
+        },
+        "objects": 152,
+        "slices": 151,
+        "camera": {
+          "focalPoint": [
+            840,
+            369.999,
+            2104.07
+          ],
+          "position": [
+            840,
+            369.999,
+            3919.05
+          ],
+          "viewUp": [
+            0,
+            1,
+            0
+          ]
+        },
+        "color": "Displacement_Magnitude",
+        "base64Offset": 16107777,
+        "embeddedMatches": true,
+        "templateMatches": true
+      }
+    },
+    "D": {
+      "sim": {
+        "bytes": 66183507,
+        "vtpCompared": 114,
+        "mismatches": 0,
+        "hashList": "paper_evidence/revision/r17/runs/D/3/hashes.json",
+        "otherFiles": {
+          "index.html": {
+            "bytes": 516,
+            "sha256": "294a4d1d18da553f2cc1456b41f4c8b5578ab7b2ed248f9e1a6e8f09efda2cc5"
+          },
+          "assets/index-D4fCgDM4.css": {
+            "bytes": 5448,
+            "sha256": "93dd7aaecd5c0fc0c1bd97ebd9c99529d1688a0cd7dd3e34d5742e234a333b78"
+          },
+          "assets/index-EbDDj-50.js": {
+            "bytes": 1385114,
+            "sha256": "6286010bc56ac2da3f1edeb310e857011ac0bfc447d3b452bf0165137cef476e"
+          },
+          "model_cache/build_report.json": {
+            "bytes": 42561,
+            "sha256": "a4350d033e19cf22316aca198d2afa20277c01679d004c911651a52a70ee193f"
+          },
+          "model_cache/index.json": {
+            "bytes": 133084,
+            "sha256": "889e1e2fab6a8f409c5ca8118c7a409fcf0cf21ff5eb730870d3c8b23b7e8106"
+          }
+        },
+        "version": "0.2.2",
+        "sections": {
+          "x": 42,
+          "y": 38,
+          "z": 32
+        },
+        "defaultField": "TotalDisplacement",
+        "measuredField": "TotalDisplacement"
+      },
+      "glance": {
+        "html": {
+          "bytes": 200176378,
+          "sha256": "5bc5816a71a2c392fb10231394d18fdec75970e1d670125fb056392a05898827"
+        },
+        "vtkjs": {
+          "bytes": 138051334,
+          "sha256": "7384a151f861052190374494d835b7fe271932dd40a9c8e6192b3fd575c8c99c"
+        },
+        "objects": 113,
+        "slices": 112,
+        "camera": {
+          "focalPoint": [
+            25,
+            25,
+            -44.5
+          ],
+          "position": [
+            25,
+            25,
+            418.02
+          ],
+          "viewUp": [
+            0,
+            1,
+            0
+          ]
+        },
+        "color": "Displacement_Magnitude",
+        "base64Offset": 16107777,
+        "embeddedMatches": true,
+        "templateMatches": true
+      }
+    },
+    "F": {
+      "sim": {
+        "bytes": 112032723,
+        "vtpCompared": 151,
+        "mismatches": 0,
+        "hashList": "paper_evidence/revision/r17/runs/F/3/hashes.json",
+        "otherFiles": {
+          "index.html": {
+            "bytes": 516,
+            "sha256": "294a4d1d18da553f2cc1456b41f4c8b5578ab7b2ed248f9e1a6e8f09efda2cc5"
+          },
+          "assets/index-D4fCgDM4.css": {
+            "bytes": 5448,
+            "sha256": "93dd7aaecd5c0fc0c1bd97ebd9c99529d1688a0cd7dd3e34d5742e234a333b78"
+          },
+          "assets/index-EbDDj-50.js": {
+            "bytes": 1385114,
+            "sha256": "6286010bc56ac2da3f1edeb310e857011ac0bfc447d3b452bf0165137cef476e"
+          },
+          "model_cache/build_report.json": {
+            "bytes": 53435,
+            "sha256": "2a221489c5d7574b98cfb65584695b65ee2bb7b8f2fdc74111969ac985473070"
+          },
+          "model_cache/index.json": {
+            "bytes": 160732,
+            "sha256": "ca1a291a35ab321ee304fa23c53582345453430d344d6ca44cf7bead9fc3c469"
+          }
+        },
+        "version": "0.2.2",
+        "sections": {
+          "x": 55,
+          "y": 25,
+          "z": 70
+        },
+        "defaultField": "TotalDisplacement",
+        "measuredField": "TotalDisplacement"
+      },
+      "glance": {
+        "html": {
+          "bytes": 350796706,
+          "sha256": "f4b04d4be9e1807365489c836a4a203bda0f4b8f177724838f9490b2c4c39387"
+        },
+        "vtkjs": {
+          "bytes": 251016580,
+          "sha256": "998acd10ac3888c10a32a46111f0dbcdecfaa454651f67a984800cc77c9ea918"
+        },
+        "objects": 151,
+        "slices": 150,
+        "camera": {
+          "focalPoint": [
+            840,
+            370,
+            2103.87
+          ],
+          "position": [
+            840,
+            370,
+            3918.27
+          ],
+          "viewUp": [
+            0,
+            1,
+            0
+          ]
+        },
+        "color": "Displacement_Magnitude",
+        "base64Offset": 16107777,
+        "embeddedMatches": true,
+        "templateMatches": true
+      }
+    }
+  }
+}

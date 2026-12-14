@@ -1,0 +1,61 @@
+{
+  "browser": "161.0.8198.0",
+  "initial": {
+    "section": {
+      "scalarVisibility": true,
+      "array": "TotalDisplacement",
+      "association": "point",
+      "arrayFound": true,
+      "dataRange": [
+        0,
+        0.0034516160376369953
+      ],
+      "lutRange": [
+        0,
+        0.014239802011018739
+      ],
+      "points": 13427,
+      "cells": 10253
+    },
+    "layer:exterior": {
+      "scalarVisibility": true,
+      "array": "TotalDisplacement",
+      "association": "point",
+      "arrayFound": true,
+      "dataRange": [
+        0,
+        0.014239802025258541
+      ],
+      "lutRange": [
+        0,
+        0.014239802011018739
+      ],
+      "points": 37091,
+      "cells": 22219
+    }
+  },
+  "samples": [
+    {
+      "field": "Stress_Min_Principal",
+      "ms": 60.79999999701977,
+      "verified": true
+    },
+    {
+      "field": "Stress_Mid_Principal",
+      "ms": 65.70000000298023,
+      "verified": true
+    },
+    {
+      "field": "Stress_Max_Principal",
+      "ms": 66.59999999403954,
+      "verified": true
+    },
+    {
+      "field": "TotalDisplacement",
+      "ms": 67,
+      "verified": true
+    }
+  ],
+  "median_ms": 66.14999999850988,
+  "note": "4 field transitions; application API then two animation frames."
+}

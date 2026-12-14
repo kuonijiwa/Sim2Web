@@ -1,0 +1,21 @@
+{
+  "case": "C",
+  "mode": "glance",
+  "trial": 2,
+  "argv": [
+    "node",
+    "paper_evidence\\revision\\r19\\glance.mjs",
+    "F:\\sim2web_r18_release",
+    "C:\\swv_r4_20261121\\Glance_Kitware.html",
+    "paper_evidence\\revision\\r19\\raw\\C_glance_2.json",
+    "no_screenshot",
+    "1",
+    "F:\\sim2web_r13_measurements\\t6\\C\\default\\scene.vtkjs"
+  ],
+  "utc": "2026-12-14T14:12:06.648772+00:00",
+  "availableBytes": 4694106112,
+  "cpuPct": 17.3,
+  "seconds": 23.093999999997322,
+  "exit": 0,
+  "peakSummedChromeWorkingSetBytes": 5577191424
+}
