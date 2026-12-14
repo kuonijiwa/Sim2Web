@@ -1,0 +1,8 @@
+[I-1] files=134 exact arrays=942 (mismatches 0), interpolated arrays=532, max interpolation nRMSE=1.914e-07, failures=0
+[I-3] files=134 exact arrays=942 (mismatches 0), interpolated arrays=532, max interpolation nRMSE=1.914e-07, failures=0
+[II-2] files=134 exact arrays=942 (mismatches 0), interpolated arrays=532, max interpolation nRMSE=1.591e-07, failures=0
+[III-3] files=134 exact arrays=942 (mismatches 0), interpolated arrays=532, max interpolation nRMSE=1.692e-07, failures=0
+[IV-2] files=134 exact arrays=942 (mismatches 0), interpolated arrays=532, max interpolation nRMSE=1.829e-07, failures=0
+Summary: F:\sim2web_r20_audit\site\validation\validation_summary.json
+Pairs:   F:\sim2web_r20_audit\site\validation\validation_pairs.csv
+All checks passed.

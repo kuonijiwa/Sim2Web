@@ -1,0 +1,170 @@
+{
+  "stage": "IV-2",
+  "field": "Stress_Min_Principal",
+  "stageRange": {
+    "min": -43.577579498291016,
+    "max": -0.0010148255387321115,
+    "p5": -8.665175247192384,
+    "p95": -4.004510688781741
+  },
+  "objects": {
+    "excavation": {
+      "file": "model_cache/IV-2/excavation_surface.vtp",
+      "sha256": "ebf0f343efe1ef58bc95b8e2b178d6ae2d18ae0171d686bce7c9599817aaacf3",
+      "count": 49677,
+      "min": {
+        "MPa": -43.577579498291016,
+        "face": 6007,
+        "source": 834882,
+        "xyz": [
+          -7.625012159347534,
+          14.75,
+          17.84999942779541
+        ],
+        "tiedFaces": [
+          6007
+        ],
+        "tiedSources": [
+          834882
+        ]
+      },
+      "max": {
+        "MPa": -0.0010148255387321115,
+        "face": 49650,
+        "source": 1080509,
+        "xyz": [
+          62.771488189697266,
+          62.08045196533203,
+          5.6360147794087725
+        ],
+        "tiedFaces": [
+          49650,
+          49651,
+          49656
+        ],
+        "tiedSources": [
+          1080509
+        ]
+      }
+    },
+    "section": {
+      "file": "model_cache/IV-2/sections/slice_x_38.vtp",
+      "sha256": "2b741ff01e23de52781ced1034f03c3ff6de8550d9cafbf0c0bf5c9d6a8183fe",
+      "count": 7668,
+      "min": {
+        "MPa": -15.377784729003906,
+        "face": 192,
+        "source": 90915,
+        "xyz": [
+          38.0,
+          -0.0905960202217102,
+          -1.6359442174434662
+        ],
+        "tiedFaces": [
+          192
+        ],
+        "tiedSources": [
+          90915
+        ]
+      },
+      "max": {
+        "MPa": -0.7137154936790466,
+        "face": 152,
+        "source": 83487,
+        "xyz": [
+          38.0,
+          58.14987373352051,
+          0.4422668982297182
+        ],
+        "tiedFaces": [
+          152
+        ],
+        "tiedSources": [
+          83487
+        ]
+      }
+    }
+  },
+  "min": {
+    "obj": "excavation",
+    "MPa": -43.577579498291016,
+    "face": 6007,
+    "source": 834882,
+    "xyz": [
+      -7.625012159347534,
+      14.75,
+      17.84999942779541
+    ],
+    "tiedFaces": [
+      6007
+    ],
+    "tiedSources": [
+      834882
+    ],
+    "original": {
+      "excavation": [
+        {
+          "face": 29317,
+          "distance": 13.145147156773914
+        }
+      ],
+      "section": []
+    },
+    "located": {
+      "excavation": [],
+      "section": []
+    }
+  },
+  "max": {
+    "obj": "excavation",
+    "MPa": -0.0010148255387321115,
+    "face": 49650,
+    "source": 1080509,
+    "xyz": [
+      62.771488189697266,
+      62.08045196533203,
+      5.6360147794087725
+    ],
+    "tiedFaces": [
+      49650,
+      49651,
+      49656
+    ],
+    "tiedSources": [
+      1080509
+    ],
+    "original": {
+      "excavation": [
+        {
+          "face": 23625,
+          "distance": 5.1635771358460545
+        },
+        {
+          "face": 49651,
+          "distance": 0.174273819291057
+        }
+      ],
+      "section": [
+        {
+          "face": 2959,
+          "distance": 33.71482504372376
+        }
+      ]
+    },
+    "located": {
+      "excavation": [
+        {
+          "face": 10694,
+          "distance": 5.8572239872944465
+        }
+      ],
+      "section": [
+        {
+          "face": 1769,
+          "distance": 29.783955368457537
+        }
+      ]
+    }
+  },
+  "matchesR17": true
+}

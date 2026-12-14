@@ -1,0 +1,87 @@
+{
+  "wheel": {
+    "bytes": 493763,
+    "sha256": "81bb199140cd91fe6072c0154b22dfabe5ab69f1fb78fab254e78339a97c4dc5"
+  },
+  "inputs": {
+    "sim2web.yaml": {
+      "bytes": 2825,
+      "sha256": "54a295dcf6e416b6e982b0c4e6829ac5b6dc54dbb8110a2206ae430d4fa8a585"
+    },
+    "input/I-1.vtu": {
+      "bytes": 225499843,
+      "sha256": "bd50ef42bdca1453daa52cf41ac79bf8c7481be02dfe6cd120943f0c202857e8"
+    },
+    "input/I-3.vtu": {
+      "bytes": 225499843,
+      "sha256": "9a6801e80a1e12394fc804df9ce9db94f68a59b78338f3c87f9fe8202f4e5641"
+    },
+    "input/II-2.vtu": {
+      "bytes": 225499842,
+      "sha256": "d00f7728ab9414f77bdc6e3fc4a7506ccff7d27da28bccb0db7d7b0101bf8079"
+    },
+    "input/III-3.vtu": {
+      "bytes": 225499845,
+      "sha256": "b07e1780faa3b53376e3cb8bff488de1c5c810a72ab51312666736454481244d"
+    },
+    "input/IV-2.vtu": {
+      "bytes": 225499841,
+      "sha256": "199507997ddcc2e6d1a43c581d42d12abe87915a10e6261fe236ce4b2f87c9b6"
+    }
+  },
+  "build": {
+    "command": "python -m sim2web build sim2web.yaml",
+    "seconds": 414.715729,
+    "exit": 0
+  },
+  "validation": {
+    "command": "python -m sim2web validate sim2web.yaml --sections all",
+    "seconds": 267.6846434,
+    "exit": 0
+  },
+  "siteBytes": 445815078,
+  "siteFiles": 675,
+  "vtpByStage": {
+    "I-1": 134,
+    "I-3": 134,
+    "II-2": 134,
+    "III-3": 134,
+    "IV-2": 134
+  },
+  "siteManifest": {
+    "bytes": 72366,
+    "sha256": "5c9265fbfdf36fc6a9966671b2e43667a8b21b7c8b73bc7d2d7114a6bc037ced"
+  },
+  "index": {
+    "bytes": 749783,
+    "sha256": "670f2422d4727c430625d4631b53059689bb813fa2cb3c84d33c538582ce7fa6"
+  },
+  "buildReport": {
+    "bytes": 246186,
+    "sha256": "06034e1cf779184b19055b4bffe975745bf1227765d99919edffb4eef216ddd8"
+  },
+  "validationFiles": {
+    "validation_pairs.csv": {
+      "bytes": 1245129,
+      "sha256": "fd3a89c02fbe1a6d223296865825613dcdd984c0738b33b97ec79e90f4157969"
+    },
+    "validation_summary.json": {
+      "bytes": 32538,
+      "sha256": "97fa4b6a7b7858af814664ae55f2016109dc86265e9136fcfea4475e56ab5cde"
+    }
+  },
+  "captures": {
+    "min": {
+      "bytes": 552728,
+      "sha256": "c6cd5a582122f1ea0b3a29449555a143598db93e53e1f16a239053666c7db7be",
+      "width": 3900,
+      "height": 2194
+    },
+    "max": {
+      "bytes": 559213,
+      "sha256": "259204c4d9b1f28a7f204b5191babeea2f328fe56dda4851068d24c9affc7f68",
+      "width": 3900,
+      "height": 2194
+    }
+  }
+}

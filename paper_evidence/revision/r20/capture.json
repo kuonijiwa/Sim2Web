@@ -1,0 +1,307 @@
+{
+  "browser": "161.0.8198.0",
+  "viewport": {
+    "width": 1950,
+    "height": 1097
+  },
+  "deviceScaleFactor": 2,
+  "angles": [
+    166,
+    31,
+    0
+  ],
+  "state": {
+    "field": "Stress_Min_Principal",
+    "layers": "excavation:1:1",
+    "section": "1",
+    "parallel": "1",
+    "cmap": "turbo",
+    "bands": "8",
+    "range": "p5_p95",
+    "stage": "IV-2",
+    "axis": "x",
+    "pos": "38",
+    "cam": "-770.15039364631,239.83463928214888,514.93619765214,70.82759215654403,30.15527764684247,-5.843745466274136,0.49973924295464206,-0.12459898738824397,0.8571673007021123,102"
+  },
+  "before": {
+    "lighting": {
+      "section": false,
+      "layer:excavation": false
+    },
+    "camera": [
+      -770.15039364631,
+      239.83463928214888,
+      514.93619765214,
+      70.82759215654403,
+      30.15527764684247,
+      -5.843745466274136,
+      0.49973924295464206,
+      -0.12459898738824397,
+      0.8571673007021123,
+      102
+    ],
+    "parallel": true,
+    "marker": false,
+    "center": [
+      0,
+      0,
+      0
+    ]
+  },
+  "stages": [
+    "I-1",
+    "I-3",
+    "II-2",
+    "III-3",
+    "IV-2"
+  ],
+  "errors": [],
+  "min": {
+    "view": {
+      "lighting": {
+        "section": false,
+        "layer:excavation": false
+      },
+      "camera": [
+        -848.6029979622016,
+        224.4293616353064,
+        538.6299425462096,
+        -7.625012159347534,
+        14.75,
+        17.84999942779541,
+        0.49973924295464206,
+        -0.12459898738824397,
+        0.8571673007021123,
+        102
+      ],
+      "parallel": true,
+      "marker": true,
+      "center": [
+        -7.625012159347534,
+        14.75,
+        17.84999942779541
+      ]
+    },
+    "actors": {
+      "section": {
+        "scalarVisibility": true,
+        "array": "Stress_Min_Principal",
+        "association": "cell",
+        "arrayFound": true,
+        "dataRange": [
+          -15.377784729003906,
+          -0.7137154936790466
+        ],
+        "lutRange": [
+          -8.665175247192384,
+          -4.0045106934424055
+        ],
+        "points": 6801,
+        "cells": 7668
+      },
+      "layer:excavation": {
+        "scalarVisibility": true,
+        "array": "Stress_Min_Principal",
+        "association": "cell",
+        "arrayFound": true,
+        "dataRange": [
+          -43.577579498291016,
+          -0.0010148255387321115
+        ],
+        "lutRange": [
+          -8.665175247192384,
+          -4.0045106934424055
+        ],
+        "points": 49065,
+        "cells": 49677
+      }
+    },
+    "color": {
+      "name": "Stress_Min_Principal",
+      "association": "cell",
+      "kind": "continuous",
+      "min": -8.665175247192384,
+      "max": -4.004510688781741,
+      "bands": 8,
+      "colormap": "turbo",
+      "categories": []
+    },
+    "stage": "5. IV-2",
+    "scaleAll": false,
+    "panel": "‹\nFLAC3D underground cavern: five construction stages\n\nExcavation surfaces and common section planes\n\nSTAGE\n◀\n1. I-1\n2. I-3\n3. II-2\n4. III-3\n5. IV-2\n▶\nSame colour scale for all stages\nFIELD\nDisplacement magnitude (m)\nX displacement (m)\nY displacement (m)\nZ displacement (m)\nMaximum principal stress (algebraic) (MPa)\nIntermediate principal stress (MPa)\nMinimum principal stress (algebraic) (MPa)\nNormal stress σxx (MPa)\nNormal stress σyy (MPa)\nNormal stress σzz (MPa)\nGroup (slot Default)\n\ncell value (exact)FLAC3D convention: tension positive, compression negative. Source order XX,YY,ZZ,XY,XZ,YZ.\n\nColour map \njet\nviridis\nturbo\ncoolwarm\ngrayscale\nBands \nRange \nFull range\nP5–P95 (outliers clamped)\nCustom\nLAYERS\nExcavation surface\nMesh edges\nSECTION\nShow section\nX\nY\nZ\n−\n+\n\nX = 38.0 m · 33 / 77 · 708 KiB\n\nView section face-on\nVIEW\nReset\nX\nY\nZ\nParallel projection\nSave image\nCopy view link\nAll visible objects\nExcavation surface\nCurrent section\nLocate minimum\nLocate maximum\n\nClick a surface or section to read exact values and source identifiers.\n\nPACKAGE AND PERFORMANCE\nMinimum located",
+    "probe": "Excavation surface\n×\nx, y, z\t-7.6, 14.8, 17.8\nSource_Cell_ID\t834882\nSource_Point_ID\t11508 (nearest node)\nDisplacement magnitude\t0.003718 m\nX displacement\t0.002873 m\nY displacement\t-6.416e-4 m\nZ displacement\t0.002272 m\nMaximum principal stress (algebraic)\t-12.35 MPa\nIntermediate principal stress\t-12.83 MPa\nMinimum principal stress (algebraic)\t-43.577579498291016 MPa\nNormal stress σxx\t-12.98 MPa\nNormal stress σyy\t-20.88 MPa\nNormal stress σzz\t-34.90 MPa\nGroup (slot Default)\t0",
+    "active": "Minimum principal stress (algebraic)\t-43.577579498291016 MPa",
+    "scope": "All visible objects",
+    "legend": "Minimum principal stress (algebraic) (MPa)\ncell data · P5–P95\n-4.005\n-4.587\n-5.170\n-5.752\n-6.335\n-6.917\n-7.500\n-8.083\n-8.665",
+    "ticks": [
+      "-4.005",
+      "-4.587",
+      "-5.170",
+      "-5.752",
+      "-6.335",
+      "-6.917",
+      "-7.500",
+      "-8.083",
+      "-8.665"
+    ],
+    "panelHeight": [
+      949,
+      949,
+      0
+    ],
+    "probeBox": {
+      "x": 1484,
+      "y": 476,
+      "width": 454,
+      "height": 362,
+      "top": 476,
+      "right": 1938,
+      "bottom": 838,
+      "left": 1484
+    },
+    "legendBox": {
+      "x": 1651.125,
+      "y": 848,
+      "width": 286.875,
+      "height": 237,
+      "top": 848,
+      "right": 1938,
+      "bottom": 1085,
+      "left": 1651.125
+    },
+    "ring": {
+      "x": 965.5,
+      "y": 539,
+      "width": 19,
+      "height": 19,
+      "top": 539,
+      "right": 984.5,
+      "bottom": 558,
+      "left": 965.5
+    }
+  },
+  "max": {
+    "view": {
+      "lighting": {
+        "section": false,
+        "layer:excavation": false
+      },
+      "camera": [
+        -778.2064976131568,
+        271.75981360063844,
+        526.415957897823,
+        62.771488189697266,
+        62.08045196533203,
+        5.6360147794087725,
+        0.49973924295464206,
+        -0.12459898738824397,
+        0.8571673007021123,
+        102
+      ],
+      "parallel": true,
+      "marker": true,
+      "center": [
+        62.771488189697266,
+        62.08045196533203,
+        5.6360147794087725
+      ]
+    },
+    "actors": {
+      "section": {
+        "scalarVisibility": true,
+        "array": "Stress_Min_Principal",
+        "association": "cell",
+        "arrayFound": true,
+        "dataRange": [
+          -15.377784729003906,
+          -0.7137154936790466
+        ],
+        "lutRange": [
+          -8.665175247192384,
+          -4.0045106934424055
+        ],
+        "points": 6801,
+        "cells": 7668
+      },
+      "layer:excavation": {
+        "scalarVisibility": true,
+        "array": "Stress_Min_Principal",
+        "association": "cell",
+        "arrayFound": true,
+        "dataRange": [
+          -43.577579498291016,
+          -0.0010148255387321115
+        ],
+        "lutRange": [
+          -8.665175247192384,
+          -4.0045106934424055
+        ],
+        "points": 49065,
+        "cells": 49677
+      }
+    },
+    "color": {
+      "name": "Stress_Min_Principal",
+      "association": "cell",
+      "kind": "continuous",
+      "min": -8.665175247192384,
+      "max": -4.004510688781741,
+      "bands": 8,
+      "colormap": "turbo",
+      "categories": []
+    },
+    "stage": "5. IV-2",
+    "scaleAll": false,
+    "panel": "‹\nFLAC3D underground cavern: five construction stages\n\nExcavation surfaces and common section planes\n\nSTAGE\n◀\n1. I-1\n2. I-3\n3. II-2\n4. III-3\n5. IV-2\n▶\nSame colour scale for all stages\nFIELD\nDisplacement magnitude (m)\nX displacement (m)\nY displacement (m)\nZ displacement (m)\nMaximum principal stress (algebraic) (MPa)\nIntermediate principal stress (MPa)\nMinimum principal stress (algebraic) (MPa)\nNormal stress σxx (MPa)\nNormal stress σyy (MPa)\nNormal stress σzz (MPa)\nGroup (slot Default)\n\ncell value (exact)FLAC3D convention: tension positive, compression negative. Source order XX,YY,ZZ,XY,XZ,YZ.\n\nColour map \njet\nviridis\nturbo\ncoolwarm\ngrayscale\nBands \nRange \nFull range\nP5–P95 (outliers clamped)\nCustom\nLAYERS\nExcavation surface\nMesh edges\nSECTION\nShow section\nX\nY\nZ\n−\n+\n\nX = 38.0 m · 33 / 77 · 708 KiB\n\nView section face-on\nVIEW\nReset\nX\nY\nZ\nParallel projection\nSave image\nCopy view link\nAll visible objects\nExcavation surface\nCurrent section\nLocate minimum\nLocate maximum\n\nClick a surface or section to read exact values and source identifiers.\n\nPACKAGE AND PERFORMANCE\nMaximum located",
+    "probe": "Excavation surface\n×\nx, y, z\t62.8, 62.1, 5.6\nSource_Cell_ID\t1080509\nSource_Point_ID\t216940 (nearest node)\nDisplacement magnitude\t0.004940 m\nX displacement\t-1.130e-4 m\nY displacement\t-0.002424 m\nZ displacement\t0.004303 m\nMaximum principal stress (algebraic)\t0.08614 MPa\nIntermediate principal stress\t0.001202 MPa\nMinimum principal stress (algebraic)\t-0.0010148255387321115 MPa\nNormal stress σxx\t0.04798 MPa\nNormal stress σyy\t0.03874 MPa\nNormal stress σzz\t-3.889e-4 MPa\nGroup (slot Default)\t1",
+    "active": "Minimum principal stress (algebraic)\t-0.0010148255387321115 MPa",
+    "scope": "All visible objects",
+    "legend": "Minimum principal stress (algebraic) (MPa)\ncell data · P5–P95\n-4.005\n-4.587\n-5.170\n-5.752\n-6.335\n-6.917\n-7.500\n-8.083\n-8.665",
+    "ticks": [
+      "-4.005",
+      "-4.587",
+      "-5.170",
+      "-5.752",
+      "-6.335",
+      "-6.917",
+      "-7.500",
+      "-8.083",
+      "-8.665"
+    ],
+    "panelHeight": [
+      949,
+      949,
+      0
+    ],
+    "probeBox": {
+      "x": 1484,
+      "y": 476,
+      "width": 454,
+      "height": 362,
+      "top": 476,
+      "right": 1938,
+      "bottom": 838,
+      "left": 1484
+    },
+    "legendBox": {
+      "x": 1651.125,
+      "y": 848,
+      "width": 286.875,
+      "height": 237,
+      "top": 848,
+      "right": 1938,
+      "bottom": 1085,
+      "left": 1651.125
+    },
+    "ring": {
+      "x": 965.5,
+      "y": 539,
+      "width": 19,
+      "height": 19,
+      "top": 539,
+      "right": 984.5,
+      "bottom": 558,
+      "left": 965.5
+    }
+  }
+}
