@@ -1,6 +1,7 @@
 {
   "title": "Sim2Web",
   "version": "0.2.2",
+  "license": "MIT",
   "upload_type": "software",
   "description": "Geotechnical simulation post-processing and verifiable web publishing.",
   "creators": [
